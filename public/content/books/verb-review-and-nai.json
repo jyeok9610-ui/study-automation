@@ -1,0 +1,871 @@
+{
+  "id": "verb-review-and-nai",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 9권",
+  "title": "하지 않는 행동과 부탁을 말해요",
+  "subtitle": "ない형·ないで·なくて",
+  "level": "입문",
+  "minutes": 24,
+  "coverColor": "#72536F",
+  "summary": "동사를 부정형으로 바꾸고 부탁, 동반 상황, 이유를 구별해요.",
+  "objectives": [
+    "동사를 부정형으로 바꾸고 부탁, 동반 상황, 이유를 구별해요."
+  ],
+  "prerequisites": [
+    "일본어 8권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "ない형은 부정 문장과 다음 문법의 출발점",
+      "goal": "동사를 부정형으로 바꾸고 부탁, 동반 상황, 이유를 구별해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "설탕 없이 마셔요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "砂糖を入れますか。",
+              "reading": "さとうを いれますか。",
+              "meaning": "설탕을 넣습니까?",
+              "role": "question"
+            },
+            {
+              "ja": "いいえ、砂糖を入れないで飲みます。",
+              "reading": "いいえ、さとうを いれないで のみます。",
+              "meaning": "아니요, 설탕을 넣지 않고 마십니다.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S090"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "text",
+          "text": "読まない는 읽지 않는다. 読みません과 같은 부정이지만 보통형이다. 보통형은 친한 대화뿐 아니라 読まない人, 読まないでください, 読まないと思います처럼 다른 문법에 연결할 때도 쓴다.\n\n1그룹: 마지막 う단을 あ단으로 바꾸고 ない를 붙인다. 단, う는 あ가 아니라 わ가 된다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "끝",
+            "ない형 예"
+          ],
+          "rows": [
+            [
+              "う → わ",
+              "買う→買わない, 使う→使わない"
+            ],
+            [
+              "く → か / ぐ → が",
+              "書かない / 泳がない"
+            ],
+            [
+              "す → さ / つ → た",
+              "話さない / 待たない"
+            ],
+            [
+              "る → ら",
+              "帰らない / 入らない"
+            ],
+            [
+              "ぬ → な / む → ま / ぶ → ば",
+              "死なない / 飲まない / 遊ばない"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        },
+        {
+          "type": "text",
+          "text": "2그룹: る 제거＋ない. 見ない·寝ない·食べない다. 3그룹: する→しない, 来る→来ない. 예외: ある→ない다. あらない라고 하지 않는다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "현재 부정·과거 부정·연결을 따로 본다",
+      "goal": "현재 부정·과거 부정·연결을 따로 본다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "기능",
+            "行く",
+            "食べる"
+          ],
+          "rows": [
+            [
+              "비과거 부정",
+              "行かない",
+              "食べない"
+            ],
+            [
+              "과거 부정",
+              "行かなかった",
+              "食べなかった"
+            ],
+            [
+              "하지 않고",
+              "行かないで",
+              "食べないで"
+            ],
+            [
+              "부정 연결·이유",
+              "行かなくて",
+              "食べなくて"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "ない가 い형용사처럼 바뀐다. 과거는 마지막 い→かった여서 なかった, 연결은 い→くて여서 なくて다. 行かないでした처럼 과거를 만들지 않는다. 정중하게는 行きませんでした 또는 行かなかったです다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "ないで와 なくて는 바꿔 끼우기만 하는 꼬리가 아니다",
+      "goal": "ないで와 なくて는 바꿔 끼우기만 하는 꼬리가 아니다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "朝ご飯を食べないで会社に行きました。",
+              "reading": "あさごはんをたべないでかいしゃにいきました。",
+              "meaning": "아침을 먹지 않고 회사에 갔습니다."
+            }
+          ],
+          "sourceIds": [
+            "S090"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "text",
+          "text": "“먹기”를 하지 않은 채 “회사에 가기”를 했다. ないで는 생략한 행동과 뒤 행동의 관계를 만든다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "日本語がわからなくて、困っています。",
+              "reading": "にほんごがわからなくて、こまっています。",
+              "meaning": "일본어를 몰라서 곤란합니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-03"
+        },
+        {
+          "type": "text",
+          "text": "わからなくて는 뒤의 곤란한 상황이 생긴 이유다. “이해하지 않는 방법으로 곤란해한다”가 아니다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "お金がなくて、買えません。",
+              "reading": "かねがなくて、かえません。",
+              "meaning": "돈이 없어서 살 수 없습니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-05"
+        },
+        {
+          "type": "text",
+          "text": "ある의 부정 ない를 なくて로 연결했다. 상태의 부재가 이유다. 이 문장의 買えません는 사다의 가능 부정인 보충 형태다.\n\n수업의 ないで＝…하지 않고, なくて＝…하지 않아서는 대표 용법이다. 실제로는 부정 사실을 병렬로 잇는 なくても 있으므로 모든 문장을 번역 하나로 판정하지 않는다. 우선 일부러 안 한 행동 뒤에 다른 행동 → ないで / 부정 사실이 뒤 상황의 이유 → なくて를 구별한다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-06"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "하지 말라는 부탁과 규칙상 금지",
+      "goal": "하지 말라는 부탁과 규칙상 금지",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "危ないですから、ここでは泳がないでください。",
+              "reading": "あぶないですから、ここではおよがないでください。",
+              "meaning": "위험하므로 여기에서는 수영하지 말아 주세요."
+            }
+          ],
+          "sourceIds": [
+            "S090"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "泳ぐ→泳がない＋でください다.\n\n泳いではいけません은 수영하면 안 된다는 금지, 泳がないでください는 수영하지 말아 달라는 요청이다. 전달하려는 행동은 비슷해도 규칙을 선언하는지, 상대에게 요청하는지가 다르다. ないでください가 모든 관계에서 가장 공손한 말이라는 뜻은 아니다.\n\nここでは는 여기라는 범위를 주제로 잡는다. 写真は撮らないでください의 は는 사진이라는 대상을 강조·대비한다. を가 は로 바뀌었다고 동사 撮る가 다른 동사가 된 것은 아니다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "의문사＋も＋부정",
+      "goal": "의문사＋も＋부정",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "どこにも出かけないで家で映画を見ます。",
+              "reading": "どこにもでかけないでいえでえいがをみます。",
+              "meaning": "어디에도 외출하지 않고 집에서 영화를 봅니다."
+            }
+          ],
+          "sourceIds": [
+            "S090"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "どこに에 も를 붙이고 부정으로 끝낸다.\n\n보충: 何も買いませんでした。 — 아무것도 사지 않았습니다. 誰にも会いませんでした。 — 아무도 만나지 않았습니다. 만나는 상대의 に를 유지한 채 も가 붙는다. 무조건 も만 붙이고 조사 역할을 지우지 않는다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-06",
+      "title": "비슷한 동사도 주체·대상·그룹이 다르다",
+      "goal": "비슷한 동사도 주체·대상·그룹이 다르다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "S082의 핵심동사는 단어 목록보다 짝으로 익히면 효과적이다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-01"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "쌍",
+            "차이",
+            "보충 문장"
+          ],
+          "rows": [
+            [
+              "貸す / 借りる",
+              "빌려주다 / 빌리다",
+              "私が貸します。내가 빌려줍니다. 私が借ります。내가 빌립니다."
+            ],
+            [
+              "入る / 入れる",
+              "들어가다(1) / 넣다(2)",
+              "部屋に入る / かばんに本を入れる"
+            ],
+            [
+              "開く / 開ける",
+              "열리다(1) / 열다(2)",
+              "窓が開く / 窓を開ける"
+            ],
+            [
+              "切る / 着る",
+              "자르다(1) / 입다(2)",
+              "切らない / 着ない"
+            ],
+            [
+              "出る / 出かける",
+              "나오다·나서다 / 외출하다",
+              "家を出る / 買い物に出かける"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-02"
+        },
+        {
+          "type": "text",
+          "text": "그룹이 다른 쌍은 ない형도 달라진다. 入る→入らない, 入れる→入れない다. 한국어가 비슷하다고 한 단어로 통합하지 않는다. 여기서 (1)/(2)는 동사 그룹이다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-07",
+      "title": "동사 부정도 명사를 꾸밀 수 있다",
+      "goal": "동사 부정도 명사를 꾸밀 수 있다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "수업 S089: 食べない人은 먹지 않는 사람, 食べなかった人은 먹지 않았던 사람이다. 현재 습관·미래의 안 먹음과 이미 안 먹은 일을 구별한다. 명사 앞에서 食べません人처럼 정중형을 붙이지 않는다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "コーヒーを飲まない友達",
+              "reading": "コーヒーをのまないともだち",
+              "meaning": "커피를 마시지 않는 친구."
+            }
+          ],
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-02"
+        },
+        {
+          "type": "text",
+          "text": "명사 앞의 コーヒーを飲まない 전체가 친구를 설명한다. 뒤에 です를 붙이면 그 명사구를 이용해 완성 문장을 만들 수 있다.",
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-03"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘여기서 뛰지 말아 주세요’라고 부탁해 보세요.",
+            "explanation": "예시 답변은 ここで走らないでください。입니다.\n\n읽기  ここで はしらないで ください。\n\n뜻  여기서 뛰지 말아 주세요.\n\n走る는 1그룹이라 走らない가 되고, でください를 붙이면 하지 말라는 부탁이 돼요."
+          },
+          "sourceIds": [
+            "S090"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "使う·入る·入れる·来る의 부정은?",
+            "explanation": "使わない / 入らない / 入れない / 来ない. う→わ, 1그룹 る→ら, 2그룹 る 제거, 来る의 불규칙 읽기를 각각 적용한다."
+          },
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "게임하지 않고 공부했다는 문장에는 ないで와 なくて 중 무엇이 기본인가?",
+            "explanation": "ゲームをしないで勉強しました。게임을 하지 않은 채 다른 행동인 공부를 했으므로 기본적으로 ないで를 쓴다. ゲームをしなくて는 뒤 문장과의 이유·부정 연결 관계를 다시 검토해야 한다."
+          },
+          "sourceIds": [
+            "lesson-09"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-09",
+      "label": "기존 일본어 학습 노트 09단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S081",
+      "label": "완료·순서 문형 필기 p47"
+    },
+    {
+      "id": "S082",
+      "label": "고득점 필수동사 표 p59"
+    },
+    {
+      "id": "S083",
+      "label": "허가·금지·가능 p49"
+    },
+    {
+      "id": "S084",
+      "label": "허가·가능 연습 p50"
+    },
+    {
+      "id": "S085",
+      "label": "금지·가능 어휘 p51"
+    },
+    {
+      "id": "S086",
+      "label": "허가 문형 필기 p49"
+    },
+    {
+      "id": "S087",
+      "label": "허가·가능 연습 필기 p50"
+    },
+    {
+      "id": "S088",
+      "label": "금지 어휘 필기 p51"
+    },
+    {
+      "id": "S089",
+      "label": "ない형 빈 활용표 p52"
+    },
+    {
+      "id": "S090",
+      "label": "ないで 행동과 금지 요청 p54"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "verb-review-and-nai-word-001",
+      "word": "人",
+      "reading": "にん",
+      "meaning": "사람을 세는 단위",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-002",
+      "word": "会社",
+      "reading": "かいしゃ",
+      "meaning": "회사",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-003",
+      "word": "何",
+      "reading": "なに／なん",
+      "meaning": "무엇",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-004",
+      "word": "使う",
+      "reading": "つかう",
+      "meaning": "쓰다·사용하다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-005",
+      "word": "入る",
+      "reading": "はいる",
+      "meaning": "들어가다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-006",
+      "word": "入れない",
+      "reading": "いれない",
+      "meaning": "넣지 않는다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-007",
+      "word": "入れます",
+      "reading": "いれます",
+      "meaning": "넣습니다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-008",
+      "word": "入れる",
+      "reading": "いれる",
+      "meaning": "넣다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-009",
+      "word": "写真",
+      "reading": "しゃしん",
+      "meaning": "사진",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-010",
+      "word": "切る",
+      "reading": "きる",
+      "meaning": "자르다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-011",
+      "word": "勉強",
+      "reading": "べんきょう",
+      "meaning": "공부",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-012",
+      "word": "友達",
+      "reading": "ともだち",
+      "meaning": "친구",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-013",
+      "word": "家",
+      "reading": "いえ",
+      "meaning": "집",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-014",
+      "word": "思います",
+      "reading": "おもいます",
+      "meaning": "생각합니다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-015",
+      "word": "撮る",
+      "reading": "とる",
+      "meaning": "사진을 찍다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-016",
+      "word": "日本語",
+      "reading": "にほんご",
+      "meaning": "일본어",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-017",
+      "word": "映画",
+      "reading": "えいが",
+      "meaning": "영화",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-018",
+      "word": "朝",
+      "reading": "あさ",
+      "meaning": "아침",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-019",
+      "word": "朝ご飯",
+      "reading": "あさごはん",
+      "meaning": "아침밥",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-020",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-021",
+      "word": "泳いで",
+      "reading": "およいで",
+      "meaning": "수영하고",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-022",
+      "word": "泳ぐ",
+      "reading": "およぐ",
+      "meaning": "수영하다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-023",
+      "word": "着る",
+      "reading": "きる",
+      "meaning": "옷을 입다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-024",
+      "word": "私",
+      "reading": "わたし",
+      "meaning": "나·저",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-025",
+      "word": "窓",
+      "reading": "まど",
+      "meaning": "창문",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-026",
+      "word": "行きました",
+      "reading": "いきました",
+      "meaning": "갔습니다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-027",
+      "word": "行きません",
+      "reading": "いきません",
+      "meaning": "가지 않습니다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-028",
+      "word": "行く",
+      "reading": "いく",
+      "meaning": "가다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-029",
+      "word": "見ます",
+      "reading": "みます",
+      "meaning": "봅니다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-030",
+      "word": "誰",
+      "reading": "だれ",
+      "meaning": "누구",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-031",
+      "word": "買い物",
+      "reading": "かいもの",
+      "meaning": "쇼핑",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-032",
+      "word": "買う",
+      "reading": "かう",
+      "meaning": "사다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-033",
+      "word": "貸す",
+      "reading": "かす",
+      "meaning": "빌려주다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-034",
+      "word": "走らない",
+      "reading": "はしらない",
+      "meaning": "달리지 않는다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-035",
+      "word": "走る",
+      "reading": "はしる",
+      "meaning": "달리다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-036",
+      "word": "部屋",
+      "reading": "へや",
+      "meaning": "방",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-037",
+      "word": "開く",
+      "reading": "あく",
+      "meaning": "열리다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-038",
+      "word": "開ける",
+      "reading": "あける",
+      "meaning": "열다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-039",
+      "word": "食べる",
+      "reading": "たべる",
+      "meaning": "먹다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-040",
+      "word": "飲まない",
+      "reading": "のまない",
+      "meaning": "마시지 않는다",
+      "note": ""
+    },
+    {
+      "id": "verb-review-and-nai-word-041",
+      "word": "飲みます",
+      "reading": "のみます",
+      "meaning": "마십니다",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-09",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S081",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S082",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S083",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S084",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S085",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S086",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S087",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S088",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S089",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S090",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    }
+  ]
+}

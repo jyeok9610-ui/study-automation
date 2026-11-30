@@ -1,0 +1,1111 @@
+{
+  "id": "weather-and-invitations",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 16권",
+  "title": "날씨 변화를 말하고 자연스럽게 초대해요",
+  "subtitle": "なる·맞장구·よかったら",
+  "level": "기초",
+  "minutes": 28,
+  "coverColor": "#446582",
+  "summary": "상태가 달라졌다고 말하고 맞장구에서 초대로 대화를 이어 가요.",
+  "objectives": [
+    "상태가 달라졌다고 말하고 맞장구에서 초대로 대화를 이어 가요."
+  ],
+  "prerequisites": [
+    "일본어 15권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "‘추워요’에 변화를 넣으면 ‘추워졌어요’예요",
+      "goal": "상태가 달라졌다고 말하고 맞장구에서 초대로 대화를 이어 가요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "따뜻한 커피라도 마실래요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "寒くなりましたね。温かいコーヒーでも飲みませんか。",
+              "reading": "さむく なりましたね。あたたかい コーヒーでも のみませんか。",
+              "meaning": "추워졌네요. 따뜻한 커피라도 마시지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "そうですね。飲みましょう。",
+              "reading": "そうですね。のみましょう。",
+              "meaning": "그러네요. 마셔요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S162"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "寒いです。",
+              "reading": "さむいです。",
+              "meaning": "추워요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "寒くなりました。",
+              "reading": "さむく なりました。",
+              "meaning": "추워졌어요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        },
+        {
+          "type": "text",
+          "text": "첫 문장은 지금의 상태예요. 두 번째는 전과 비교해서 추운 상태로 바뀌었다는 말이에요. 寒い의 끝 い를 く로 바꾸고 なりました를 붙였어요. なりました는 ‘됐어요/변했어요’라는 변화의 표현이에요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "무엇이 바뀌었는지에 따라 앞말이 달라져요",
+      "goal": "무엇이 바뀌었는지에 따라 앞말이 달라져요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "昔より車が多くなりました。",
+              "reading": "むかしより くるまが おおく なりました。",
+              "meaning": "옛날보다 차가 많아졌어요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "多い는 많다, 多くなりました는 많아졌어요예요. より 앞의 昔와 지금을 비교해요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "店が増えて、にぎやかになりました。",
+              "reading": "みせが ふえて、にぎやかに なりました。",
+              "meaning": "가게가 늘어나서 번화해졌어요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-03"
+        },
+        {
+          "type": "text",
+          "text": "가게가 늘었다는 변화와 동네가 번화해졌다는 변화를 이어 말해요. にぎやか는 な형용사라 に를 써요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "彼女は医者になりました。",
+              "reading": "かのじょは いしゃに なりました。",
+              "meaning": "그녀는 의사가 됐어요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-05"
+        },
+        {
+          "type": "text",
+          "text": "医者라는 직업 이름 뒤에 に를 붙였어요. 원래의 상태에서 의사라는 상태로 바뀐 거예요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-06"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "바뀌기 전 말의 종류",
+            "붙이는 방법",
+            "읽어 볼 표현"
+          ],
+          "rows": [
+            [
+              "多い 같은 い형용사",
+              "마지막 い → く＋なる",
+              "多くなる（おおくなる） / 많아지다"
+            ],
+            [
+              "にぎやか 같은 な형용사",
+              "に＋なる",
+              "にぎやかになる / 번화해지다"
+            ],
+            [
+              "医者 같은 명사",
+              "に＋なる",
+              "医者になる（いしゃになる） / 의사가 되다"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-07"
+        },
+        {
+          "type": "text",
+          "text": "처음에는 ‘형용사 활용’이라는 이름을 외우기보다 많아지다, 번화해지다, 의사가 되다라는 세 묶음을 소리 내어 읽어 보세요. 뒤의 なる는 공통이고 앞부분을 연결하는 모양이 달라요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-08"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "상대가 질문을 하지 않아도 대답할 수 있어요",
+      "goal": "상대가 질문을 하지 않아도 대답할 수 있어요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "S159 그림에는 추운 듯 몸을 움츠린 두 사람이 보여요. 실제 기온 숫자나 인물의 관계는 사진에 없으니 정하지 않아요. 책의 인쇄 준비 시간·답변 시간은 해당 연습 페이지의 안내로만 기록했어요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "寒くなりましたね。",
+              "reading": "さむく なりましたね。",
+              "meaning": "추워졌네요."
+            }
+          ],
+          "sourceIds": [
+            "S159"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "text",
+          "text": "지금 춥다는 말에 더해 전보다 날씨가 추워졌다는 변화를 말해요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-03"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "はい、本当に寒くなりましたね。",
+              "reading": "はい、ほんとうに さむく なりましたね。",
+              "meaning": "네, 정말 추워졌네요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S159"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-04"
+        },
+        {
+          "type": "text",
+          "text": "상대의 말에 동의하면서 本当に로 정말이라는 느낌을 더해요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-05"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "本当ですね。明日は雪が降るそうですよ。",
+              "reading": "ほんとうですね。あしたは ゆきが ふるそうですよ。",
+              "meaning": "정말 그렇네요. 내일은 눈이 온다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "S159"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-06"
+        },
+        {
+          "type": "text",
+          "text": "먼저 동의하고, 그다음 일기예보 등에서 들은 소식을 덧붙여요. 질문이 아닌 평서문에도 이렇게 답할 수 있어요.\n\n\n\n상대가 “추워졌네요”라고 했을 때 아무 대답도 못 떠올렸다면, 먼저 동의하고 한 마디 덧붙이기부터 연습해 보세요. “정말 그렇네요”만으로도 대화를 받을 수 있고, 여유가 생기면 다음 날 날씨 소식을 더하는 거예요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-07"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "날씨를 말할 때 쓸 표현을 모아 볼게요",
+      "goal": "날씨를 말할 때 쓸 표현을 모아 볼게요",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "표현",
+            "읽기",
+            "뜻"
+          ],
+          "rows": [
+            [
+              "天気がいい・いい天気だ",
+              "てんきが いい・いい てんきだ",
+              "날씨가 좋다"
+            ],
+            [
+              "天気が悪い",
+              "てんきが わるい",
+              "날씨가 좋지 않다"
+            ],
+            [
+              "晴れだ・晴れている",
+              "はれだ・はれている",
+              "맑다"
+            ],
+            [
+              "雨だ・雨が降っている",
+              "あめだ・あめが ふっている",
+              "비가 온다"
+            ],
+            [
+              "雪だ・雪が降っている",
+              "ゆきだ・ゆきが ふっている",
+              "눈이 온다"
+            ],
+            [
+              "風が吹く",
+              "かぜが ふく",
+              "바람이 불다"
+            ],
+            [
+              "雨・雪・風が止む",
+              "あめ・ゆき・かぜが やむ",
+              "비·눈·바람이 그치다〔인쇄 雨雪·風의 나열을 분리〕"
+            ],
+            [
+              "霧がかかる",
+              "きりが かかる",
+              "안개가 끼다"
+            ],
+            [
+              "蒸し暑い",
+              "むしあつい",
+              "무덥다"
+            ],
+            [
+              "じめじめしている",
+              "じめじめしている",
+              "눅눅하다"
+            ],
+            [
+              "梅雨に入る",
+              "つゆに はいる",
+              "장마가 시작되다"
+            ],
+            [
+              "梅雨が明ける",
+              "つゆが あける",
+              "장마가 끝나다"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "여기서 晴れている는 하늘이 맑은 상태예요. ている가 보일 때마다 ‘무언가 하는 중’이라고 옮기지 않아도 돼요. 雨が降っている는 지금 비가 내리는 상황에 쓸 수 있어요.\n\n사진의 필기도 함께 읽어 볼게요.\n\n- 暑いです（あついです）: 날씨가 더워요.\n- 寒いです（さむいです）: 날씨가 추워요.\n- 涼しいです（すずしいです）: 선선해요.\n- 暖かいです（あたたかいです）: 날씨가 따뜻해요. 음식의 따뜻함은 다음 대화의 温かい처럼 다른 한자를 쓸 수 있어요.\n- 急に寒くなりました（きゅうに さむく なりました）: 갑자기 추워졌어요.\n- 冷え込む（ひえこむ）: 추위가 심해지다/기온이 뚝 떨어지다.\n- 肌寒い（はださむい）: 조금 쌀쌀하다. 원본 메모는 ‘はだ寒い’예요.\n- 猛暑（もうしょ）: 무더위, 酷暑（こくしょ）: 혹독한 더위. 둘은 같은 한자를 읽는 법 두 개가 아니라 서로 다른 단어예요.\n\n비·눈이 내릴 때는 降る（ふる）, 버스에서 내릴 때는 降りる（おりる）라고 해요. 같은 한자가 있어도 단어 전체를 함께 읽어 주세요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "비 오는 날, 따뜻한 것을 먹자고 해요",
+      "goal": "비 오는 날, 따뜻한 것을 먹자고 해요",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "来週から雨の降る日が多くなるそうです。",
+              "reading": "らいしゅうから あめの ふる ひが おおくなるそうです。",
+              "meaning": "다음 주부터 비가 오는 날이 많아진다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "雨の降る日는 비가 오는 날이에요. 명사를 꾸미는 이 부분에서는 雨が降る日の が 대신 の가 쓰였어요. 그런 날이 많아진다는 소식을 전해요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "そうですね。私もニュースで聞きました。",
+              "reading": "そうですね。わたしも ニュースで ききました。",
+              "meaning": "그러네요. 저도 뉴스에서 들었어요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-03"
+        },
+        {
+          "type": "text",
+          "text": "私も의 も는 나도예요. ニュースで는 정보를 얻은 매체를 알려 줘요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "なんか、温かいものでも食べたいですね。",
+              "reading": "なんか、あたたかい ものでも たべたいですね。",
+              "meaning": "뭔가 따뜻한 것이라도 먹고 싶네요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-05"
+        },
+        {
+          "type": "text",
+          "text": "温かいもの는 따뜻한 음식 같은 것이에요. でも는 여기서 하지만이 아니라 무엇 하나를 가볍게 예로 드는 말이에요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-06"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "よかったら、一緒に食べに行きませんか。",
+              "reading": "よかったら、いっしょに たべに いきませんか。",
+              "meaning": "괜찮으면 같이 먹으러 가지 않을래요?"
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-07"
+        },
+        {
+          "type": "text",
+          "text": "よかったら가 상대에게 선택할 여지를 줘요. 食べに行く는 먹으러 가다예요. 먹어요라는 食べます에서 ます를 빼고 に行く를 붙여요.\n\n\n\n말의 순서는 날씨 소식 → 맞장구 → 먹고 싶은 것 → 함께 가자는 초대예요. 일기예보 이야기를 했다고 꼭 이 초대를 해야 한다는 규칙은 아니고, 대화를 이어 보는 수업의 예예요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-08"
+        }
+      ]
+    },
+    {
+      "id": "lesson-06",
+      "title": "더운 날, 시원한 것을 마시자고 해요",
+      "goal": "더운 날, 시원한 것을 마시자고 해요",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "今日33度ですよ。",
+              "reading": "きょう さんじゅうさんどですよ。",
+              "meaning": "오늘 33도예요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-06-01"
+        },
+        {
+          "type": "text",
+          "text": "인쇄문에는 뒤에 そうです가 없어요. 따라서 이 문장 자체를 전해 들은 표현으로 분류하지 않아요. ですよ로 정보를 알려 줘요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "そうですね。",
+              "reading": "そうですね。",
+              "meaning": "그러네요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-06-03"
+        },
+        {
+          "type": "text",
+          "text": "상대 말에 동의하거나 받아 주는 짧은 말이에요. そうだ라는 전언 문형과 모양이 비슷해도 여기서는 맞장구예요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "何か冷たいものでも飲みたいですね。",
+              "reading": "なにか つめたい ものでも のみたいですね。",
+              "meaning": "뭔가 차가운 것이라도 마시고 싶네요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-06-05"
+        },
+        {
+          "type": "text",
+          "text": "날씨가 더우니 차가운 음료를 떠올려요. 飲む → 飲みます → 飲みたい로 마시고 싶다는 뜻을 만들어요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-06"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "よかったら、一緒に飲みに行きませんか。",
+              "reading": "よかったら、いっしょに のみに いきませんか。",
+              "meaning": "괜찮으면 같이 마시러 가지 않을래요?"
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-06-07"
+        },
+        {
+          "type": "text",
+          "text": "앞에서 말한 차가운 음료를 마시러 가자는 초대예요. 이 대화만으로 술을 마시자는 뜻이라고 확정하지 않아요.\n\n\n\n날씨가 추울 때의 温かいもの를, 더울 때에는 冷たいもの로 바꿨어요. 문장 전체를 따로 외우기보다 식사 食べに → 음료 飲みに로 달라지는 부분을 찾아보세요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-08"
+        }
+      ]
+    },
+    {
+      "id": "lesson-07",
+      "title": "세일 소식에서 쇼핑 초대로 이어 가요",
+      "goal": "세일 소식에서 쇼핑 초대로 이어 가요",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "明日からセールだそうですよ。",
+              "reading": "あしたから セールだそうですよ。",
+              "meaning": "내일부터 세일이라고 해요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-07-01"
+        },
+        {
+          "type": "text",
+          "text": "セール은 명사예요. 세일이다라는 내용을 전하므로 だそうです가 돼요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "そうですね、私もニュースで見ました。",
+              "reading": "そうですね、わたしも ニュースで みました。",
+              "meaning": "그러네요. 저도 뉴스에서 봤어요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-07-03"
+        },
+        {
+          "type": "text",
+          "text": "앞 대화의 聞きました와 달리 여기서는 見ました예요. 정보의 출처를 알고 있다며 대화를 이어 가요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "何か新しいシャツでも買いたいですね。",
+              "reading": "なにか あたらしい シャツでも かいたいですね。",
+              "meaning": "새 셔츠 같은 것이라도 사고 싶네요."
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-07-05"
+        },
+        {
+          "type": "text",
+          "text": "新しい가 셔츠를 꾸며요. シャツでも는 셔츠를 가벼운 선택지로 들어 보는 표현이에요.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-06"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "よかったら、一緒に買いに行きませんか。",
+              "reading": "よかったら、いっしょに かいに いきませんか。",
+              "meaning": "괜찮으면 같이 사러 가지 않을래요?",
+              "role": "question"
+            }
+          ],
+          "sourceIds": [
+            "S159",
+            "S162",
+            "S164"
+          ],
+          "provenance": "source",
+          "id": "lesson-07-07"
+        },
+        {
+          "type": "text",
+          "text": "買います에서 ます를 뺀 買い에 に行く를 붙여 사러 가다라고 해요. 전체는 함께 가자는 초대예요.\n\n\n\n…ませんか는 이 장면에서는 ‘하지 않나요?’라고 사실을 캐묻는 말이 아니라 함께 하지 않을래요?라는 초대예요. よかったら를 붙이면 ‘괜찮으면’ 하고 상대가 선택할 여지를 줄 수 있어요. 상대가 거절하면 다른 날을 제안하거나 대화를 마칠 수도 있겠죠.",
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-08"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘더워졌네요. 괜찮으면 시원한 물이라도 마실래요?’라고 말해 보세요.",
+            "explanation": "예시 답변은 暑くなりましたね。よかったら、冷たい水でも飲みませんか。입니다.\n\n읽기  あつく なりましたね。よかったら、つめたい みずでも のみませんか。\n\n뜻  더워졌네요. 괜찮으면 시원한 물이라도 마시지 않을래요?\n\n暑い의 끝을 く로 바꿔 날씨 변화를 말해요. よかったら가 상대에게 선택할 여지를 줘요."
+          },
+          "sourceIds": [
+            "S162"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "寒いです와 寒くなりました는 무엇이 달라요?",
+            "explanation": "寒いです(さむいです)는 지금 춥다는 상태예요. 寒くなりました(さむく なりました)는 전보다 추운 상태로 바뀌었다는 변화예요."
+          },
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "가게가 늘어나 번화해졌어요. にぎやかくなりました라고 해도 될까요?",
+            "explanation": "이 기본 문형에서는 にぎやかになりました라고 해요. にぎやか는 な형용사라 に를 붙여요. 多い 같은 い형용사가 多くなる로 바뀌는 것과 구분해요."
+          },
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 3",
+          "reflection": {
+            "prompt": "温かいものでも의 でも는 하지만일까요?",
+            "explanation": "아니에요. 따뜻한 것이라도/같은 것이라도 하고 가벼운 선택지를 들어 보는 말이에요. 이 대화에서는 温かいもの를 먹고 싶다는 뜻이에요."
+          },
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "practice-04"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 4",
+          "reflection": {
+            "prompt": "飲みに行きませんか를 봤어요. 마시러 가는 목적은 어느 부분일까요?",
+            "explanation": "飲みに(のみに)가 마시러라는 목적이에요. 飲みます에서 ます를 뺀 飲みに に行く를 붙였어요. 飲みますに行く로 만들지 않아요."
+          },
+          "sourceIds": [
+            "lesson-16"
+          ],
+          "provenance": "supplement",
+          "id": "practice-05"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-16",
+      "label": "기존 일본어 학습 노트 16단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S159",
+      "label": "추워졌네요 p96"
+    },
+    {
+      "id": "S162",
+      "label": "날씨와 초대 p6"
+    },
+    {
+      "id": "S164",
+      "label": "날씨와 초대 p6"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "weather-and-invitations-word-001",
+      "word": "一緒",
+      "reading": "いっしょ",
+      "meaning": "함께",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-002",
+      "word": "今",
+      "reading": "いま",
+      "meaning": "지금",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-003",
+      "word": "今日",
+      "reading": "きょう",
+      "meaning": "오늘",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-004",
+      "word": "何",
+      "reading": "なに／なん",
+      "meaning": "무엇",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-005",
+      "word": "入る",
+      "reading": "はいる",
+      "meaning": "들어가다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-006",
+      "word": "冷たい",
+      "reading": "つめたい",
+      "meaning": "차갑다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-007",
+      "word": "医者",
+      "reading": "いしゃ",
+      "meaning": "의사",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-008",
+      "word": "増えて",
+      "reading": "ふえて",
+      "meaning": "늘어나서",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-009",
+      "word": "多い",
+      "reading": "おおい",
+      "meaning": "많다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-010",
+      "word": "多く",
+      "reading": "おおく",
+      "meaning": "많이·많은 상태로",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-011",
+      "word": "天気",
+      "reading": "てんき",
+      "meaning": "날씨",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-012",
+      "word": "寒い",
+      "reading": "さむい",
+      "meaning": "날씨가 춥다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-013",
+      "word": "寒く",
+      "reading": "さむく",
+      "meaning": "추워지거나 추운 상태로",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-014",
+      "word": "店",
+      "reading": "みせ",
+      "meaning": "가게",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-015",
+      "word": "明日",
+      "reading": "あした",
+      "meaning": "내일",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-016",
+      "word": "昔",
+      "reading": "むかし",
+      "meaning": "옛날",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-017",
+      "word": "暑い",
+      "reading": "あつい",
+      "meaning": "날씨가 덥다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-018",
+      "word": "暑く",
+      "reading": "あつく",
+      "meaning": "더워지거나 더운 상태로",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-019",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-020",
+      "word": "来週",
+      "reading": "らいしゅう",
+      "meaning": "다음 주",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-021",
+      "word": "水",
+      "reading": "みず",
+      "meaning": "물",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-022",
+      "word": "温かい",
+      "reading": "あたたかい",
+      "meaning": "따뜻하다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-023",
+      "word": "私",
+      "reading": "わたし",
+      "meaning": "나·저",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-024",
+      "word": "聞きました",
+      "reading": "ききました",
+      "meaning": "들었습니다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-025",
+      "word": "行きません",
+      "reading": "いきません",
+      "meaning": "가지 않습니다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-026",
+      "word": "行く",
+      "reading": "いく",
+      "meaning": "가다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-027",
+      "word": "車",
+      "reading": "くるま",
+      "meaning": "차",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-028",
+      "word": "降る",
+      "reading": "ふる",
+      "meaning": "비나 눈이 내리다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-029",
+      "word": "雨",
+      "reading": "あめ",
+      "meaning": "비",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-030",
+      "word": "風",
+      "reading": "かぜ",
+      "meaning": "바람",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-031",
+      "word": "飲みます",
+      "reading": "のみます",
+      "meaning": "마십니다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-032",
+      "word": "飲みません",
+      "reading": "のみません",
+      "meaning": "마시지 않습니다",
+      "note": ""
+    },
+    {
+      "id": "weather-and-invitations-word-033",
+      "word": "飲む",
+      "reading": "のむ",
+      "meaning": "마시다",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-16",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S159",
+      "status": "covered",
+      "pageIds": [
+        "lesson-02",
+        "lesson-03",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S162",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S164",
+      "status": "covered",
+      "pageIds": [
+        "lesson-02",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    }
+  ]
+}

@@ -1,0 +1,853 @@
+{
+  "id": "state-permission-ability",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 8권",
+  "title": "상태를 설명하고 허락을 구해요",
+  "subtitle": "결과 상태·순서·허가·금지",
+  "level": "입문",
+  "minutes": 24,
+  "coverColor": "#446582",
+  "summary": "지금 보이는 상태를 말하고 무엇을 해도 되는지 물어요.",
+  "objectives": [
+    "지금 보이는 상태를 말하고 무엇을 해도 되는지 물어요."
+  ],
+  "prerequisites": [
+    "일본어 7권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "ている의 결과 상태를 이해하기",
+      "goal": "지금 보이는 상태를 말하고 무엇을 해도 되는지 물어요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "여기서 사진을 찍어도 돼요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "ここで写真を撮ってもいいですか。",
+              "reading": "ここで しゃしんを とっても いいですか。",
+              "meaning": "여기서 사진을 찍어도 됩니까?",
+              "role": "question"
+            },
+            {
+              "ja": "はい、ここで撮ってもいいです。",
+              "reading": "はい、ここで とっても いいです。",
+              "meaning": "네, 여기서 찍어도 됩니다.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S080"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "text",
+          "text": "窓が開いています。는 창문이 열려 있습니다. 開く는 창문이 닫힘에서 열림으로 바뀌는 동사다. 여기서는 열리는 동작이 계속 진행 중이라기보다 변화가 끝난 뒤 열린 상태가 이어짐을 말한다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "수업 표현",
+            "사건의 관점",
+            "지금의 뜻"
+          ],
+          "rows": [
+            [
+              "ケーキを切っています",
+              "자르는 동작 진행",
+              "케이크를 자르고 있다"
+            ],
+            [
+              "シャツを着ています",
+              "입은 뒤 착용 상태",
+              "셔츠를 입고 있다"
+            ],
+            [
+              "時計が壊れています",
+              "고장 난 뒤 상태",
+              "시계가 고장 나 있다"
+            ],
+            [
+              "財布が落ちています",
+              "떨어진 뒤 상태",
+              "지갑이 떨어져 있다"
+            ],
+            [
+              "結婚しています",
+              "결혼한 뒤 상태",
+              "결혼한 상태다"
+            ],
+            [
+              "知っています",
+              "알게 된 뒤 지식 상태",
+              "알고 있다"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        },
+        {
+          "type": "text",
+          "text": "“결혼하고 있습니다”를 결혼식 진행 중으로만 읽지 않는다. 知っています의 기본 부정은 知りません이다. 반면 結婚しています의 부정은 結婚していません으로 자연스럽게 쓴다. 모든 ている의 부정을 똑같이 예외 처리하지 않는다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "내가 바꾸는 행동과 사물의 변화",
+      "goal": "내가 바꾸는 행동과 사물의 변화",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "보충 대비: 窓を開けます는 사람이 창문을 여는 행동, 窓が開きます는 창문이 열리는 변화다. 開ける(2그룹)와 開く(1그룹)를 구별한다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "窓が開いています는 현재 열린 상태에 초점을 둔다. 누가 열었는지는 말하지 않는다. 窓を開けています는 주어가 창문을 여는 중인지 열어 둔 상태인지 문맥을 봐야 한다. 누군가 목적을 갖고 열어 놓은 결과를 강조하는 てある는 12에서 이어 배운다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "やすい·にくい — 하기 쉬움·어려움",
+      "goal": "やすい·にくい — 하기 쉬움·어려움",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "ます어간에 붙인다. 歩く→歩きます→歩きやすい/歩きにくい. 食べる→食べやすい/食べにくい다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "歩きやすい靴をはいています。",
+              "reading": "あるきやすいくつをはいています。",
+              "meaning": "걷기 편한 신발을 신고 있습니다."
+            }
+          ],
+          "sourceIds": [
+            "S071"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "text",
+          "text": "歩きやすい가 靴를 꾸미고, はいています가 착용 상태를 나타낸다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-03"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "ガラスのコップは割れやすい。",
+              "reading": "ガラスのコップはわれやすい。",
+              "meaning": "유리컵은 잘 깨진다."
+            }
+          ],
+          "sourceIds": [
+            "S072"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-04"
+        },
+        {
+          "type": "text",
+          "text": "“쉽다”가 사람에게 편리하다는 뜻만은 아니다. 일이 쉽게 발생하는 성질도 말한다. 割れる는 깨지다, 割る는 깨뜨리다다.\n\nやすい·にくい 전체는 い형용사처럼 활용한다. 보충: この靴は歩きにくかったです。 — 이 신발은 걷기 불편했습니다. 歩きにくい→歩きにくかった다. 가격의 安い와 동사에 붙는 やすい는 문장 속 기능을 구별한다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-05"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "てしまう — 완료와 유감",
+      "goal": "てしまう — 완료와 유감",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "自転車が壊れてしまって歩いてきました。",
+              "reading": "じてんしゃがこわれてしまってあるいてきました。",
+              "meaning": "자전거가 고장 나 버려서 걸어왔습니다."
+            }
+          ],
+          "sourceIds": [
+            "S073"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "壊れてしまって는 의도하지 않은 결과와 유감을, 歩いてきました는 걸어왔다는 이동을 말한다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "パスポートを忘れてしまいました。",
+              "reading": "パスポートをわすれてしまいました。",
+              "meaning": "여권을 잊어 버렸습니다."
+            }
+          ],
+          "sourceIds": [
+            "S074"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-03"
+        },
+        {
+          "type": "text",
+          "text": "忘れる는 2그룹이어서 忘れて＋しまいました다. しまう의 과거 정중형이 しまいました다.\n\n항상 나쁜 사건만 뜻하지 않는다. 보충: 宿題を全部やってしまいました。 — 숙제를 전부 끝내 버렸습니다. 끝까지 완료했다는 느낌이다. 회화의 ちゃう/じゃう는 てしまう/でしまう의 줄어든 형태다. 読んでしまう→読んじゃう. 먼저 원래 형태를 알아야 줄임말도 읽힌다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "前に·てから·たあと — 순서와 접속",
+      "goal": "前に·てから·たあと — 순서와 접속",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "표현",
+            "붙는 형태",
+            "보충 예"
+          ],
+          "rows": [
+            [
+              "…하기 전에",
+              "사전형＋前に",
+              "食べる前に手を洗います。먹기 전에 손을 씻습니다."
+            ],
+            [
+              "…하고 나서",
+              "て형＋から",
+              "手を洗ってから食べます。손을 씻고 나서 먹습니다."
+            ],
+            [
+              "…한 뒤",
+              "た형＋あとで",
+              "食べたあとで薬を飲みます。먹은 뒤 약을 먹습니다."
+            ],
+            [
+              "명사의 전·후",
+              "명사＋の前/のあと",
+              "会議の前に / 食事のあとで"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "てから는 앞 행동이 끝난 다음이라는 순서를 드러내고, たあとでは 그 뒤 시점을 잡는다. 많이 겹치지만 뒤 행동의 시간 간격·강조에 따라 자연스러운 표현이 달라진다. 前に 앞을 과거라고 た형으로 바꾸지 않는다.\n\nS073·S077의 “이제 무엇을 할 건가요?” 아래 出かけました가 있으나 실제 미래 답변에서는 洗濯をしてから出かけます로 맞춘다. 원문의 예문 시제와 현재 질문에 맞는 답은 구별한다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-06",
+      "title": "허가·금지·부탁은 서로 다른 행동이다",
+      "goal": "허가·금지·부탁은 서로 다른 행동이다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "기능",
+            "틀",
+            "예"
+          ],
+          "rows": [
+            [
+              "허가 묻기",
+              "て형＋もいいですか",
+              "写真を撮ってもいいですか。사진을 찍어도 될까요?"
+            ],
+            [
+              "허가하기",
+              "て형＋もいいです",
+              "撮ってもいいです。찍어도 됩니다."
+            ],
+            [
+              "규칙상 금지",
+              "て형＋はいけません",
+              "撮ってはいけません。찍으면 안 됩니다."
+            ],
+            [
+              "해 달라는 부탁",
+              "て형＋ください",
+              "外で話してください。밖에서 말해 주세요."
+            ]
+          ],
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "ここは図書館ですから、騒いではいけません。",
+              "reading": "ここはとしょかんですから、さわいではいけません。",
+              "meaning": "여기는 도서관이므로 떠들면 안 됩니다."
+            }
+          ],
+          "sourceIds": [
+            "S078"
+          ],
+          "provenance": "source",
+          "id": "lesson-06-02"
+        },
+        {
+          "type": "text",
+          "text": "騒ぐ→騒いで다. “소란을 피우지 말라”와 “어떤 말도 하지 말라”는 의미가 다르므로 話す로 바꾸면 범위도 달라진다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-03"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "ここに捨ててはいけません。あそこのごみ箱に捨ててください。",
+              "reading": "ここにすててはいけません。あそこのごみはこにすててください。",
+              "meaning": "여기에 버리면 안 됩니다."
+            }
+          ],
+          "sourceIds": [
+            "S078"
+          ],
+          "provenance": "source",
+          "id": "lesson-06-04"
+        },
+        {
+          "type": "text",
+          "text": "저기 쓰레기통에 버려 주세요. 금지 후 가능한 대안을 준다. 버리는 도착 지점은 に, 행동 장소를 묻는 “어디에서?”는 で다.\n\n도서관·영화관의 규칙은 수업 상황의 설정이다. “조용하므로 음료 반입 금지”처럼 원문의 인과가 약한 곳은 구체적인 규칙을 말하는 편이 자연스럽다. 실제 시설의 모든 규칙으로 일반화하지 않는다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-05"
+        }
+      ]
+    },
+    {
+      "id": "lesson-07",
+      "title": "가능은 허가와 다르다",
+      "goal": "가능은 허가와 다르다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "名詞＋ができます 또는 사전형＋ことができます다. 수업: 本を読むことができます — 책을 읽을 수 있습니다. 読むこと가 읽는 행동을 묶고, できます가 가능을 서술한다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-01"
+        },
+        {
+          "type": "text",
+          "text": "ピアノができます는 피아노를 할 수 있다, 더 구체적으로 ピアノを弾くことができます는 피아노를 칠 수 있다다. “할 수 있다”는 능력이나 상황상 가능을 말하며 “해도 된다”라는 허가와 항상 같은 것은 아니다. 카메라를 다룰 수 있어도 촬영 허가가 없을 수 있다.\n\n가능 부정은 できません, 과거는 できました, 과거 부정은 できませんでした다. 익숙해지면 読める·食べられる 같은 가능형으로도 말할 수 있지만, 현재는 자료의 ことができる 접속을 먼저 이해한다.",
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-02"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "이번에는 사진을 찍으면 안 되는 장소입니다. 어떻게 답하나요?",
+            "explanation": "예시 답변은 ここでは写真を撮ってはいけません。입니다.\n\n읽기  ここでは しゃしんを とっては いけません。\n\n뜻  여기서는 사진을 찍으면 안 됩니다.\n\n撮って 뒤에 はいけません을 붙여 그 장소의 금지 규칙을 설명해요."
+          },
+          "sourceIds": [
+            "S080"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "写真を撮ることができます와 撮ってもいいです는?",
+            "explanation": "앞은 사진을 찍을 능력·상황상 가능, 뒤는 허가다. 같은 장소에서도 카메라 기능은 가능하지만 촬영 규칙은 금지일 수 있다."
+          },
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "밥을 먹은 뒤 약을 먹는다고 할 때?",
+            "explanation": "ご飯を食べたあとで薬を飲みます。あとで 앞은 た형 食べた다. 食べてから薬を飲みます도 앞뒤 순서를 표현할 수 있다."
+          },
+          "sourceIds": [
+            "lesson-08"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-08",
+      "label": "기존 일본어 학습 노트 08단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S071",
+      "label": "착용·결과 상태와 긴 답변 p44"
+    },
+    {
+      "id": "S072",
+      "label": "상태와 やすい・にくい 연습 p45"
+    },
+    {
+      "id": "S073",
+      "label": "유감·대표 행동·전후 순서 p47"
+    },
+    {
+      "id": "S074",
+      "label": "순서·유감·たり 빈칸 p48"
+    },
+    {
+      "id": "S075",
+      "label": "순서 연습 정답·필기 p48"
+    },
+    {
+      "id": "S076",
+      "label": "착용 문형 재수록 p49"
+    },
+    {
+      "id": "S077",
+      "label": "완료·순서 문형 재수록 p52"
+    },
+    {
+      "id": "S078",
+      "label": "허가·금지·가능 p54"
+    },
+    {
+      "id": "S079",
+      "label": "허가·가능·이유 연습 p55"
+    },
+    {
+      "id": "S080",
+      "label": "금지·가능 어휘 p56"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "state-permission-ability-word-001",
+      "word": "ごみ箱",
+      "reading": "ごみばこ",
+      "meaning": "쓰레기통",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-002",
+      "word": "会議",
+      "reading": "かいぎ",
+      "meaning": "회의",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-003",
+      "word": "写真",
+      "reading": "しゃしん",
+      "meaning": "사진",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-004",
+      "word": "切って",
+      "reading": "きって",
+      "meaning": "자르고",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-005",
+      "word": "前",
+      "reading": "まえ",
+      "meaning": "앞",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-006",
+      "word": "図書館",
+      "reading": "としょかん",
+      "meaning": "도서관",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-007",
+      "word": "安い",
+      "reading": "やすい",
+      "meaning": "싸다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-008",
+      "word": "宿題",
+      "reading": "しゅくだい",
+      "meaning": "숙제",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-009",
+      "word": "忘れる",
+      "reading": "わすれる",
+      "meaning": "잊다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-010",
+      "word": "撮って",
+      "reading": "とって",
+      "meaning": "찍고",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-011",
+      "word": "撮る",
+      "reading": "とる",
+      "meaning": "사진을 찍다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-012",
+      "word": "時",
+      "reading": "とき",
+      "meaning": "때",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-013",
+      "word": "時計",
+      "reading": "とけい",
+      "meaning": "시계",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-014",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-015",
+      "word": "歩きます",
+      "reading": "あるきます",
+      "meaning": "걷습니다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-016",
+      "word": "歩く",
+      "reading": "あるく",
+      "meaning": "걷다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-017",
+      "word": "洗って",
+      "reading": "あらって",
+      "meaning": "씻고",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-018",
+      "word": "着て",
+      "reading": "きて",
+      "meaning": "입고",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-019",
+      "word": "窓",
+      "reading": "まど",
+      "meaning": "창문",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-020",
+      "word": "箱",
+      "reading": "はこ",
+      "meaning": "상자",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-021",
+      "word": "結婚",
+      "reading": "けっこん",
+      "meaning": "결혼",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-022",
+      "word": "自転車",
+      "reading": "じてんしゃ",
+      "meaning": "자전거",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-023",
+      "word": "話す",
+      "reading": "はなす",
+      "meaning": "말하다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-024",
+      "word": "読む",
+      "reading": "よむ",
+      "meaning": "읽다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-025",
+      "word": "読める",
+      "reading": "よめる",
+      "meaning": "읽을 수 있다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-026",
+      "word": "財布",
+      "reading": "さいふ",
+      "meaning": "지갑",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-027",
+      "word": "車",
+      "reading": "くるま",
+      "meaning": "차",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-028",
+      "word": "開く",
+      "reading": "あく",
+      "meaning": "열리다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-029",
+      "word": "開けて",
+      "reading": "あけて",
+      "meaning": "열고",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-030",
+      "word": "開ける",
+      "reading": "あける",
+      "meaning": "열다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-031",
+      "word": "靴",
+      "reading": "くつ",
+      "meaning": "신발",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-032",
+      "word": "食べて",
+      "reading": "たべて",
+      "meaning": "먹고",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-033",
+      "word": "食べる",
+      "reading": "たべる",
+      "meaning": "먹다",
+      "note": ""
+    },
+    {
+      "id": "state-permission-ability-word-034",
+      "word": "飲みます",
+      "reading": "のみます",
+      "meaning": "마십니다",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-08",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S071",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S072",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S073",
+      "status": "covered",
+      "pageIds": [
+        "lesson-04"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S074",
+      "status": "covered",
+      "pageIds": [
+        "lesson-04"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S075",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S076",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S077",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S078",
+      "status": "covered",
+      "pageIds": [
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S079",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S080",
+      "status": "reference",
+      "pageIds": [
+        "lesson-01",
+        "practice"
+      ],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    }
+  ]
+}

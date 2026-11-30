@@ -1,0 +1,1132 @@
+{
+  "id": "plain-form-and-invitations",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 12권",
+  "title": "함께하자고 권하고 사정을 설명해요",
+  "subtitle": "초대·수락·거절·んです",
+  "level": "입문",
+  "minutes": 33,
+  "coverColor": "#446582",
+  "summary": "자연스럽게 초대에 답하고 이유나 배경을 말한 뒤 경험과 준비 표현을 연습해요.",
+  "objectives": [
+    "자연스럽게 초대에 답하고 이유나 배경을 말한 뒤 경험과 준비 표현을 연습해요."
+  ],
+  "prerequisites": [
+    "일본어 11권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "초대·함께 결정·도움 제안을 구별한다",
+      "goal": "자연스럽게 초대에 답하고 이유나 배경을 말한 뒤 경험과 준비 표현을 연습해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "주말에 같이 영화를 볼래요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "週末、一緒に映画を見ませんか。",
+              "reading": "しゅうまつ、いっしょに えいがを みませんか。",
+              "meaning": "주말에 같이 영화를 보지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "すみません。その日は予定があるんです。",
+              "reading": "すみません。その ひは よていが あるんです。",
+              "meaning": "미안해요. 그날은 일정이 있어요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S114"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "표현",
+            "기본 역할",
+            "보충 예"
+          ],
+          "rows": [
+            [
+              "ます어간＋ませんか",
+              "함께 하자는 완곡한 초대",
+              "コーヒーを飲みに行きませんか。커피 마시러 가지 않을래요?"
+            ],
+            [
+              "ます어간＋ましょう",
+              "함께 하자는 제안",
+              "一緒に行きましょう。함께 갑시다."
+            ],
+            [
+              "ます어간＋ましょうか",
+              "함께 정하기 / 내가 해 줄까",
+              "何を見ましょうか。무엇을 볼까요?"
+            ],
+            [
+              "명사＋でもどうですか",
+              "한 가지 후보를 부드럽게 제시",
+              "ランチでもどうですか。점심이라도 어떠세요?"
+            ],
+            [
+              "보통형의 た＋ら",
+              "조건·상황 제시",
+              "よかったら。괜찮다면."
+            ]
+          ],
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "text",
+          "text": "ませんか는 단순 부정 여부를 묻는 것처럼 보이지만 초대 문맥에서 “같이 하지 않을래요?”다. ましょうか는 荷物を持ちましょうか처럼 “짐을 들어 드릴까요?”라는 도움 제안도 된다. 주어와 장면을 본다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "수락은 기쁨·선택·배려로 이어진다",
+      "goal": "수락은 기쁨·선택·배려로 이어진다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "수업 S115: 映画を見に行きませんか。→ いいですね。映画、大好きです。何を見ましょうか。 — 영화 보러 가지 않을래요? 좋네요. 영화를 정말 좋아해요. 무엇을 볼까요?\n\n見に行く는 목적 이동, いいですね는 긍정 반응, 大好き는 강한 선호, 何を見ましょうか는 함께 작품을 정하는 질문이다. 원문의 “映画、大好きです”는 회화에서 は/が가 생략된 표현이다.\n\nそれにしませんか는 그걸로 하지 않을까요라는 선택이다. にする가 선택을 나타낸다. 楽しみです는 기대됩니다. 楽しいです라는 현재의 즐거움과 구별한다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "そのかわり、食事は私がおごります。",
+              "reading": "そのかわり、しょくじはわたしがおごります。",
+              "meaning": "그 대신 식사는 제가 살게요."
+            }
+          ],
+          "sourceIds": [
+            "S115"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-02"
+        },
+        {
+          "type": "text",
+          "text": "そのかわり가 상대에게 받은 표에 대한 보답을 잇고, 私が는 누가 사는지 초점이다. おごる는 한턱내다다. 私がもらってもいいですか는 제가 받아도 되는지 허가를 묻는다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "거절할 때는 무엇을 거절하는지 분명히 한다",
+      "goal": "거절할 때는 무엇을 거절하는지 분명히 한다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "私も行きたいですが、実は、今日は仕事が多くて、忙しいんです。明日なら大丈夫ですが、明日はどうですか。",
+              "reading": "わたしもいきたいですが、じつは、きょうはしごとがおおくて、いそがしいんです。あしたならだいじょうぶですが、あしたはどうですか。",
+              "meaning": "저도 가고 싶지만 사실 오늘은 일이 많아서 바빠요."
+            }
+          ],
+          "sourceIds": [
+            "S116"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "text",
+          "text": "내일이라면 괜찮은데 내일은 어떠세요?\n\n초대 자체를 싫어하는 것이 아니라 오늘이라는 시간이 어렵다. 그래서 대안도 다른 날짜다. 実は(사실은)가 배경 설명을 열고, 明日なら는 내일이라는 조건·화제로 대안을 낸다.\n\n취향이 문제면 焼肉が苦手なんです처럼 내용을 말한다. 苦手가 늘 알레르기·의학적 금지를 뜻하는 것은 아니다. せっかくですが는 상대의 좋은 제안에 감사하면서 어려움을 말하는 쿠션, また今度誘ってください는 다음에 다시 권해 달라는 관계 유지다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "せっかくですが、今日は都合が悪いんです。土曜日なら大丈夫です。",
+              "reading": "せっかくですが、きょうはつごうがわるいんです。どようびならだいじょうぶです。",
+              "meaning": "모처럼 제안해 주셨지만 오늘은 사정이 여의치 않아요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-03"
+        },
+        {
+          "type": "text",
+          "text": "토요일이라면 괜찮아요. 都合는 일정·사정이다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "んです는 상황의 배경을 설명한다",
+      "goal": "んです는 상황의 배경을 설명한다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "忙しいです는 바쁘다는 사실, 忙しいんです는 질문·상황에 대한 설명으로 그 사실을 꺼낸다. 한국어 “…거든요”가 자주 맞지만 매번 같은 번역을 강제하지 않는다. 정보가 없는 사람에게 상황을 풀어 줄 때 자연스럽다. 모든 문장에 붙이는 정중 꼬리가 아니다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "원래 정중 문장",
+            "설명형",
+            "왜 이렇게 되는가"
+          ],
+          "rows": [
+            [
+              "見ます",
+              "見るんです",
+              "동사 보통형＋んです"
+            ],
+            [
+              "飲みません",
+              "飲まないんです",
+              "부정 보통형을 유지"
+            ],
+            [
+              "会いました",
+              "会ったんです",
+              "과거 보통형을 유지"
+            ],
+            [
+              "高いです",
+              "高いんです",
+              "い형용사 보통형＋んです"
+            ],
+            [
+              "静かです",
+              "静かなんです",
+              "현재 긍정 だ→な"
+            ],
+            [
+              "学生です",
+              "学生なんです",
+              "명사 현재 긍정도 な"
+            ],
+            [
+              "学生でした",
+              "学生だったんです",
+              "과거 だった는 그대로"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        },
+        {
+          "type": "text",
+          "text": "静かだんです, 見ますんです는 만들지 않는다. どうしたんですか는 상대의 상황을 보고 “무슨 일이 있나요?”라고 설명을 구하는 질문이다. 더 격식 있는 형태로 のです가 있다.\n\n원문 S112의 来る 과거 정중형 오자는 来ました로 교정했다. 来ません는 부정이며 과거가 아니다. 이를 설명형으로 바꾸면 来たんです다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "활용표를 읽는 법 — 재료 형태와 뒤 문법",
+      "goal": "활용표를 읽는 법 — 재료 형태와 뒤 문법",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "S114의 ます·ない·て·た·たり·たら 표는 “같은 동사에 어떤 꼬리가 붙는지”를 정리한 지도다. 접속을 먼저 만들고 의미를 읽는다. 食べる의 재료는 食べ(어간), 食べない, 食べて, 食べた다. 行く는 行き, 行かない, 行って, 行った다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "table",
+          "title": "ます어간에서 확장",
+          "headers": [
+            "표현",
+            "보충 예",
+            "읽을 포인트"
+          ],
+          "rows": [
+            [
+              "たい",
+              "日本に行きたいです。일본에 가고 싶습니다.",
+              "내 희망; 부정 行きたくない"
+            ],
+            [
+              "方",
+              "この漢字の読み方。이 한자의 읽는 방법.",
+              "読み＋方; 방법이라는 명사"
+            ],
+            [
+              "やすい/にくい",
+              "読みやすい本。읽기 쉬운 책.",
+              "08의 성질 표현"
+            ],
+            [
+              "すぎる",
+              "食べすぎました。너무 많이 먹었습니다.",
+              "어간＋すぎる; すぎる가 활용"
+            ],
+            [
+              "ながら",
+              "聞きながら書きます。들으면서 씁니다.",
+              "07의 동시 행동"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        },
+        {
+          "type": "text",
+          "text": "ます를 제거한 어간이다. 読みます方·食べますすぎる로 만들지 않는다. すぎる 자체가 동사라 食べすぎない·食べすぎた로 바뀐다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-06",
+      "title": "하지 않아도 되는가, 꼭 해야 하는가",
+      "goal": "하지 않아도 되는가, 꼭 해야 하는가",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "표현",
+            "의미",
+            "보충 예"
+          ],
+          "rows": [
+            [
+              "ないでください",
+              "하지 말아 주세요",
+              "入らないでください。들어오지 말아 주세요."
+            ],
+            [
+              "なくてもいい",
+              "하지 않아도 된다",
+              "来なくてもいいです。오지 않아도 됩니다."
+            ],
+            [
+              "なくてはいけない",
+              "하지 않으면 안 된다 → 해야 한다",
+              "勉強しなくてはいけません。공부해야 합니다."
+            ],
+            [
+              "ない方がいい",
+              "안 하는 편이 좋다",
+              "夜は飲まない方がいいです。밤에는 마시지 않는 편이 좋습니다."
+            ]
+          ],
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-01"
+        },
+        {
+          "type": "text",
+          "text": "来なくてもいい는 “오면 안 된다”가 아니다. 와도 되지만 의무가 없다는 뜻이다. なくてはいけない는 부정 조건＋안 된다라서 해야 한다는 의무가 된다. ない方がいい는 조언이다. 같은 ない에서 시작해도 뒤 표현이 의미를 바꾼다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-07",
+      "title": "てみる·ておく·てある — 시도·준비·준비된 결과",
+      "goal": "てみる·ておく·てある — 시도·준비·준비된 결과",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "この料理を食べてみます。",
+              "reading": "このりょうりをたべてみます。",
+              "meaning": "이 요리를 먹어 보겠습니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-01"
+        },
+        {
+          "type": "text",
+          "text": "경험 삼아 시도한다. 見る의 한자 뜻인 보다로 직역하지 않는다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "会議の前に資料を読んでおきます。",
+              "reading": "かいぎのまえにしりょうをよんでおきます。",
+              "meaning": "회의 전에 자료를 읽어 둡니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-03"
+        },
+        {
+          "type": "text",
+          "text": "뒤의 필요를 위해 미리 준비한다. 会議の前に라는 미래 사용 장면과 잘 맞는다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "机の上に資料が置いてあります。",
+              "reading": "つくえのうえにしりょうがおいてあります。",
+              "meaning": "책상 위에 자료가 놓여 있습니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-05"
+        },
+        {
+          "type": "text",
+          "text": "누군가 의도적으로 놓아 둔 결과다. 타동사 置く의 て형을 쓴다. 단순 위치·상태인 資料があります, 상태를 말하는 窓が開いています와 관점이 다르다.\n\nておく는 준비하는 행동, てある는 의도적인 행동 후 결과 상태에 초점이다. “해 두다”라는 한국어 번역만 보고 두 형태를 섞지 않는다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-06"
+        }
+      ]
+    },
+    {
+      "id": "lesson-08",
+      "title": "た형으로 만드는 경험·조언·최근 완료",
+      "goal": "た형으로 만드는 경험·조언·최근 완료",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "예문 속 표현을 소리 내어 읽고, 아래 설명에서 그 표현이 맡은 역할을 찾아보세요.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-01"
+        },
+        {
+          "type": "text",
+          "text": "- たことがある: 해 본 경험. 보충: 京都に行ったことがあります。 — 교토에 가 본 적이 있습니다. 한 번의 지난 방문 사실인 行きました와 경험의 유무라는 초점이 다르다.\n- た方がいい: 하는 편이 좋다는 조언. 보충: 少し休んだ方がいいです。 — 조금 쉬는 편이 좋습니다. 재료가 た형이어도 이미 쉬었다는 뜻이 아니다.\n- たばかり: 한 지 얼마 되지 않았다는 화자의 느낌. 보충: 日本語の勉強を始めたばかりです。 — 일본어 공부를 시작한 지 얼마 안 됐습니다. 반드시 몇 분 전만 뜻하지 않고 기준에 따라 얼마 전도 가능하다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-09",
+      "title": "たら — 조건 또는 앞 일이 끝난 뒤",
+      "goal": "たら — 조건 또는 앞 일이 끝난 뒤",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "동사 た형＋ら다. 書いた→書いたら, 読んだ→読んだら, 来た→来たら다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-09-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "時間があったら、一緒に行きませんか。",
+              "reading": "じかんがあったら、いっしょにいきませんか。",
+              "meaning": "시간이 있으면 함께 가지 않을래요?"
+            }
+          ],
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-09-02"
+        },
+        {
+          "type": "text",
+          "text": "아직 확인되지 않은 조건이다. 家に帰ったら、電話してください。 — 집에 돌아오면 전화해 주세요. 먼저 귀가한 뒤 연락하는 순서다. たら 안의 た를 보고 모두 과거라고 읽지 않는다.\n\nたらどうですか는 “…하면 어떨까요”라는 제안이다. 先生に聞いてみたらどうですか는 선생님께 물어보면 어떨까요다. 수업의 てみる와 たら가 함께 들어간다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-09-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-10",
+      "title": "수혜 표현은 다음 단원에서 시점을 잡는다",
+      "goal": "수혜 표현은 다음 단원에서 시점을 잡는다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "예문 속 표현을 소리 내어 읽고, 아래 설명에서 그 표현이 맡은 역할을 찾아보세요.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-10-01"
+        },
+        {
+          "type": "text",
+          "text": "てあげる·てくれる·てもらう는 누가 누구에게 도움을 주고 받는지 표현한다. 형태는 모두 て형에서 시작하지만 주어와 관점이 달라진다. 실제 부탁 대화와 함께 13에서 비교한다.",
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-10-02"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘내일은 일이 있거든요’라고 んです를 써서 이유를 말해 보세요.",
+            "explanation": "예시 답변은 明日は仕事があるんです。입니다.\n\n읽기  あしたは しごとが あるんです。\n\n뜻  내일은 일이 있거든요.\n\nある에 んです를 붙여 왜 어려운지 사정을 설명해요."
+          },
+          "sourceIds": [
+            "S114"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "“조용하거든요”와 “조용했거든요”는?",
+            "explanation": "静かなんです / 静かだったんです. な는 명사·な형용사 현재 긍정에 필요한 접속이며, 과거 だった에는 다시 な를 붙이지 않는다."
+          },
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "来なくてもいいです와 来なくてはいけません의 차이는?",
+            "explanation": "앞은 오지 않아도 된다는 의무 면제, 뒤는 반드시 와야 한다는 의무다. 来＋なくても / なくては를 구별한다."
+          },
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 3",
+          "reflection": {
+            "prompt": "資料を読んでおきます는 이미 읽어 둔 결과인가?",
+            "explanation": "이 형태만으로 이미 완료했다고 확정하지 않는다. 미리 읽어 두겠다는 행동·계획으로 읽을 수 있다. 완료를 말하면 読んでおきました, 의도적 준비 결과를 보여 주는 기본 문형은 てある와 구별한다."
+          },
+          "sourceIds": [
+            "lesson-12"
+          ],
+          "provenance": "supplement",
+          "id": "practice-04"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-12",
+      "label": "기존 일본어 학습 노트 12단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S111",
+      "label": "보통형 1 p47"
+    },
+    {
+      "id": "S112",
+      "label": "보통형 2 동사 p49"
+    },
+    {
+      "id": "S113",
+      "label": "책의 정중체·보통체 예시"
+    },
+    {
+      "id": "S114",
+      "label": "동사 활용 총정리 p76"
+    },
+    {
+      "id": "S115",
+      "label": "초대 수락 대화 SJPT 3부"
+    },
+    {
+      "id": "S116",
+      "label": "초대 거절 대화 p9"
+    },
+    {
+      "id": "S117",
+      "label": "거절 쿠션 표현과 설명문 p8"
+    },
+    {
+      "id": "S118",
+      "label": "んです 변환 필기 p50"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "plain-form-and-invitations-word-001",
+      "word": "一緒",
+      "reading": "いっしょ",
+      "meaning": "함께",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-002",
+      "word": "丈夫",
+      "reading": "じょうぶ",
+      "meaning": "튼튼하다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-003",
+      "word": "上",
+      "reading": "うえ",
+      "meaning": "위",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-004",
+      "word": "予定",
+      "reading": "よてい",
+      "meaning": "일정·예정",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-005",
+      "word": "京都",
+      "reading": "きょうと",
+      "meaning": "교토",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-006",
+      "word": "今",
+      "reading": "いま",
+      "meaning": "지금",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-007",
+      "word": "今度",
+      "reading": "こんど",
+      "meaning": "이번·다음 번",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-008",
+      "word": "今日",
+      "reading": "きょう",
+      "meaning": "오늘",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-009",
+      "word": "仕事",
+      "reading": "しごと",
+      "meaning": "일",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-010",
+      "word": "会議",
+      "reading": "かいぎ",
+      "meaning": "회의",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-011",
+      "word": "何",
+      "reading": "なに／なん",
+      "meaning": "무엇",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-012",
+      "word": "先生",
+      "reading": "せんせい",
+      "meaning": "선생님",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-013",
+      "word": "先生に",
+      "reading": "せんせいに",
+      "meaning": "선생님에게",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-014",
+      "word": "前",
+      "reading": "まえ",
+      "meaning": "앞",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-015",
+      "word": "勉強",
+      "reading": "べんきょう",
+      "meaning": "공부",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-016",
+      "word": "土曜日",
+      "reading": "どようび",
+      "meaning": "토요일",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-017",
+      "word": "多く",
+      "reading": "おおく",
+      "meaning": "많이·많은 상태로",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-018",
+      "word": "夜",
+      "reading": "よる",
+      "meaning": "밤",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-019",
+      "word": "大丈夫",
+      "reading": "だいじょうぶ",
+      "meaning": "괜찮다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-020",
+      "word": "好き",
+      "reading": "すき",
+      "meaning": "좋아하다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-021",
+      "word": "学生",
+      "reading": "がくせい",
+      "meaning": "학생",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-022",
+      "word": "家",
+      "reading": "いえ",
+      "meaning": "집",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-023",
+      "word": "少し",
+      "reading": "すこし",
+      "meaning": "조금",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-024",
+      "word": "料理",
+      "reading": "りょうり",
+      "meaning": "요리",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-025",
+      "word": "方",
+      "reading": "ほう",
+      "meaning": "쪽",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-026",
+      "word": "日本語",
+      "reading": "にほんご",
+      "meaning": "일본어",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-027",
+      "word": "明日",
+      "reading": "あした",
+      "meaning": "내일",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-028",
+      "word": "映画",
+      "reading": "えいが",
+      "meaning": "영화",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-029",
+      "word": "時",
+      "reading": "とき",
+      "meaning": "때",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-030",
+      "word": "時間",
+      "reading": "じかん",
+      "meaning": "시간",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-031",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-032",
+      "word": "机",
+      "reading": "つくえ",
+      "meaning": "책상",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-033",
+      "word": "楽",
+      "reading": "らく",
+      "meaning": "편하다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-034",
+      "word": "楽しい",
+      "reading": "たのしい",
+      "meaning": "즐겁다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-035",
+      "word": "私",
+      "reading": "わたし",
+      "meaning": "나·저",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-036",
+      "word": "窓",
+      "reading": "まど",
+      "meaning": "창문",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-037",
+      "word": "苦手",
+      "reading": "にがて",
+      "meaning": "서툴다·자신 없다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-038",
+      "word": "行きました",
+      "reading": "いきました",
+      "meaning": "갔습니다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-039",
+      "word": "行きません",
+      "reading": "いきません",
+      "meaning": "가지 않습니다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-040",
+      "word": "行く",
+      "reading": "いく",
+      "meaning": "가다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-041",
+      "word": "行った",
+      "reading": "いった",
+      "meaning": "갔다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-042",
+      "word": "行って",
+      "reading": "いって",
+      "meaning": "가고",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-043",
+      "word": "見ます",
+      "reading": "みます",
+      "meaning": "봅니다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-044",
+      "word": "見ません",
+      "reading": "みません",
+      "meaning": "보지 않습니다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-045",
+      "word": "見る",
+      "reading": "みる",
+      "meaning": "보다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-046",
+      "word": "読みます",
+      "reading": "よみます",
+      "meaning": "읽습니다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-047",
+      "word": "読んだ",
+      "reading": "よんだ",
+      "meaning": "읽었다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-048",
+      "word": "週末",
+      "reading": "しゅうまつ",
+      "meaning": "주말",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-049",
+      "word": "間",
+      "reading": "あいだ",
+      "meaning": "사이",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-050",
+      "word": "電話",
+      "reading": "でんわ",
+      "meaning": "전화",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-051",
+      "word": "静か",
+      "reading": "しずか",
+      "meaning": "조용하다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-052",
+      "word": "食べて",
+      "reading": "たべて",
+      "meaning": "먹고",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-053",
+      "word": "食べる",
+      "reading": "たべる",
+      "meaning": "먹다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-054",
+      "word": "飲まない",
+      "reading": "のまない",
+      "meaning": "마시지 않는다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-055",
+      "word": "飲みません",
+      "reading": "のみません",
+      "meaning": "마시지 않습니다",
+      "note": ""
+    },
+    {
+      "id": "plain-form-and-invitations-word-056",
+      "word": "高い",
+      "reading": "たかい",
+      "meaning": "비싸다·높다",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-12",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "lesson-08",
+        "lesson-09",
+        "lesson-10",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S111",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S112",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S113",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S114",
+      "status": "reference",
+      "pageIds": [
+        "lesson-01",
+        "practice"
+      ],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S115",
+      "status": "covered",
+      "pageIds": [
+        "lesson-02"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S116",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S117",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S118",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    }
+  ]
+}

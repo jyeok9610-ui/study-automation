@@ -1,0 +1,516 @@
+{
+  "id": "passive-and-causative",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 20권",
+  "title": "누가 했고 누가 영향을 받았는지 말해요",
+  "subtitle": "수동·사역·사역수동",
+  "level": "기초",
+  "minutes": 18,
+  "coverColor": "#446582",
+  "summary": "수동·사역·사역수동 문장에서 행동한 사람과 행동을 받거나 해야 했던 사람을 찾아요.",
+  "objectives": [
+    "수동·사역·사역수동 문장에서 행동한 사람과 행동을 받거나 해야 했던 사람을 찾아요."
+  ],
+  "prerequisites": [
+    "일본어 19권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "수동 — 내가 행동을 받는 쪽이에요",
+      "goal": "수동·사역·사역수동 문장에서 행동한 사람과 행동을 받거나 해야 했던 사람을 찾아요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "선생님에게 칭찬받았어요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "先生に褒められましたか。",
+              "reading": "せんせいに ほめられましたか。",
+              "meaning": "선생님에게 칭찬받았습니까?",
+              "role": "question"
+            },
+            {
+              "ja": "はい、先生に褒められました。",
+              "reading": "はい、せんせいに ほめられました。",
+              "meaning": "네, 선생님에게 칭찬받았습니다.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S173"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "先生が私を褒めました。",
+              "reading": "せんせいが わたしを ほめました。",
+              "meaning": "선생님이 저를 칭찬했어요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "text",
+          "text": "이 문장은 칭찬한 사람인 선생님에서 출발했어요. 이제 칭찬을 받은 나에서 출발해 볼게요.",
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "私は先生に褒められました。",
+              "reading": "わたしは せんせいに ほめられました。",
+              "meaning": "저는 선생님께 칭찬을 받았어요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-04"
+        },
+        {
+          "type": "text",
+          "text": "일어난 일은 같아요. 누구를 앞에 두고 설명하는지가 달라졌고, 褒める가 褒められる로 바뀌었어요. 이런 형태를 수동형이라고 해요. 이 예문에서 先生に는 누가 나에게 그 행동을 했는지 알려 줘요.\n\n수동형이 있다고 언제나 기분 나쁜 일을 당했다는 뜻은 아니에요. 지금의 칭찬 예문처럼 좋은 일을 말할 수도 있어요. 피해·불편의 느낌은 다른 문맥에서 생기기도 하니 모든 수동형을 ‘억지로 당함’으로만 읽지 마세요.",
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-05"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "사역 — 다른 사람이 어떤 행동을 하게 해요",
+      "goal": "사역 — 다른 사람이 어떤 행동을 하게 해요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "先生が学生に本を読ませました。",
+              "reading": "せんせいが がくせいに ほんを よませました。",
+              "meaning": "선생님이 학생에게 책을 읽게 했어요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "실제로 책을 읽는 사람은 학생이에요. 선생님은 학생이 읽도록 시킨 쪽이죠. 読む가 読ませる로 바뀌었어요. 다른 사람이 행동하도록 시키거나 허용하는 형태를 사역형이라고 해요.\n\n사역형 자체가 언제나 강요인 것은 아니에요. 상황에 따라 ‘하게 해 줌’이라는 허용도 나타낼 수 있어요. 지금은 누가 시키고 누가 실제로 행동하는지부터 찾아 주세요.",
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "사역수동 — 남이 시켜서 내가 해야 했어요",
+      "goal": "사역수동 — 남이 시켜서 내가 해야 했어요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "私は先生に本を読まされました。",
+              "reading": "わたしは せんせいに ほんを よまされました。",
+              "meaning": "저는 선생님이 시켜서 책을 읽어야 했어요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "text",
+          "text": "내가 원해서 읽었다기보다 누군가 시켜서 읽었다는 느낌이에요. 읽게 시킴을 받은 나에서 출발한다고 생각해 보세요. 이 모양을 사역수동형이라고 해요.",
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "원래 말",
+            "수동",
+            "사역",
+            "사역수동"
+          ],
+          "rows": [
+            [
+              "よむ（읽다）",
+              "よまれる",
+              "よませる",
+              "よまされる / よませられる"
+            ],
+            [
+              "たべる（먹다）",
+              "たべられる",
+              "たべさせる",
+              "たべさせられる"
+            ],
+            [
+              "する（하다）",
+              "される",
+              "させる",
+              "させられる"
+            ],
+            [
+              "くる（오다）",
+              "こられる",
+              "こさせる",
+              "こさせられる"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-03"
+        },
+        {
+          "type": "text",
+          "text": "같은 줄을 왼쪽부터 무조건 암송하기보다 내가 읽었나, 누가 읽게 했나, 누가 시켜서 내가 읽었나를 먼저 떠올려 주세요.",
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "S173의 전체 규칙표를 찾아볼 수 있게 옮겼어요",
+      "goal": "S173의 전체 규칙표를 찾아볼 수 있게 옮겼어요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "그룹·끝",
+            "수동",
+            "사역",
+            "사역수동"
+          ],
+          "rows": [
+            [
+              "1・う",
+              "わ＋れる",
+              "わ＋せる",
+              "わ＋される / わ＋せられる"
+            ],
+            [
+              "1・つ",
+              "た＋れる",
+              "た＋せる",
+              "た＋される / た＋せられる"
+            ],
+            [
+              "1・る",
+              "ら＋れる",
+              "ら＋せる",
+              "ら＋される / ら＋せられる"
+            ],
+            [
+              "1・ぬ",
+              "な＋れる",
+              "な＋せる",
+              "な＋される / な＋せられる"
+            ],
+            [
+              "1・む",
+              "ま＋れる",
+              "ま＋せる",
+              "ま＋される / ま＋せられる"
+            ],
+            [
+              "1・ぶ",
+              "ば＋れる",
+              "ば＋せる",
+              "ば＋される / ば＋せられる"
+            ],
+            [
+              "1・く",
+              "か＋れる",
+              "か＋せる",
+              "か＋される / か＋せられる"
+            ],
+            [
+              "1・ぐ",
+              "が＋れる",
+              "が＋せる",
+              "が＋される / が＋せられる"
+            ],
+            [
+              "1・す",
+              "さ＋れる",
+              "さ＋せる",
+              "さ＋せられる〔축약하지 않음〕"
+            ],
+            [
+              "2",
+              "る 제거＋られる",
+              "る 제거＋させる",
+              "る 제거＋させられる"
+            ],
+            [
+              "3・する",
+              "される",
+              "させる",
+              "させられる"
+            ],
+            [
+              "3・くる",
+              "こられる",
+              "こさせる",
+              "こさせられる"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "표의 わ＋れる 같은 것은 동사의 앞부분을 모두 지우고 われる라고 쓰라는 뜻이 아니에요. 예를 들어 かう는 마지막 う를 わ로 바꿔 かわれる이 돼요. よむ는 む를 ま로 바꿔 よまれる이 되고요.\n\n사역수동은 1그룹에서 짧은 형식과 긴 형식이 함께 보이지만, す로 끝나는 경우는 같은 방식으로 줄이지 않아요. 예를 들어 はなす → はなさせられる예요. 표를 보고 임의로 はなさされる라고 만들면 안 돼요.",
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "られる만 보고 뜻을 단정하면 헷갈려요",
+      "goal": "られる만 보고 뜻을 단정하면 헷갈려요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "19단원에서 みられる＝볼 수 있다라는 가능형을 만났죠. 그런데 수동 표에도 みる → みられる가 있어요.",
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "즉 모양이 같을 수 있어요. 어느 뜻인지는 문장에서 누가 어떤 행동을 하는지, 능력이 가능한지, 행동을 받는지를 함께 봐야 해요. られる가 보인다고 전부 수동이라고 외우거나, 반대로 전부 가능이라고 외우지 말아 주세요. 이 형태의 다른 사용은 필요한 문장에서 더 배워 가요.",
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘선생님이 학생에게 책을 읽게 했습니다’를 사역형으로 말해 보세요.",
+            "explanation": "예시 답변은 先生が学生に本を読ませました。입니다.\n\n읽기  せんせいが がくせいに ほんを よませました。\n\n뜻  선생님이 학생에게 책을 읽게 했습니다.\n\n先生가 읽게 한 쪽이고 学生가 실제로 읽은 쪽이에요. 読む는 読ませる로 바뀌어요."
+          },
+          "sourceIds": [
+            "S173"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "先生が学生に本を読ませました에서 실제로 읽은 사람은 누구인가요?",
+            "explanation": "학생이에요. 선생님은 읽게 한 쪽이고 読ませました(よませました)가 그 관계를 보여 줘요."
+          },
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "私は先生に本を読まされました는 내가 스스로 읽기로 했다는 말인가요?",
+            "explanation": "이 예문은 선생님이 시켜서 내가 읽어야 했다는 사역수동이에요. 読みました처럼 읽었다는 행동만 말한 것과 달라요."
+          },
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 3",
+          "reflection": {
+            "prompt": "みられる가 보이면 무조건 수동형인가요?",
+            "explanation": "아니에요. 2그룹에서는 가능형과 수동형의 모양이 같을 수 있어요. 앞뒤 문장과 행동하는 사람·행동을 받는 사람을 함께 봐야 해요."
+          },
+          "sourceIds": [
+            "lesson-20"
+          ],
+          "provenance": "supplement",
+          "id": "practice-04"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-20",
+      "label": "기존 일본어 학습 노트 20단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S173",
+      "label": "수동·사역·사역수동 p69"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "passive-and-causative-word-001",
+      "word": "先生",
+      "reading": "せんせい",
+      "meaning": "선생님",
+      "note": ""
+    },
+    {
+      "id": "passive-and-causative-word-002",
+      "word": "先生に",
+      "reading": "せんせいに",
+      "meaning": "선생님에게",
+      "note": ""
+    },
+    {
+      "id": "passive-and-causative-word-003",
+      "word": "学生",
+      "reading": "がくせい",
+      "meaning": "학생",
+      "note": ""
+    },
+    {
+      "id": "passive-and-causative-word-004",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "passive-and-causative-word-005",
+      "word": "私",
+      "reading": "わたし",
+      "meaning": "나·저",
+      "note": ""
+    },
+    {
+      "id": "passive-and-causative-word-006",
+      "word": "褒められました",
+      "reading": "ほめられました",
+      "meaning": "칭찬받았습니다",
+      "note": ""
+    },
+    {
+      "id": "passive-and-causative-word-007",
+      "word": "褒める",
+      "reading": "ほめる",
+      "meaning": "칭찬하다",
+      "note": ""
+    },
+    {
+      "id": "passive-and-causative-word-008",
+      "word": "読まされました",
+      "reading": "よまされました",
+      "meaning": "시켜서 읽어야 했습니다",
+      "note": ""
+    },
+    {
+      "id": "passive-and-causative-word-009",
+      "word": "読ませました",
+      "reading": "よませました",
+      "meaning": "읽게 했습니다",
+      "note": ""
+    },
+    {
+      "id": "passive-and-causative-word-010",
+      "word": "読ませる",
+      "reading": "よませる",
+      "meaning": "읽게 하다",
+      "note": ""
+    },
+    {
+      "id": "passive-and-causative-word-011",
+      "word": "読む",
+      "reading": "よむ",
+      "meaning": "읽다",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-20",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S173",
+      "status": "reference",
+      "pageIds": [
+        "lesson-01",
+        "practice"
+      ],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    }
+  ]
+}

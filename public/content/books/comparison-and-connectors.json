@@ -1,0 +1,881 @@
+{
+  "id": "comparison-and-connectors",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 4권",
+  "title": "비교하고 이유를 이어 말해요",
+  "subtitle": "비교·빈도·접속사",
+  "level": "입문",
+  "minutes": 22,
+  "coverColor": "#446582",
+  "summary": "비교 기준과 결론을 찾고 빈도와 앞뒤 문장의 관계를 말해요.",
+  "objectives": [
+    "비교 기준과 결론을 찾고 빈도와 앞뒤 문장의 관계를 말해요."
+  ],
+  "prerequisites": [
+    "일본어 3권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "비교에서는 기준과 결론을 나누어 본다",
+      "goal": "비교 기준과 결론을 찾고 빈도와 앞뒤 문장의 관계를 말해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "전철과 버스, 어느 쪽이 더 빨라요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "電車とバスと、どちらが速いですか。",
+              "reading": "でんしゃと バスと、どちらが はやいですか。",
+              "meaning": "전철과 버스 중 어느 쪽이 빠릅니까?",
+              "role": "question"
+            },
+            {
+              "ja": "バスより電車の方が速いです。",
+              "reading": "バスより でんしゃの ほうが はやいです。",
+              "meaning": "버스보다 전철이 빠릅니다.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S038"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "text",
+          "text": "Aの方がBより高いです는 A가 B보다 비쌉니다. 결론은 A, 비교 기준은 B다. 어순을 바꾼 BよりAの方が高いです도 같은 뜻이다. 方는 “쪽”, より는 “보다”다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "text",
+          "text": "수업 S038: 靴の方がかばんより重いです。 — 신발이 가방보다 무겁습니다. 靴の方が / かばんより / 重いです로 나눈다. 靴쪽이 무겁다는 결론을 놓치지 않는다.\n\n일본어 형용사는 영어처럼 비교급 꼬리를 붙이지 않는다. 高い 자체에 “더”를 뜻하는 특별 활용이 생기는 것이 아니라 より·方 등의 구성이 비교를 만든다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "두 개 비교·최고·둘 다를 구별하기",
+      "goal": "두 개 비교·최고·둘 다를 구별하기",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "하고 싶은 말",
+            "틀",
+            "보충 예"
+          ],
+          "rows": [
+            [
+              "두 개 중 어느 쪽?",
+              "AとBと、どちらが…ですか",
+              "電車とバスと、どちらが速いですか。전철과 버스 중 어느 쪽이 빠른가요?"
+            ],
+            [
+              "A가 더…",
+              "Aの方がBより…です",
+              "電車の方が速いです。전철 쪽이 빠릅니다."
+            ],
+            [
+              "둘 다…",
+              "どちらも…です",
+              "どちらも便利です。둘 다 편리합니다."
+            ],
+            [
+              "범위에서 가장…",
+              "範囲の中で、何/誰/どれが一番…ですか",
+              "この三つの中で、どれが一番安いですか。이 셋 중 어느 것이 가장 싼가요?"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "どちらも便利です는 둘 다 편리하다는 뜻이다. 두 대상의 편리함이 수치상 정확히 같다는 보장은 없다. 원문 도식의 A=B는 양쪽에 같은 성질이 있다는 기본 설명으로 이해한다.\n\n“누가”는 誰, 선택지 중 “어느 것”은 どれ, 장소 중 “어디”는 どこ다. 誰が一番まじめですか에서 질문의 초점인 誰 뒤에는 が가 온다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "비슷한 형용사의 뜻을 상황에 맞춘다",
+      "goal": "비슷한 형용사의 뜻을 상황에 맞춘다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "S031의 반대말은 문장 속 사물과 함께 익힌다. 高い는 가격이 비싸다 또는 위치·키가 높다, 低い는 낮다다. 가격의 반대는 安い, 높이의 반대는 低い다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "text",
+          "text": "早い는 시각이 이르다, 速い는 속도가 빠르다. 暑い는 날씨가 덥다, 熱い는 물체가 뜨겁다. 읽기가 같다고 같은 한자로 쓰지 않는다. 易しい는 쉽다, 優しい는 상냥하다로 둘 다 やさしい지만 의미가 다르다.\n\nにぎやか는 활기차고 북적이는 분위기, うるさい는 소리가 시끄럽거나 거슬리는 느낌이다. 薄い도 종이에서는 얇다, 맛·색에서는 연하다다. 단어 하나에 한국어 뜻 하나만 고정하면 비교 문장의 기준을 잘못 읽게 된다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "빈도 부사는 얼마나 자주인지 설명한다",
+      "goal": "빈도 부사는 얼마나 자주인지 설명한다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "표현",
+            "기본 느낌",
+            "같이 익힐 틀"
+          ],
+          "rows": [
+            [
+              "いつも",
+              "늘·항상",
+              "いつも行きます"
+            ],
+            [
+              "よく",
+              "자주",
+              "よく行きます"
+            ],
+            [
+              "時々（ときどき）",
+              "때때로",
+              "時々行きます"
+            ],
+            [
+              "たまに",
+              "이따금",
+              "たまに行きます"
+            ],
+            [
+              "あまり＋부정",
+              "별로…않다",
+              "あまり行きません"
+            ],
+            [
+              "ほとんど＋부정",
+              "거의…않다",
+              "ほとんど行きません"
+            ],
+            [
+              "全然＋부정",
+              "전혀…않다",
+              "全然行きません"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "빈도를 고정 퍼센트로 외울 필요는 없다. よく와 時々의 느낌도 대화의 기준에 따라 달라진다. 우선 あまり·全然을 기본 부정 문장과 묶어 익힌다. 全然의 긍정 사용도 실제 회화에 있지만 현재 기본 문형과 구분한다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "オーブンはありますが、ほとんど使いません。",
+              "reading": "オーブンはありますが、ほとんどつかいません。",
+              "meaning": "오븐은 있지만 거의 쓰지 않습니다."
+            }
+          ],
+          "sourceIds": [
+            "S040"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-03"
+        },
+        {
+          "type": "text",
+          "text": "물건의 존재는 긍정, 사용 빈도는 부정이다. 두 서술을 하나로 합쳐 “오븐이 거의 없다”로 읽지 않는다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "접속사를 선택하면 생각의 관계가 달라진다",
+      "goal": "접속사를 선택하면 생각의 관계가 달라진다",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "美術館に行きました。それから、ランチを食べました。",
+              "reading": "びじゅつかんにいきました。それから、ランチをたべました。",
+              "meaning": "미술관에 갔습니다."
+            }
+          ],
+          "sourceIds": [
+            "S040"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "그다음 점심을 먹었습니다. それから는 여기서 시간 순서다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "昨日は頭が痛かったです。それでバイトを休みました。",
+              "reading": "きのうはあたまがいたかったです。それでバイトをやすみました。",
+              "meaning": "어제 머리가 아팠습니다."
+            }
+          ],
+          "sourceIds": [
+            "S040"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-03"
+        },
+        {
+          "type": "text",
+          "text": "그래서 아르바이트를 쉬었습니다. それで는 앞 원인에서 나온 결과를 잇는다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-04"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "연결말",
+            "관계",
+            "구별할 점"
+          ],
+          "rows": [
+            [
+              "それから",
+              "그다음·그리고",
+              "시간 순서나 추가"
+            ],
+            [
+              "それに",
+              "게다가",
+              "같은 방향의 장점·정보를 더함"
+            ],
+            [
+              "それで",
+              "그래서",
+              "앞 상황이 뒤 결과를 낳음"
+            ],
+            [
+              "ですから",
+              "그러므로",
+              "앞의 이유에서 결론을 이끔"
+            ],
+            [
+              "でも",
+              "하지만",
+              "문장을 끊고 예상과 다른 내용을 덧붙임"
+            ],
+            [
+              "が / けど",
+              "…지만·…인데",
+              "서술 뒤에 붙여 대비하거나 배경을 열어 둠"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-05"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "日本料理はおいしいですが、高いです。",
+              "reading": "にほんりょうりはおいしいですが、たかいです。",
+              "meaning": "일본 요리는 맛있지만 비쌉니다."
+            }
+          ],
+          "sourceIds": [
+            "S040"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-06"
+        },
+        {
+          "type": "text",
+          "text": "おいしいです＋が가 앞 문장에 붙는다. 문장을 끊는다면 おいしいです。でも、高いです로 말할 수 있다. 가르침의 기본 대비는 이렇지만 が는 항상 강한 반대만 뜻하지 않고 부드러운 화제 연결에도 쓰인다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-07"
+        }
+      ]
+    },
+    {
+      "id": "lesson-06",
+      "title": "비교 답을 길게 만드는 법 — 보충 예문",
+      "goal": "비교 답을 길게 만드는 법 — 보충 예문",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "電車の方がバスより速いです。",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-01"
+        },
+        {
+          "type": "text",
+          "text": "でも、駅まで少し歩きます。\n\nそれで、雨の日はバスで行くこともあります。\n\n전철이 버스보다 빠릅니다. 하지만 역까지 조금 걷습니다. 그래서 비 오는 날에는 버스로 갈 때도 있습니다. 첫 문장은 비교 결론, 둘째는 단점, 셋째는 그 단점에 따른 실제 선택이다. 단순히 모든 문장을 それから로 연결하지 않고 관계에 맞게 골랐다. 마지막 こともあります는 그런 경우도 있다는 보충 표현이다.",
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-02"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘전철보다 버스가 빨라요’라고 하려면 무엇을 바꿔야 하나요?",
+            "explanation": "예시 답변은 電車よりバスの方が速いです。입니다.\n\n읽기  でんしゃより バスの ほうが はやいです。\n\n뜻  전철보다 버스가 빠릅니다.\n\nより 앞의 電車가 기준이고 方 앞의 バス가 빠르다고 말하는 대상이에요."
+          },
+          "sourceIds": [
+            "S038"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "バスより電車の方が速いです에서 더 빠른 것은?",
+            "explanation": "電車다. より 앞은 비교 기준 バス, 方が 앞은 결론 電車다. 문장 순서를 바꾸어도 조사 기능은 그대로다."
+          },
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "“영화를 별로 보지 않습니다”와 “날씨가 나빴다. 그래서 쉬었다”를 연결하면?",
+            "explanation": "映画はあまり見ません。天気が悪かったです。それで休みました。あまり는 기본적으로 부정과, 원인에서 결과로 이어지는 두 문장은 それで와 연결한다."
+          },
+          "sourceIds": [
+            "lesson-04"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-04",
+      "label": "기존 일본어 학습 노트 04단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S031",
+      "label": "기본 い형용사 어휘 p23"
+    },
+    {
+      "id": "S032",
+      "label": "な형용사 출제유형 필기본 p24"
+    },
+    {
+      "id": "S033",
+      "label": "な형용사 어휘 필기본 p25"
+    },
+    {
+      "id": "S034",
+      "label": "과거형 출제유형 필기본 p26"
+    },
+    {
+      "id": "S035",
+      "label": "い형용사 활용 완성표 p19"
+    },
+    {
+      "id": "S036",
+      "label": "な형용사·명사 활용 완성표 p21"
+    },
+    {
+      "id": "S037",
+      "label": "명사·상대 시간 필기본 p27"
+    },
+    {
+      "id": "S038",
+      "label": "비교 출제유형 p28"
+    },
+    {
+      "id": "S039",
+      "label": "비교 기본문형·탈것·취미 p29"
+    },
+    {
+      "id": "S040",
+      "label": "빈도 부사·접속사 p33"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "comparison-and-connectors-word-001",
+      "word": "一番",
+      "reading": "いちばん",
+      "meaning": "가장·첫째",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-002",
+      "word": "中",
+      "reading": "なか",
+      "meaning": "안·속",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-003",
+      "word": "休み",
+      "reading": "やすみ",
+      "meaning": "휴일·휴가·쉼",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-004",
+      "word": "休みました",
+      "reading": "やすみました",
+      "meaning": "쉬었습니다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-005",
+      "word": "低い",
+      "reading": "ひくい",
+      "meaning": "낮다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-006",
+      "word": "何",
+      "reading": "なに／なん",
+      "meaning": "무엇",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-007",
+      "word": "使いません",
+      "reading": "つかいません",
+      "meaning": "쓰지 않습니다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-008",
+      "word": "便利",
+      "reading": "べんり",
+      "meaning": "편리하다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-009",
+      "word": "優しい",
+      "reading": "やさしい",
+      "meaning": "상냥하다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-010",
+      "word": "全然",
+      "reading": "ぜんぜん",
+      "meaning": "전혀",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-011",
+      "word": "天気",
+      "reading": "てんき",
+      "meaning": "날씨",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-012",
+      "word": "安い",
+      "reading": "やすい",
+      "meaning": "싸다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-013",
+      "word": "少し",
+      "reading": "すこし",
+      "meaning": "조금",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-014",
+      "word": "悪かった",
+      "reading": "わるかった",
+      "meaning": "나빴다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-015",
+      "word": "料理",
+      "reading": "りょうり",
+      "meaning": "요리",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-016",
+      "word": "方",
+      "reading": "ほう",
+      "meaning": "쪽",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-017",
+      "word": "早い",
+      "reading": "はやい",
+      "meaning": "이르다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-018",
+      "word": "易しい",
+      "reading": "やさしい",
+      "meaning": "쉽다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-019",
+      "word": "映画",
+      "reading": "えいが",
+      "meaning": "영화",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-020",
+      "word": "昨日",
+      "reading": "きのう",
+      "meaning": "어제",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-021",
+      "word": "時",
+      "reading": "とき",
+      "meaning": "때",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-022",
+      "word": "時々",
+      "reading": "ときどき",
+      "meaning": "때때로",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-023",
+      "word": "暑い",
+      "reading": "あつい",
+      "meaning": "날씨가 덥다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-024",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-025",
+      "word": "歩きます",
+      "reading": "あるきます",
+      "meaning": "걷습니다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-026",
+      "word": "熱い",
+      "reading": "あつい",
+      "meaning": "물체가 뜨겁다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-027",
+      "word": "痛かった",
+      "reading": "いたかった",
+      "meaning": "아팠다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-028",
+      "word": "範囲",
+      "reading": "はんい",
+      "meaning": "범위",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-029",
+      "word": "美術館",
+      "reading": "びじゅつかん",
+      "meaning": "미술관",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-030",
+      "word": "薄い",
+      "reading": "うすい",
+      "meaning": "얇다·연하다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-031",
+      "word": "行きました",
+      "reading": "いきました",
+      "meaning": "갔습니다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-032",
+      "word": "行きます",
+      "reading": "いきます",
+      "meaning": "갑니다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-033",
+      "word": "行きません",
+      "reading": "いきません",
+      "meaning": "가지 않습니다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-034",
+      "word": "行く",
+      "reading": "いく",
+      "meaning": "가다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-035",
+      "word": "見ません",
+      "reading": "みません",
+      "meaning": "보지 않습니다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-036",
+      "word": "誰",
+      "reading": "だれ",
+      "meaning": "누구",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-037",
+      "word": "車",
+      "reading": "くるま",
+      "meaning": "차",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-038",
+      "word": "速い",
+      "reading": "はやい",
+      "meaning": "속도가 빠르다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-039",
+      "word": "重い",
+      "reading": "おもい",
+      "meaning": "무겁다",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-040",
+      "word": "雨",
+      "reading": "あめ",
+      "meaning": "비",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-041",
+      "word": "電車",
+      "reading": "でんしゃ",
+      "meaning": "전철",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-042",
+      "word": "靴",
+      "reading": "くつ",
+      "meaning": "신발",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-043",
+      "word": "頭",
+      "reading": "あたま",
+      "meaning": "머리",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-044",
+      "word": "駅",
+      "reading": "えき",
+      "meaning": "역",
+      "note": ""
+    },
+    {
+      "id": "comparison-and-connectors-word-045",
+      "word": "高い",
+      "reading": "たかい",
+      "meaning": "비싸다·높다",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-04",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S031",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S032",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S033",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S034",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S035",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S036",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S037",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S038",
+      "status": "reference",
+      "pageIds": [
+        "lesson-01",
+        "practice"
+      ],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S039",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S040",
+      "status": "covered",
+      "pageIds": [
+        "lesson-04",
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    }
+  ]
+}

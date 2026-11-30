@@ -1,0 +1,689 @@
+{
+  "id": "ability-and-change",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 19권",
+  "title": "할 수 있는 일과 달라진 능력을 말해요",
+  "subtitle": "가능형·ことができる·ようになる",
+  "level": "기초",
+  "minutes": 21,
+  "coverColor": "#795544",
+  "summary": "동사를 가능형으로 바꾸고 전에는 못 했지만 지금은 할 수 있게 된 일을 설명해요.",
+  "objectives": [
+    "동사를 가능형으로 바꾸고 전에는 못 했지만 지금은 할 수 있게 된 일을 설명해요."
+  ],
+  "prerequisites": [
+    "일본어 18권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "‘가요’와 ‘갈 수 있어요’는 달라요",
+      "goal": "동사를 가능형으로 바꾸고 전에는 못 했지만 지금은 할 수 있게 된 일을 설명해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "일본어로 메뉴를 읽을 수 있어요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "日本語のメニューが読めますか。",
+              "reading": "にほんごの メニューが よめますか。",
+              "meaning": "일본어 메뉴를 읽을 수 있습니까?",
+              "role": "question"
+            },
+            {
+              "ja": "はい、少し読めるようになりました。",
+              "reading": "はい、すこし よめるように なりました。",
+              "meaning": "네, 조금 읽을 수 있게 됐습니다.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S174"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "text",
+          "text": "보충 비교",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "駅に行きます。",
+              "reading": "えきに いきます。",
+              "meaning": "역에 가요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "駅に行けます。",
+              "reading": "えきに いけます。",
+              "meaning": "역에 갈 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-04"
+        },
+        {
+          "type": "text",
+          "text": "行きます는 가는 행동이나 계획을 말해요. 行けます는 능력·교통편·시간 같은 조건 때문에 가는 것이 가능하다는 말이에요. 실제로 반드시 간다는 약속은 아니죠.\n\n이렇게 ‘할 수 있다’는 뜻으로 바꾼 동사 모양을 가능형이라고 해요. 수업의 いく → いける가 그 변화예요. 끝을 공손하게 말하면 いけます가 돼요.",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-05"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "명사＋できる, 행동＋ことができる도 있어요",
+      "goal": "명사＋できる, 행동＋ことができる도 있어요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "수업 하단 예문",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "運動ができる。",
+              "reading": "うんどうが できる。",
+              "meaning": "운동을 할 수 있다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        },
+        {
+          "type": "text",
+          "text": "運動 같은 이름 뒤에 ができる를 붙였어요. 문장을 공손하게 마치려면 運動ができます라고 해요.",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-03"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "パンを買うことができる。",
+              "reading": "パンを かうことが できる。",
+              "meaning": "빵을 살 수 있다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-04"
+        },
+        {
+          "type": "text",
+          "text": "パンを買う＝빵을 사다라는 행동 전체 뒤에 ことができる를 붙였어요. 01단원의 ‘책을 읽는 것’에서 본 こと와 연결해서 볼 수 있어요.\n\n교재는 이를 パンが買える。(パンが かえる。 / 빵을 살 수 있다.)라는 가능형 문장과 나란히 보여 줘요. 두 문장은 기본적으로 같은 가능을 말하지만, 아래 문장은 동사 買う 자체를 買える로 바꿨다는 차이가 있어요.\n\nが를 썼다고 모든 가능형의 を를 무조건 が로 바꿔야 한다는 뜻은 아니에요. 가능형 문맥에서 を도 쓰일 수 있어요. 처음에는 교재의 パンが買える를 한 문장으로 익히고, 다른 문장에서는 뜻과 표현을 함께 봐 주세요.",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-05"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "1그룹은 마지막 소리를 え단으로 바꿔요",
+      "goal": "1그룹은 마지막 소리를 え단으로 바꿔요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "いく → いける, のむ → のめる를 소리 내어 읽어 보세요. く가 け로, む가 め로 바뀌고 る가 붙었죠.",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "원래 끝 소리",
+            "가능형에서 바뀌어요"
+          ],
+          "rows": [
+            [
+              "う",
+              "える"
+            ],
+            [
+              "つ",
+              "てる"
+            ],
+            [
+              "る",
+              "れる"
+            ],
+            [
+              "ぬ",
+              "ねる"
+            ],
+            [
+              "む",
+              "める"
+            ],
+            [
+              "ぶ",
+              "べる"
+            ],
+            [
+              "く",
+              "ける"
+            ],
+            [
+              "ぐ",
+              "げる"
+            ],
+            [
+              "す",
+              "せる"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "text",
+          "text": "끝이 る인 모든 동사가 2그룹인 것은 아니에요. 예를 들어 1그룹 帰る（かえる）의 가능형은 帰れる（かえれる）예요. 낯선 동사는 원래 그룹을 먼저 확인해 주세요.",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "2그룹과 불규칙 동사는 따로 봐요",
+      "goal": "2그룹과 불규칙 동사는 따로 봐요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "- みる → みられる: 보다 → 볼 수 있다.\n- ねる → ねられる: 자다 → 잘 수 있다.\n- する → できる: 하다 → 할 수 있다.\n- くる → こられる: 오다 → 올 수 있다.",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "2그룹은 끝의 る를 빼고 られる를 붙여요. 수업 필기에서 みれる・ねれる처럼 ら가 빠진 형태도 보이는데, 이런 형태는 실제 일상 회화에서도 쓰여요. 처음 배우는 기본형과 시험용으로는 みられる・ねられる를 먼저 익혀 두세요. 3그룹의 できる・こられる는 표의 다른 동사에 맞춰 임의로 만들지 않고 별도로 익혀요.",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "이번 표의 모든 동사를 읽어 봐요",
+      "goal": "이번 표의 모든 동사를 읽어 봐요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "그룹",
+            "원래 말",
+            "뜻",
+            "할 수 있어요〔사전형〕",
+            "할 수 있게 됐어요"
+          ],
+          "rows": [
+            [
+              "1",
+              "いく",
+              "가다",
+              "いける",
+              "いけるようになりました"
+            ],
+            [
+              "1",
+              "およぐ",
+              "헤엄치다",
+              "およげる",
+              "およげるようになりました"
+            ],
+            [
+              "1",
+              "はなす",
+              "이야기하다",
+              "はなせる",
+              "はなせるようになりました"
+            ],
+            [
+              "1",
+              "つかう",
+              "사용하다",
+              "つかえる",
+              "つかえるようになりました"
+            ],
+            [
+              "1",
+              "もつ",
+              "들다",
+              "もてる",
+              "もてるようになりました"
+            ],
+            [
+              "1",
+              "とる",
+              "찍다",
+              "とれる",
+              "とれるようになりました"
+            ],
+            [
+              "1",
+              "のむ",
+              "마시다",
+              "のめる",
+              "のめるようになりました"
+            ],
+            [
+              "1",
+              "あそぶ",
+              "놀다",
+              "あそべる",
+              "あそべるようになりました"
+            ],
+            [
+              "1",
+              "しぬ",
+              "죽다",
+              "しねる",
+              "しねるようになりました"
+            ],
+            [
+              "2",
+              "みる",
+              "보다",
+              "みられる",
+              "みられるようになりました"
+            ],
+            [
+              "2",
+              "ねる",
+              "자다",
+              "ねられる",
+              "ねられるようになりました"
+            ],
+            [
+              "3",
+              "する",
+              "하다",
+              "できる",
+              "できるようになりました"
+            ],
+            [
+              "3",
+              "くる〔来る〕",
+              "오다",
+              "こられる",
+              "こられるようになりました"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "오른쪽 줄은 단순한 가능에서 한 걸음 더 나아가 가능한 상태로 변했다는 말이에요. 표의 모든 행동을 지금 내 경험으로 주장하는 것이 아니라, 모양을 비교하기 위한 연습이에요.",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-06",
+      "title": "‘할 수 있어요’에 ‘이제는’을 더해 볼게요",
+      "goal": "‘할 수 있어요’에 ‘이제는’을 더해 볼게요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "昔は日本語が話せませんでしたが、今は話せるようになりました。",
+              "reading": "むかしは にほんごが はなせませんでしたが、いまは はなせるように なりました。",
+              "meaning": "예전에는 일본어를 말할 수 없었지만, 지금은 말할 수 있게 됐어요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-01"
+        },
+        {
+          "type": "text",
+          "text": "한 번에 길게 보지 말고 이렇게 쌓아 보세요.\n\n1. 話す（はなす）: 말하다.\n2. 話せる（はなせる）: 말할 수 있다.\n3. 話せるようになりました: 말할 수 있게 됐어요.\n4. 앞에 昔は…ませんでしたが를 붙여 예전에는 못 했다는 것과 비교해요.\n\n사진 필기는 예전과 지금을 비교하는 틀이고, 이 일본어 완성 문장은 새로 만든 예문이에요. 사용자가 실제로 어떤 행동을 할 수 있게 됐는지는 직접 적어 볼 수 있어요.\n\n보충 대비: にぎやかになりました는 ‘번화해졌어요’라는 상태 변화이고, 話せるようになりました는 ‘말할 수 있게 됐어요’라는 가능의 변화예요. 앞 단어에 무조건 같은 것을 붙이지 말고, 무엇이 달라졌는지부터 생각해 보세요.",
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-02"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘이제는 자전거를 탈 수 있게 됐어요’라고 말해 보세요.",
+            "explanation": "예시 답변은 自転車に乗れるようになりました。입니다.\n\n읽기  じてんしゃに のれるように なりました。\n\n뜻  자전거를 탈 수 있게 됐습니다.\n\n乗る의 가능형 乗れる에 ようになりました를 붙여 능력이 달라졌다고 말해요."
+          },
+          "sourceIds": [
+            "S174"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "のむ를 마실 수 있다로 바꾸어 보세요.",
+            "explanation": "のめる예요. 1그룹의 끝 む를 め로 바꾸고 る를 붙였어요. 공손한 말투는 のめます예요."
+          },
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "みる의 기본 가능형은 무엇인가요?",
+            "explanation": "みられる예요. 2그룹의 る를 빼고 られる를 붙여요. 실제 구어의 みれる도 볼 수 있지만 기본형과 표의 학습형을 구별해 두세요."
+          },
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 3",
+          "reflection": {
+            "prompt": "話せます와 話せるようになりました는 같은가요?",
+            "explanation": "話せます(はなせます)는 말할 수 있어요예요. 話せるようになりました는 전과 달리 말할 수 있는 상태로 바뀌었다는 뜻이에요."
+          },
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "practice-04"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 4",
+          "reflection": {
+            "prompt": "パンが買える를 봤으니 모든 가능 문장의 を는 틀렸다고 할 수 있나요?",
+            "explanation": "아니에요. 가능형 문장에서는 문맥과 표현에 따라 を도 쓰여요. 이 수업에서는 교재 예문 パンが買える부터 익히되 조사를 무조건 일괄 변환하지 않아요."
+          },
+          "sourceIds": [
+            "lesson-19"
+          ],
+          "provenance": "supplement",
+          "id": "practice-05"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-19",
+      "label": "기존 일본어 학습 노트 19단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S174",
+      "label": "가능형 p67"
+    },
+    {
+      "id": "S175",
+      "label": "가능형 p68"
+    },
+    {
+      "id": "S176",
+      "label": "가능형 p68"
+    },
+    {
+      "id": "S177",
+      "label": "가능형 p68"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "ability-and-change-word-001",
+      "word": "乗る",
+      "reading": "のる",
+      "meaning": "타다",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-002",
+      "word": "乗れる",
+      "reading": "のれる",
+      "meaning": "탈 수 있다",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-003",
+      "word": "今",
+      "reading": "いま",
+      "meaning": "지금",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-004",
+      "word": "少し",
+      "reading": "すこし",
+      "meaning": "조금",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-005",
+      "word": "帰る",
+      "reading": "かえる",
+      "meaning": "돌아가다",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-006",
+      "word": "日本語",
+      "reading": "にほんご",
+      "meaning": "일본어",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-007",
+      "word": "昔",
+      "reading": "むかし",
+      "meaning": "옛날",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-008",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-009",
+      "word": "自転車",
+      "reading": "じてんしゃ",
+      "meaning": "자전거",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-010",
+      "word": "行きます",
+      "reading": "いきます",
+      "meaning": "갑니다",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-011",
+      "word": "話す",
+      "reading": "はなす",
+      "meaning": "말하다",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-012",
+      "word": "話せる",
+      "reading": "はなせる",
+      "meaning": "말할 수 있다",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-013",
+      "word": "読めます",
+      "reading": "よめます",
+      "meaning": "읽을 수 있습니다",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-014",
+      "word": "読める",
+      "reading": "よめる",
+      "meaning": "읽을 수 있다",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-015",
+      "word": "買う",
+      "reading": "かう",
+      "meaning": "사다",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-016",
+      "word": "車",
+      "reading": "くるま",
+      "meaning": "차",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-017",
+      "word": "運動",
+      "reading": "うんどう",
+      "meaning": "운동",
+      "note": ""
+    },
+    {
+      "id": "ability-and-change-word-018",
+      "word": "駅",
+      "reading": "えき",
+      "meaning": "역",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-19",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S174",
+      "status": "reference",
+      "pageIds": [
+        "lesson-01",
+        "practice"
+      ],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S175",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S176",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S177",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    }
+  ]
+}

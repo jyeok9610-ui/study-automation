@@ -1,0 +1,975 @@
+{
+  "id": "daily-questions",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 6권",
+  "title": "일상 질문에 한 문장 더 답해요",
+  "subtitle": "질문의 초점·이유·前に",
+  "level": "입문",
+  "minutes": 24,
+  "coverColor": "#466A5B",
+  "summary": "질문이 묻는 정보를 먼저 답하고 행동의 시간이나 이유를 덧붙여요.",
+  "objectives": [
+    "질문이 묻는 정보를 먼저 답하고 행동의 시간이나 이유를 덧붙여요."
+  ],
+  "prerequisites": [
+    "일본어 5권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "질문의 빈자리를 먼저 찾는다",
+      "goal": "질문이 묻는 정보를 먼저 답하고 행동의 시간이나 이유를 덧붙여요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "집에 가기 전에 뭘 했어요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "家に帰る前に、何をしましたか。",
+              "reading": "いえに かえる まえに、なにを しましたか。",
+              "meaning": "집에 가기 전에 무엇을 했습니까?",
+              "role": "question"
+            },
+            {
+              "ja": "スーパーで牛乳を買いました。",
+              "reading": "スーパーで ぎゅうにゅうを かいました。",
+              "meaning": "슈퍼에서 우유를 샀습니다.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S054"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "text",
+          "text": "질문을 보고 관련된 이야기를 아무거나 하는 대신 무엇을 묻는지 먼저 확인한다. 조사까지 읽으면 답에 넣을 자리가 보인다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "수업 질문",
+            "묻는 자리",
+            "답의 보충 예"
+          ],
+          "rows": [
+            [
+              "何を食べますか",
+              "먹는 대상",
+              "パンを食べます。빵을 먹습니다."
+            ],
+            [
+              "どこで食べますか",
+              "먹는 장소",
+              "家で食べます。집에서 먹습니다."
+            ],
+            [
+              "何時に食べますか",
+              "먹는 시각",
+              "7時に食べます。7시에 먹습니다."
+            ],
+            [
+              "誰と食べますか",
+              "함께 먹는 사람",
+              "家族と食べます。가족과 먹습니다."
+            ],
+            [
+              "何で見ますか",
+              "보는 도구",
+              "スマホで見ます。스마트폰으로 봅니다."
+            ]
+          ],
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        },
+        {
+          "type": "text",
+          "text": "何で는 도구·교통수단 질문에서 “무엇으로”다. なんで라는 소리가 “왜”라는 질문에도 쓰이므로 동사와 상황을 본다. 수업의 動画は何で見ますか는 동영상을 어떤 기기로 보는지 묻는 문맥이다.\n\n질문이 何をしましたか라면 답도 실제 지난 행동을 말하는 과거형으로 맞춘다. 何をしますか라면 습관이나 미래 계획인지 문맥을 확인한다. 원문 자유 빈칸에 내 답을 넣을 때는 질문에 없는 개인 사실을 정답으로 외우지 않는다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "이유를 붙이면 답변이 연결된다",
+      "goal": "이유를 붙이면 답변이 연결된다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "〜が好きですから、いつも〜を飲みます。",
+              "reading": "〜がすきですから、いつも〜をのみます。",
+              "meaning": "…을 좋아하므로 늘 …을 마십니다."
+            }
+          ],
+          "sourceIds": [
+            "S051"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "빈칸을 채운 보충 예문\n\nお茶が好きですから、いつもお茶を飲みます。 — 차를 좋아하므로 늘 차를 마십니다.\n\n좋아하는 대상은 が, 마시는 대상은 を다. 같은 お茶라도 어떤 서술에 연결되는지에 따라 조사가 달라진다. から는 앞 서술에 붙어서 이유를 만든다.\n\n好きだから는 보통형, 好きですから는 정중형 이유다. ので도 이유를 나타내며 好きなので처럼 명사·な형용사 현재 긍정에 な가 필요하다. から와 ので는 태도·문맥 차이가 있지만 “주관적/객관적” 하나로 모든 사용을 고정하지 않는다. 현재는 앞 품사에 맞게 접속하는 것이 먼저다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "ところ는 장소인가, 막 하려는 참인가",
+      "goal": "ところ는 장소인가, 막 하려는 참인가",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "野球をするところです。",
+              "reading": "やきゅうをするところです。",
+              "meaning": "야구를 하는 곳입니다."
+            }
+          ],
+          "sourceIds": [
+            "S052"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "text",
+          "text": "질문과 장소 설명 문맥에서 野球をする가 명사 ところ를 꾸민다. お肉を売るところです도 고기를 파는 장소다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "今から昼ご飯を食べるところです。",
+              "reading": "いまからひるごはんをたべるところです。",
+              "meaning": "지금부터 점심을 먹으려는 참입니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-03"
+        },
+        {
+          "type": "text",
+          "text": "今から와 행동의 단계라는 문맥에서는 사전형＋ところです가 행동 직전을 뜻한다. 형태가 비슷하다고 수업의 장소 문장도 전부 “막 하려 한다”로 읽지 않는다.\n\n같은 구조로 明日読む本은 내일 읽을 책, 昨日買った本은 어제 산 책이다. 일본어는 명사를 꾸미는 내용이 앞에 오며 그 사이에 불필요한 です를 넣지 않는다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "前に — 과거 이야기여도 앞 동사는 사전형",
+      "goal": "前に — 과거 이야기여도 앞 동사는 사전형",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "寝る前に歯を磨きます。",
+              "reading": "ねるまえにはをみがきます。",
+              "meaning": "자기 전에 이를 닦습니다."
+            }
+          ],
+          "sourceIds": [
+            "S052"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "寝る前に가 시간 배경, 歯を磨きます가 주된 행동이다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "昨日、寝る前に本を読みました。",
+              "reading": "きのう、ねるまえにほんをよみました。",
+              "meaning": "어제 자기 전에 책을 읽었습니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-03"
+        },
+        {
+          "type": "text",
+          "text": "전체 사건은 과거지만 “자기 전”은 寝る前に다. 寝た前に로 바꾸지 않는다. 명사라면 会議の前に처럼 の를 쓴다. 前に·てから·たあと의 차이는 08에서 비교한다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "생선 답변을 한 문장씩 이해하기",
+      "goal": "생선 답변을 한 문장씩 이해하기",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "よく魚を食べますか。",
+              "reading": "よくさかなをたべますか。",
+              "meaning": "생선을 자주 먹나요?"
+            }
+          ],
+          "sourceIds": [
+            "S054"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "1. 私は昔から魚が好きで、特に焼き魚が一番好きです。 — 예전부터 생선을 좋아하고, 특히 구운 생선을 가장 좋아합니다. 昔から는 시작 시점, 好きで는 な형용사 연결, 一番好き는 가장 좋아한다는 선호다.\n2. それで今も週に一回ぐらい魚を食べます。 — 그래서 지금도 일주일에 한 번 정도 생선을 먹습니다. それで가 선호와 식습관을 연결하고, 今も는 지금도, 週に一回는 빈도, ぐらい는 대략이다.\n3. でも家では面倒ですからあまり食べません。 — 하지만 집에서는 번거로우므로 별로 먹지 않습니다. 家では는 집이라는 범위를 대비하고, 面倒는 번거롭다, あまり는 부정과 묶인다.\n4. たいてい外で食べます。 — 대체로 밖에서 먹습니다. たいてい는 보통·대체로, 外で는 먹는 장소다.\n\n답변의 흐름은 직접 답과 선호 → 빈도 → 예외와 이유 → 실제 행동이다. 길이를 늘리려고 관계없는 정보를 붙인 것이 아니다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-06",
+      "title": "귀가 답변을 읽는 법",
+      "goal": "귀가 답변을 읽는 법",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "S054의 8時ぐらいぐらい는 중복 오자여서 학습할 때 8時ぐらい로 읽는다. “쯤”은 한 번만 붙인다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "仕事は6時半に終わりますが、会社の食堂で夜ご飯を食べて帰ります。",
+              "reading": "しごとはろくじはんにおわりますが、かいしゃのしょくどうでよるごはんをたべてかえります。",
+              "meaning": "일은 6시 반에 끝나지만 회사 식당에서 저녁을 먹고 돌아갑니다."
+            }
+          ],
+          "sourceIds": [
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060"
+          ],
+          "provenance": "source",
+          "id": "lesson-06-02"
+        },
+        {
+          "type": "text",
+          "text": "일의 종료와 귀가 시각이 다른 이유를 설명한다. 食べて帰ります는 먹고 돌아오는 순서다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-03"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "それで家には8時ぐらいに着きます。",
+              "reading": "それでいえにははちじぐらいにつきます。",
+              "meaning": "그래서 집에는 8시쯤 도착합니다."
+            }
+          ],
+          "sourceIds": [
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060"
+          ],
+          "provenance": "source",
+          "id": "lesson-06-04"
+        },
+        {
+          "type": "text",
+          "text": "家には는 도착 장소를 주제로 잡고, 시간에도 に가 붙는다. に가 여러 번 나와도 각각 무엇에 붙었는지 구분하면 된다. 帰る는 집으로 돌아가는 이동, 着く는 도착이다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-05"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "その時間が一番幸せです。",
+              "reading": "そのじかんがいちばんしあわせです。",
+              "meaning": "그 시간이 가장 행복합니다."
+            }
+          ],
+          "sourceIds": [
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060"
+          ],
+          "provenance": "source",
+          "id": "lesson-06-06"
+        },
+        {
+          "type": "text",
+          "text": "앞서 말한 동영상을 보는 시간을 その時間으로 받는다. 연결어뿐 아니라 지시어도 문장을 묶어 준다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-07"
+        }
+      ]
+    },
+    {
+      "id": "lesson-07",
+      "title": "내가 답변을 만드는 순서 — 보충 예문",
+      "goal": "내가 답변을 만드는 순서 — 보충 예문",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Q: 夜、何をしますか。 — 밤에 무엇을 하나요?",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-01"
+        },
+        {
+          "type": "text",
+          "text": "A: 家で日本語を勉強します。 — 집에서 일본어를 공부합니다.\n\n仕事が終わってから、少し休みます。 — 일이 끝난 뒤 조금 쉽니다.\n\nそれから、ノートを読んで例文を書きます。 — 그다음 노트를 읽고 예문을 씁니다.\n\n新しい表現がわかると、うれしいです。 — 새로운 표현을 이해하면 기쁩니다.\n\n첫 답에서 질문을 해결하고, 다음에 순서와 감상을 넣었다. 내 시간·장소를 넣을 때 동사의 그룹과 시제도 같이 맞춘다. 마지막 문장의 と는 여기서 조건·결과를 연결하는 보충 표현이다.",
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-02"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘학교에 가기 전에 편의점에서 물을 샀습니다’라고 해 보세요.",
+            "explanation": "예시 답변은 学校へ行く前に、コンビニで水を買いました。입니다.\n\n읽기  がっこうへ いく まえに、コンビニで みずを かいました。\n\n뜻  학교에 가기 전에 편의점에서 물을 샀습니다.\n\n前に 앞에는 사전형 行く, 이미 한 일은 마지막의 買いました로 표시해요."
+          },
+          "sourceIds": [
+            "S054"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "“어디에서 먹나요?”에 “7시에 먹어요”만 답하면 무엇이 빠졌나?",
+            "explanation": "질문이 묻는 장소가 빠졌다. 예를 들어 家で7時に食べます라고 하면 장소와 시각을 함께 말할 수 있다."
+          },
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "어제 자기 전에 책을 읽었다. 寝る를 寝た로 바꿔야 하나?",
+            "explanation": "바꾸지 않는다. 寝る前に本を読みました。前に 앞 동사는 사전형을 쓰고, 주된 과거 행동은 読みました로 나타낸다."
+          },
+          "sourceIds": [
+            "lesson-06"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-06",
+      "label": "기존 일본어 학습 노트 06단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S051",
+      "label": "음료 그림 질문"
+    },
+    {
+      "id": "S052",
+      "label": "동사 기본문형 예시 p36"
+    },
+    {
+      "id": "S053",
+      "label": "일상 질문 연습 p39"
+    },
+    {
+      "id": "S054",
+      "label": "시간·동반자 질문과 긴 답변 p40"
+    },
+    {
+      "id": "S055",
+      "label": "기본문형 원본 재수록 p36"
+    },
+    {
+      "id": "S056",
+      "label": "기본문형 필기본 p36"
+    },
+    {
+      "id": "S057",
+      "label": "조사·접속사 필기본 p39"
+    },
+    {
+      "id": "S058",
+      "label": "동일 필기 페이지 별도 사진 p39"
+    },
+    {
+      "id": "S059",
+      "label": "긴 답변 필기본 p40"
+    },
+    {
+      "id": "S060",
+      "label": "상자와 접시 그림"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "daily-questions-word-001",
+      "word": "6時",
+      "reading": "ろくじ",
+      "meaning": "6시",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-002",
+      "word": "7時",
+      "reading": "しちじ",
+      "meaning": "7시",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-003",
+      "word": "8時",
+      "reading": "はちじ",
+      "meaning": "8시",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-004",
+      "word": "一番",
+      "reading": "いちばん",
+      "meaning": "가장·첫째",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-005",
+      "word": "今",
+      "reading": "いま",
+      "meaning": "지금",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-006",
+      "word": "仕事",
+      "reading": "しごと",
+      "meaning": "일",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-007",
+      "word": "休み",
+      "reading": "やすみ",
+      "meaning": "휴일·휴가·쉼",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-008",
+      "word": "会社",
+      "reading": "かいしゃ",
+      "meaning": "회사",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-009",
+      "word": "会議",
+      "reading": "かいぎ",
+      "meaning": "회의",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-010",
+      "word": "何",
+      "reading": "なに／なん",
+      "meaning": "무엇",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-011",
+      "word": "何時",
+      "reading": "なんじ",
+      "meaning": "몇 시",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-012",
+      "word": "前",
+      "reading": "まえ",
+      "meaning": "앞",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-013",
+      "word": "勉強",
+      "reading": "べんきょう",
+      "meaning": "공부",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-014",
+      "word": "勉強します",
+      "reading": "べんきょうします",
+      "meaning": "공부합니다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-015",
+      "word": "動画",
+      "reading": "どうが",
+      "meaning": "동영상",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-016",
+      "word": "半",
+      "reading": "はん",
+      "meaning": "반",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-017",
+      "word": "夜",
+      "reading": "よる",
+      "meaning": "밤",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-018",
+      "word": "好き",
+      "reading": "すき",
+      "meaning": "좋아하다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-019",
+      "word": "学校",
+      "reading": "がっこう",
+      "meaning": "학교",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-020",
+      "word": "家",
+      "reading": "いえ",
+      "meaning": "집",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-021",
+      "word": "家族",
+      "reading": "かぞく",
+      "meaning": "가족",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-022",
+      "word": "寝た",
+      "reading": "ねた",
+      "meaning": "잤다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-023",
+      "word": "寝る",
+      "reading": "ねる",
+      "meaning": "자다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-024",
+      "word": "少し",
+      "reading": "すこし",
+      "meaning": "조금",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-025",
+      "word": "帰り",
+      "reading": "かえり",
+      "meaning": "돌아감·돌아오는 길",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-026",
+      "word": "帰ります",
+      "reading": "かえります",
+      "meaning": "돌아갑니다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-027",
+      "word": "帰る",
+      "reading": "かえる",
+      "meaning": "돌아가다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-028",
+      "word": "日本語",
+      "reading": "にほんご",
+      "meaning": "일본어",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-029",
+      "word": "明日",
+      "reading": "あした",
+      "meaning": "내일",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-030",
+      "word": "昔",
+      "reading": "むかし",
+      "meaning": "옛날",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-031",
+      "word": "昨日",
+      "reading": "きのう",
+      "meaning": "어제",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-032",
+      "word": "昼",
+      "reading": "ひる",
+      "meaning": "낮·점심 무렵",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-033",
+      "word": "時",
+      "reading": "とき",
+      "meaning": "때",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-034",
+      "word": "時間",
+      "reading": "じかん",
+      "meaning": "시간",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-035",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-036",
+      "word": "水",
+      "reading": "みず",
+      "meaning": "물",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-037",
+      "word": "特に",
+      "reading": "とくに",
+      "meaning": "특히",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-038",
+      "word": "私",
+      "reading": "わたし",
+      "meaning": "나·저",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-039",
+      "word": "行く",
+      "reading": "いく",
+      "meaning": "가다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-040",
+      "word": "見ます",
+      "reading": "みます",
+      "meaning": "봅니다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-041",
+      "word": "読む",
+      "reading": "よむ",
+      "meaning": "읽다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-042",
+      "word": "誰",
+      "reading": "だれ",
+      "meaning": "누구",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-043",
+      "word": "買いました",
+      "reading": "かいました",
+      "meaning": "샀습니다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-044",
+      "word": "買った",
+      "reading": "かった",
+      "meaning": "샀다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-045",
+      "word": "間",
+      "reading": "あいだ",
+      "meaning": "사이",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-046",
+      "word": "食べて",
+      "reading": "たべて",
+      "meaning": "먹고",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-047",
+      "word": "食べる",
+      "reading": "たべる",
+      "meaning": "먹다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-048",
+      "word": "食堂",
+      "reading": "しょくどう",
+      "meaning": "식당",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-049",
+      "word": "飲みます",
+      "reading": "のみます",
+      "meaning": "마십니다",
+      "note": ""
+    },
+    {
+      "id": "daily-questions-word-050",
+      "word": "魚",
+      "reading": "さかな",
+      "meaning": "생선",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-06",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S051",
+      "status": "covered",
+      "pageIds": [
+        "lesson-02",
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S052",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-04",
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S053",
+      "status": "covered",
+      "pageIds": [
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S054",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-05",
+        "lesson-06",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S055",
+      "status": "covered",
+      "pageIds": [
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S056",
+      "status": "covered",
+      "pageIds": [
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S057",
+      "status": "covered",
+      "pageIds": [
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S058",
+      "status": "covered",
+      "pageIds": [
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S059",
+      "status": "covered",
+      "pageIds": [
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S060",
+      "status": "covered",
+      "pageIds": [
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    }
+  ]
+}

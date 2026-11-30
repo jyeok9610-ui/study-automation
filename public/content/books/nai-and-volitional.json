@@ -1,0 +1,869 @@
+{
+  "id": "nai-and-volitional",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 10권",
+  "title": "하려는 일과 계획을 말해요",
+  "subtitle": "의지형·계획·とき",
+  "level": "입문",
+  "minutes": 24,
+  "coverColor": "#466A5B",
+  "summary": "지금 하려는 일, 생각 중인 계획, 어떤 일이 벌어진 때를 말해요.",
+  "objectives": [
+    "지금 하려는 일, 생각 중인 계획, 어떤 일이 벌어진 때를 말해요."
+  ],
+  "prerequisites": [
+    "일본어 9권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "의지형은 무엇을 하겠다는 마음을 만든다",
+      "goal": "지금 하려는 일, 생각 중인 계획, 어떤 일이 벌어진 때를 말해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "다음 주에 어디에 갈 생각이에요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "来週はどこへ行くつもりですか。",
+              "reading": "らいしゅうは どこへ いく つもりですか。",
+              "meaning": "다음 주에는 어디로 갈 생각입니까?",
+              "role": "question"
+            },
+            {
+              "ja": "京都へ行こうと思っています。",
+              "reading": "きょうとへ いこうと おもっています。",
+              "meaning": "교토에 갈 생각입니다.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S095"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "text",
+          "text": "의지형 단독은 “하자”라는 권유 또는 “해야지”라는 내 결심을 나타낸다. 같은 형태라도 누구에게 말하는지에 따라 달라진다. 정중한 行きましょう에 대응하는 보통 표현은 行こう다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "그룹",
+            "만드는 법",
+            "예"
+          ],
+          "rows": [
+            [
+              "1",
+              "마지막 う단→お단＋う",
+              "行く→行こう, 飲む→飲もう, 帰る→帰ろう"
+            ],
+            [
+              "1의 う·つ·す",
+              "각각 お·と·そ＋う",
+              "買う→買おう, 待つ→待とう, 話す→話そう"
+            ],
+            [
+              "2",
+              "る 제거＋よう",
+              "見る→見よう, 寝る→寝よう"
+            ],
+            [
+              "3",
+              "따로 익힘",
+              "する→しよう, 来る→来よう"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        },
+        {
+          "type": "text",
+          "text": "모든 동사에 よう를 그대로 붙이지 않는다. 行くようが 아니라 行こう다. 来ます의 き, 来ない의 こ, 来よう의 こ를 각각 형태와 함께 익힌다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "とする와 と思う는 같은 계획이 아니다",
+      "goal": "とする와 と思う는 같은 계획이 아니다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "電車に乗ろうとしています。",
+              "reading": "でんしゃにのろうとしています。",
+              "meaning": "전철에 타려 하고 있습니다."
+            }
+          ],
+          "sourceIds": [
+            "S099"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "의지형 乗ろう에 としています가 붙어 행동 직전이나 시도 중을 말한다. 아직 실제 승차가 이루어졌다는 뜻은 아니다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "来月、日本に行こうと思います。",
+              "reading": "らいげつ、にほんにいこうとおもいます。",
+              "meaning": "다음 달 일본에 가려고 생각합니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-03"
+        },
+        {
+          "type": "text",
+          "text": "行こう라는 마음을 と思います로 표현한다. 생각·의도이지 지금 공항으로 출발하려는 동작은 아니다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "ドアを開けようとしましたが、開きませんでした。",
+              "reading": "ドアをあけようとしましたが、あきませんでした。",
+              "meaning": "문을 열려고 했지만 열리지 않았습니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-05"
+        },
+        {
+          "type": "text",
+          "text": "시도는 했으나 성공하지 않았다. ようとする를 완료나 성공으로 번역하면 이야기가 바뀐다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-06"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "つもり·予定·의지형＋と思う를 구별하기",
+      "goal": "つもり·予定·의지형＋と思う를 구별하기",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "표현",
+            "접속",
+            "중심 의미",
+            "보충 예"
+          ],
+          "rows": [
+            [
+              "…하려고 생각",
+              "의지형＋と思う",
+              "생각·의향",
+              "勉強しようと思います。공부하려고 생각합니다."
+            ],
+            [
+              "…할 생각·작정",
+              "사전형＋つもり",
+              "내 의도",
+              "勉強するつもりです。공부할 생각입니다."
+            ],
+            [
+              "…할 예정",
+              "사전형＋予定",
+              "일정·예정",
+              "明日、会議に出る予定です。내일 회의에 나갈 예정입니다."
+            ]
+          ],
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "text",
+          "text": "명사는 旅行の予定, 안 할 생각은 行かないつもり처럼 연결한다. 계획 표현에 70–80%, 80% 이상, 100% 같은 수치를 붙인 수업 필기는 기억 보조 메모로만 보존한다. 실제 언어의 고정 확률이 아니다. 予定라고 말해도 일정은 바뀔 수 있다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "발견한 사실을 こと로 묶는다",
+      "goal": "발견한 사실을 こと로 묶는다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "수업 S099: 今朝、家を出ようとした時、お金がないことに気づきました。 — 오늘 아침 집을 나서려 했을 때 돈이 없다는 것을 알아차렸습니다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "家を出ようとした는 나서려 했다, 時는 그 시점이다. 발견 내용 お金がない를 こと로 명사화하고 に를 붙여 気づきました에 연결한다. お金がない 자체의 が는 돈이 없다는 사실 속 주어다. 문장 전체에는 상황을 만드는 절과 발견 내용을 만드는 절이 따로 들어 있다.\n\n財布がない는 지갑이 없다, 財布を忘れた는 지갑을 잊고 왔다다. 둘 다 발견 내용이 될 수 있지만 의미가 다르다. 財布が忘れた로 쓰면 지갑이 잊었다는 이상한 문장이 된다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "とき 앞의 형태는 사건의 관계를 보여 준다",
+      "goal": "とき 앞의 형태는 사건의 관계를 보여 준다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "형태",
+            "기본 관점",
+            "보충 예"
+          ],
+          "rows": [
+            [
+              "사전형＋とき",
+              "완료 전·일반적 시점",
+              "家を出るとき、鍵を確認します。집을 나설 때 열쇠를 확인합니다."
+            ],
+            [
+              "ている＋とき",
+              "진행·상태 중",
+              "食べているとき、電話がかかってきました。먹고 있을 때 전화가 걸려 왔습니다."
+            ],
+            [
+              "た형＋とき",
+              "완료된 상황·회상",
+              "家に帰ったとき、手を洗いました。집에 돌아왔을 때 손을 씻었습니다."
+            ],
+            [
+              "명사＋のとき",
+              "명사로 된 시점",
+              "子どものとき。어릴 때."
+            ],
+            [
+              "な형용사＋なとき",
+              "그런 상태일 때",
+              "暇なとき。한가할 때."
+            ]
+          ],
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "한국어의 과거 사건이라고 앞 동사까지 무조건 た형인 것은 아니다. 수업 S099: 学校に来るとき、友達に会いました。 — 학교에 올 때 친구를 만났습니다. “학교에 오기”가 아직 완료되기 전의 길에서 만났다는 관계를 来る로 말한다. 전체 과거는 会いました다.\n\n수업: ご飯を食べている時、友達が来ました。 — 밥을 먹고 있을 때 친구가 왔습니다. 먹는 동작의 중간이라는 점을 ている가 분명히 한다. 財布をなくした時、どうしますか는 과거형 なくした를 써도 특정 지난 사건만이 아니라 “잃어버린 상황이면 어떻게 하는가”라는 일반 질문이 될 수 있다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-06",
+      "title": "외식 답변에 이미 배운 개념을 적용하기",
+      "goal": "외식 답변에 이미 배운 개념을 적용하기",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "수업 S091: どちらかというと外食の方が好きです。 — 굳이 한쪽을 고르면 외식을 더 좋아합니다. どちらかというと는 양쪽을 비교한 완곡한 선호다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-01"
+        },
+        {
+          "type": "text",
+          "text": "自炊は体にもよくて、お金も節約できます는 직접 요리하면 몸에도 좋고 돈도 절약할 수 있다는 장점이다. でも、作るのが大変です에서 作るの는 만드는 행동의 명사화, が는 그 행동을 大変으로 설명하는 자리다. 마지막은 자료의 교정대로 私は外食の方が好きです로 읽는다. 몸·돈·선호는 예시 속 인물의 설명이다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-07",
+      "title": "착각을 설명할 때 원래 사실과 인물 생각을 나눈다",
+      "goal": "착각을 설명할 때 원래 사실과 인물 생각을 나눈다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "S100의 TV 이야기에서 인물은 TV가 고장 났다고 생각했다. 실제 결말은 플러그가 빠져 있었다는 발견이다. 원문의 コンセントが抜いている는 자동사·타동사가 섞인 표현이므로 抜けている로 교정한다. 抜く는 빼다, 抜ける는 빠지다다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-01"
+        },
+        {
+          "type": "text",
+          "text": "더 명확하게 쓴 보충 문장: プラグがコンセントから抜けていることに気づきました。 — 플러그가 콘센트에서 빠져 있다는 것을 알아차렸습니다. 이 문장을 새 원본 문장처럼 주장하지 않고, 사건의 실제 결과를 정확히 설명하는 응용으로 읽는다.",
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-02"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘내일 일찍 일어날 생각입니다’를 ～ようと思っています로 말해 보세요.",
+            "explanation": "예시 답변은 明日は早く起きようと思っています。입니다.\n\n읽기  あしたは はやく おきようと おもっています。\n\n뜻  내일 일찍 일어날 생각입니다.\n\n起きる에서 る를 빼고 よう를 붙여 起きよう로 만들어요."
+          },
+          "sourceIds": [
+            "S095"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "乗ろうとしています는 이미 전철을 탄 상태인가?",
+            "explanation": "아니다. 타려고 하는 직전·시도를 말한다. 이미 타고 있는 상태나 이동은 상황에 맞는 다른 표현으로 설명해야 한다."
+          },
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "“학교에 올 때 친구를 만났습니다”에서 来る를 써도 되는 이유는?",
+            "explanation": "친구를 만나는 순간 학교 도착이 아직 완료되지 않았다는 상대적 관계를 말할 수 있기 때문이다. 전체 과거는 会いました가 표현한다."
+          },
+          "sourceIds": [
+            "lesson-10"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-10",
+      "label": "기존 일본어 학습 노트 10단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S091",
+      "label": "ないで 연습과 외식 긴 답변 p55"
+    },
+    {
+      "id": "S092",
+      "label": "의지형 빈 활용표 p56"
+    },
+    {
+      "id": "S093",
+      "label": "허가·가능 필기 p49"
+    },
+    {
+      "id": "S094",
+      "label": "ない형 완성표 p53"
+    },
+    {
+      "id": "S095",
+      "label": "ないで 문형 필기 p54"
+    },
+    {
+      "id": "S096",
+      "label": "ないで 연습 정답·외식 필기 p55"
+    },
+    {
+      "id": "S097",
+      "label": "ないで 문형 또 다른 필기본 p54"
+    },
+    {
+      "id": "S098",
+      "label": "의지형 완성표 p57"
+    },
+    {
+      "id": "S099",
+      "label": "의지·발견·とき p58"
+    },
+    {
+      "id": "S100",
+      "label": "SJPT 7부 4컷 묘사 p59"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "nai-and-volitional-word-001",
+      "word": "予定",
+      "reading": "よてい",
+      "meaning": "일정·예정",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-002",
+      "word": "京都",
+      "reading": "きょうと",
+      "meaning": "교토",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-003",
+      "word": "今",
+      "reading": "いま",
+      "meaning": "지금",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-004",
+      "word": "会議",
+      "reading": "かいぎ",
+      "meaning": "회의",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-005",
+      "word": "作る",
+      "reading": "つくる",
+      "meaning": "만들다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-006",
+      "word": "勉強",
+      "reading": "べんきょう",
+      "meaning": "공부",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-007",
+      "word": "勉強する",
+      "reading": "べんきょうする",
+      "meaning": "공부하다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-008",
+      "word": "友達",
+      "reading": "ともだち",
+      "meaning": "친구",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-009",
+      "word": "外食",
+      "reading": "がいしょく",
+      "meaning": "외식",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-010",
+      "word": "大変",
+      "reading": "たいへん",
+      "meaning": "힘들다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-011",
+      "word": "好き",
+      "reading": "すき",
+      "meaning": "좋아하다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-012",
+      "word": "子ども",
+      "reading": "こども",
+      "meaning": "아이",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-013",
+      "word": "学校",
+      "reading": "がっこう",
+      "meaning": "학교",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-014",
+      "word": "家",
+      "reading": "いえ",
+      "meaning": "집",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-015",
+      "word": "寝る",
+      "reading": "ねる",
+      "meaning": "자다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-016",
+      "word": "帰る",
+      "reading": "かえる",
+      "meaning": "돌아가다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-017",
+      "word": "待つ",
+      "reading": "まつ",
+      "meaning": "기다리다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-018",
+      "word": "忘れた",
+      "reading": "わすれた",
+      "meaning": "잊었다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-019",
+      "word": "思います",
+      "reading": "おもいます",
+      "meaning": "생각합니다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-020",
+      "word": "思う",
+      "reading": "おもう",
+      "meaning": "생각하다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-021",
+      "word": "思っています",
+      "reading": "おもっています",
+      "meaning": "생각하고 있습니다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-022",
+      "word": "方",
+      "reading": "ほう",
+      "meaning": "쪽",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-023",
+      "word": "旅行",
+      "reading": "りょこう",
+      "meaning": "여행",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-024",
+      "word": "早く",
+      "reading": "はやく",
+      "meaning": "일찍·빨리",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-025",
+      "word": "明日",
+      "reading": "あした",
+      "meaning": "내일",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-026",
+      "word": "時",
+      "reading": "とき",
+      "meaning": "때",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-027",
+      "word": "暇",
+      "reading": "ひま",
+      "meaning": "한가하다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-028",
+      "word": "朝",
+      "reading": "あさ",
+      "meaning": "아침",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-029",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-030",
+      "word": "来月",
+      "reading": "らいげつ",
+      "meaning": "다음 달",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-031",
+      "word": "来週",
+      "reading": "らいしゅう",
+      "meaning": "다음 주",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-032",
+      "word": "私",
+      "reading": "わたし",
+      "meaning": "나·저",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-033",
+      "word": "行く",
+      "reading": "いく",
+      "meaning": "가다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-034",
+      "word": "行こう",
+      "reading": "いこう",
+      "meaning": "가자·가려고",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-035",
+      "word": "見る",
+      "reading": "みる",
+      "meaning": "보다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-036",
+      "word": "話す",
+      "reading": "はなす",
+      "meaning": "말하다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-037",
+      "word": "財布",
+      "reading": "さいふ",
+      "meaning": "지갑",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-038",
+      "word": "買う",
+      "reading": "かう",
+      "meaning": "사다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-039",
+      "word": "起きよう",
+      "reading": "おきよう",
+      "meaning": "일어나자·일어나려고",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-040",
+      "word": "起きる",
+      "reading": "おきる",
+      "meaning": "일어나다",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-041",
+      "word": "車",
+      "reading": "くるま",
+      "meaning": "차",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-042",
+      "word": "鍵",
+      "reading": "かぎ",
+      "meaning": "열쇠",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-043",
+      "word": "電話",
+      "reading": "でんわ",
+      "meaning": "전화",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-044",
+      "word": "電車",
+      "reading": "でんしゃ",
+      "meaning": "전철",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-045",
+      "word": "食べて",
+      "reading": "たべて",
+      "meaning": "먹고",
+      "note": ""
+    },
+    {
+      "id": "nai-and-volitional-word-046",
+      "word": "飲む",
+      "reading": "のむ",
+      "meaning": "마시다",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-10",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S091",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S092",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S093",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S094",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S095",
+      "status": "reference",
+      "pageIds": [
+        "lesson-01",
+        "practice"
+      ],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S096",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S097",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S098",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S099",
+      "status": "covered",
+      "pageIds": [
+        "lesson-02"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S100",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    }
+  ]
+}

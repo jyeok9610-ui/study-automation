@@ -1,0 +1,557 @@
+{
+  "id": "noni-and-expectations",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 18권",
+  "title": "기대와 다른 결과를 설명해요",
+  "subtitle": "のに·ので",
+  "level": "기초",
+  "minutes": 20,
+  "coverColor": "#466A5B",
+  "summary": "예상과 달랐던 일의 앞뒤를 のに로 연결해요.",
+  "objectives": [
+    "예상과 달랐던 일의 앞뒤를 のに로 연결해요."
+  ],
+  "prerequisites": [
+    "일본어 17권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "기대했던 일과 실제 일을 나누어 봐요",
+      "goal": "예상과 달랐던 일의 앞뒤를 のに로 연결해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "예약했는데 왜 못 들어갔어요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "予約しましたか。",
+              "reading": "よやくしましたか。",
+              "meaning": "예약했습니까?",
+              "role": "question"
+            },
+            {
+              "ja": "はい。予約したのに、入れませんでした。",
+              "reading": "はい。よやくしたのに、はいれませんでした。",
+              "meaning": "네. 예약했는데도 들어가지 못했어요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S171"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "薬を飲んだのに、全然良くなりません。",
+              "reading": "くすりを のんだのに、ぜんぜん よく なりません。",
+              "meaning": "약을 먹었는데도 전혀 나아지지 않아요."
+            }
+          ],
+          "sourceIds": [
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "text",
+          "text": "약을 먹으면 나아질 거라고 기대했지만 실제 결과는 달랐어요. 飲んだ는 먹었다는 과거, のに는 그 기대와 결과를 이어요.\n\n\n\n문장의 앞뒤를 따로 놓아 볼게요.\n\n- 한 일: 薬を飲んだ — 약을 먹었어요.\n- 기대: 이제 조금 나아질 것 같아요. 이 부분이 문장에 꼭 적혀 있지는 않아요.\n- 실제 결과: 全然良くなりません — 전혀 나아지지 않아요.\n\n그 사이를 のに로 이으면 “먹었는데도”라는 느낌이 돼요. ‘の＝의, に＝에’처럼 두 조사를 따로 번역하지 말고 のに라는 묶음으로 읽어 주세요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "수업 예문을 다른 상황에서도 읽어요",
+      "goal": "수업 예문을 다른 상황에서도 읽어요",
+      "minutes": 5,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "昨日、早くたくさん寝たのに、まだ眠いです。",
+              "reading": "きのう、はやく たくさん ねたのに、まだ ねむいです。",
+              "meaning": "어제 일찍 많이 잤는데도 아직 졸려요."
+            }
+          ],
+          "sourceIds": [
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "많이 잤으면 덜 졸릴 것이라는 예상과 다른 상태예요. まだ는 아직이에요. 早くたくさん은 인쇄된 표현을 보존했어요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "このステーキは高いのに、おいしくないです。",
+              "reading": "この ステーキは たかいのに、おいしくないです。",
+              "meaning": "이 스테이크는 비싼데도 맛있지 않아요."
+            }
+          ],
+          "sourceIds": [
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-03"
+        },
+        {
+          "type": "text",
+          "text": "비싸면 맛도 좋을 거라고 기대한 화자의 아쉬움이 느껴져요. 비싸면 반드시 맛있다는 사실을 말한 것은 아니에요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "この会社は（　）のに、仕事がたくさんあって大変です。",
+              "reading": "この かいしゃは（　）のに、しごとが たくさん あって たいへんです。",
+              "meaning": "이 회사는 …인데도 일이 많아서 힘들어요."
+            }
+          ],
+          "sourceIds": [
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-05"
+        },
+        {
+          "type": "text",
+          "text": "빈칸 내용에 따라 앞뒤가 뜻으로 연결되는지 생각해 봐요. 뒤는 일이 많아서 힘들다는 사정이에요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-06"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "覚えたばかりなのに（　）てしまいました。",
+              "reading": "おぼえた ばかりなのに（　）て しまいました。",
+              "meaning": "막 외웠는데도 …해 버렸어요."
+            }
+          ],
+          "sourceIds": [
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-07"
+        },
+        {
+          "type": "text",
+          "text": "覚えたばかり는 외운 지 얼마 안 됐다는 말이에요. 보충 완성 忘れてしまいました는 잊어버렸어요이며, 이때 빈칸은 忘れ예요.\n\n\n\nE05의 ばかり는 이 문장에서 ‘막 …한 참’이라는 말이에요. 시계로 재서 정확히 몇 분 이내라는 고정 기준은 아니에요. 여기서는 외운 지 얼마 되지 않았다고 느끼는데 잊어서 아쉬운 상황이에요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-08"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "この会社は小さいのに、仕事がたくさんあって大変です。",
+              "reading": "この かいしゃは ちいさいのに、しごとが たくさん あって たいへんです。",
+              "meaning": "이 회사는 작은데도 일이 많아서 힘들어요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "title": "원문 빈칸은 보충 예로 완성해 봐요",
+          "id": "lesson-02-09"
+        },
+        {
+          "type": "text",
+          "text": "E04의 빈칸에 小さい＝작다를 넣은 보충 답이에요. 작은 회사면 일이 적을 것이라고 화자가 예상했다는 설정이에요. 작은 회사는 언제나 일이 적다는 일반 사실은 아니고, 다른 뜻이 통하는 답도 가능해요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-10"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "覚えたばかりなのに忘れてしまいました。",
+              "reading": "おぼえた ばかりなのに わすれて しまいました。",
+              "meaning": "막 외웠는데도 잊어버렸어요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-11"
+        },
+        {
+          "type": "text",
+          "text": "E05의 빈칸에는 忘れ를 넣었어요. 뒤에 てしまいました가 이미 있으니 忘れて 전체를 넣어 て를 두 번 만들지 않도록 봐 주세요. てしまいました에는 여기서 아쉽게도 그 일이 생겼다는 느낌이 있어요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-12"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "ので와 모양이 비슷해서 헷갈릴 수 있어요",
+      "goal": "ので와 모양이 비슷해서 헷갈릴 수 있어요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "앞에서 14단원의 ので＝…라서를 만났어요. 두 문장을 새로 만들어 비교해 볼게요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "薬を飲んだので、よくなりました。",
+              "reading": "くすりを のんだので、よく なりました。",
+              "meaning": "약을 먹어서 나아졌어요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "薬を飲んだのに、よくなりません。",
+              "reading": "くすりを のんだのに、よく なりません。",
+              "meaning": "약을 먹었는데도 나아지지 않아요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-03"
+        },
+        {
+          "type": "text",
+          "text": "ので에서는 먹은 일을 나아진 이유로 설명해요. のに에서는 먹었으니 나아질 거라고 생각했는데 실제로는 달랐음을 말해요. 글자가 비슷하지만 앞뒤 이야기를 잇는 방향이 달라요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "앞에 붙는 모양은 이렇게 달라져요",
+      "goal": "앞에 붙는 모양은 이렇게 달라져요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "앞말",
+            "연결",
+            "짧게 읽어 봐요"
+          ],
+          "rows": [
+            [
+              "동사",
+              "보통형＋のに",
+              "飲んだのに（のんだのに） / 먹었는데도"
+            ],
+            [
+              "い형용사",
+              "い 등을 그대로 두고＋のに",
+              "高いのに（たかいのに） / 비싼데도"
+            ],
+            [
+              "な형용사 현재 긍정",
+              "な＋のに",
+              "便利なのに（べんりなのに） / 편리한데도"
+            ],
+            [
+              "명사 현재 긍정",
+              "な＋のに",
+              "休みなのに（やすみなのに） / 휴일인데도"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "명사나 な형용사가 항상 な로만 바뀌는 것은 아니에요. 위 표는 현재 긍정일 때예요. 과거라면 休みだったのに（やすみだったのに）＝휴일이었는데도, 부정이라면 休みじゃないのに＝휴일이 아닌데도처럼 바뀌어요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "のに의 뒤가 꼭 나쁜 결과인 것은 아니에요",
+      "goal": "のに의 뒤가 꼭 나쁜 결과인 것은 아니에요",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "S167에는 若いのに、対応もよくて、評判もいいらしいです가 있었어요. 읽기는 わかいのに、たいおうも よくて、ひょうばんも いいらしいです예요. “젊은데도 응대도 좋고 평판도 좋다고 해요”라는 뜻이에요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "이 말은 경험이 많지 않을 것이라는 그 화자의 예상과 다른 평가예요. 젊으면 원래 응대를 못 한다는 사실로 외우지 마세요. のに의 핵심은 ‘무조건 나쁜 결과’라기보다 예상과 어긋남이에요.",
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘일요일인데도 일을 해요’라고 말해 보세요.",
+            "explanation": "예시 답변은 日曜日なのに、仕事をします。입니다.\n\n읽기  にちようびなのに、しごとを します。\n\n뜻  일요일인데도 일을 합니다.\n\n日曜日는 명사라서 なのに를 붙여요. 쉬리라는 예상과 실제 행동을 나란히 말하는 문장이에요."
+          },
+          "sourceIds": [
+            "S171"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "약을 먹어서 나아졌다는 말에는 ので와 のに 중 무엇이 잘 맞나요?",
+            "explanation": "飲んだので、よくなりました예요. 앞일을 뒤 결과의 이유로 설명해요. 飲んだのに、よくなりません은 약을 먹었는데도 나아지지 않았다는 다른 뜻이에요."
+          },
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "休み 뒤에 のに를 붙일 때는 休みだのに라고 하나요?",
+            "explanation": "현재 긍정이면 休みなのに(やすみなのに)예요. 명사나 な형용사 현재 긍정에서는 な로 연결해요. 과거 休みだったのに와도 구별해 주세요."
+          },
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 3",
+          "reflection": {
+            "prompt": "覚えたばかりなのに（　）てしまいました를 잊어버렸어요로 완성하려면?",
+            "explanation": "忘れ를 넣어 忘れてしまいました(わすれて しまいました)라고 해요. 뒤의 て가 이미 있으므로 빈칸에는 忘れて 전체를 다시 넣지 않아요."
+          },
+          "sourceIds": [
+            "lesson-18"
+          ],
+          "provenance": "supplement",
+          "id": "practice-04"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-18",
+      "label": "기존 일본어 학습 노트 18단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S171",
+      "label": "と・のに・らしい p25"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "noni-and-expectations-word-001",
+      "word": "予約",
+      "reading": "よやく",
+      "meaning": "예약",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-002",
+      "word": "仕事",
+      "reading": "しごと",
+      "meaning": "일",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-003",
+      "word": "休み",
+      "reading": "やすみ",
+      "meaning": "휴일·휴가·쉼",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-004",
+      "word": "会社",
+      "reading": "かいしゃ",
+      "meaning": "회사",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-005",
+      "word": "便利",
+      "reading": "べんり",
+      "meaning": "편리하다",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-006",
+      "word": "入れませんでした",
+      "reading": "はいれませんでした",
+      "meaning": "들어갈 수 없었습니다",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-007",
+      "word": "全然",
+      "reading": "ぜんぜん",
+      "meaning": "전혀",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-008",
+      "word": "大変",
+      "reading": "たいへん",
+      "meaning": "힘들다",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-009",
+      "word": "寝た",
+      "reading": "ねた",
+      "meaning": "잤다",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-010",
+      "word": "小さい",
+      "reading": "ちいさい",
+      "meaning": "작다",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-011",
+      "word": "日曜日",
+      "reading": "にちようび",
+      "meaning": "일요일",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-012",
+      "word": "早く",
+      "reading": "はやく",
+      "meaning": "일찍·빨리",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-013",
+      "word": "昨日",
+      "reading": "きのう",
+      "meaning": "어제",
+      "note": ""
+    },
+    {
+      "id": "noni-and-expectations-word-014",
+      "word": "高い",
+      "reading": "たかい",
+      "meaning": "비싸다·높다",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-18",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S171",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    }
+  ]
+}

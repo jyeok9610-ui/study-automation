@@ -1,0 +1,802 @@
+{
+  "id": "stories-and-plain-form",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 11권",
+  "title": "보통형으로 사건을 이야기해요",
+  "subtitle": "보통형·명사 수식·그림 이야기",
+  "level": "입문",
+  "minutes": 24,
+  "coverColor": "#795544",
+  "summary": "동사와 형용사의 보통형을 구분하고 일어난 일을 순서대로 설명해요.",
+  "objectives": [
+    "동사와 형용사의 보통형을 구분하고 일어난 일을 순서대로 설명해요."
+  ],
+  "prerequisites": [
+    "일본어 10권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "보통형은 반말 전용 문법이 아니다",
+      "goal": "동사와 형용사의 보통형을 구분하고 일어난 일을 순서대로 설명해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "어제 산 책은 어디에 있어요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "昨日買った本はどこですか。",
+              "reading": "きのう かった ほんは どこですか。",
+              "meaning": "어제 산 책은 어디에 있습니까?",
+              "role": "question"
+            },
+            {
+              "ja": "机の上にあります。",
+              "reading": "つくえの うえに あります。",
+              "meaning": "책상 위에 있습니다.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S109"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "text",
+          "text": "정중형은 문장 끝의 です·ます로 상대에게 말하는 태도를 나타낸다. 보통형은 친한 대화에도 쓰지만 문장 안에서 생각·이유·명사 수식의 내용을 만드는 형태이기도 하다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "text",
+          "text": "明日行くと思います는 “내일 갈 것이라고 생각합니다”라는 정중한 문장이다. 行く는 생각의 내용이므로 보통형, 끝의 思います는 상대에게 말하는 정중형이다. 앞의 모든 동사까지 ます로 바꾸어 行きますと思います로 만들지 않는다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "네 품사의 보통형을 비교한다",
+      "goal": "네 품사의 보통형을 비교한다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "품사",
+            "비과거 긍정",
+            "비과거 부정",
+            "과거 긍정",
+            "과거 부정"
+          ],
+          "rows": [
+            [
+              "명사 学生",
+              "学生だ",
+              "学生じゃない",
+              "学生だった",
+              "学生じゃなかった"
+            ],
+            [
+              "な형용사 静か",
+              "静かだ",
+              "静かじゃない",
+              "静かだった",
+              "静かじゃなかった"
+            ],
+            [
+              "い형용사 高い",
+              "高い",
+              "高くない",
+              "高かった",
+              "高くなかった"
+            ],
+            [
+              "동사 書く",
+              "書く",
+              "書かない",
+              "書いた",
+              "書かなかった"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "ている의 보통형은 読んでいる, 과거는 読んでいた다. 부정·과거에도 단어별 활용 원리를 유지한다. い형용사 뒤에 高いだ라고 하지 않는다. 명사·な형용사 현재 긍정의 だ와 달리, 동사는 사전형 그 자체로 끝난다.\n\n원문의 사전형 기호 〜る는 모든 동사를 る로 만들라는 뜻이 아니다. 書く·泳ぐ·話す·飲む도 사전형이다. 처음 보는 단어는 사전에서 실제 원형과 그룹을 확인한다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "だ·생략·な·の — 뒤에 무엇이 오느냐를 본다",
+      "goal": "だ·생략·な·の — 뒤에 무엇이 오느냐를 본다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "명사·な형용사 현재 긍정에서 접속 변화가 두드러진다. 다음 보충 예를 한 덩어리씩 읽는다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "뒤 표현",
+            "명사 学生",
+            "な형용사 静か"
+          ],
+          "rows": [
+            [
+              "と思う, から, 전문 そうだ",
+              "学生だと思います",
+              "静かだと思います"
+            ],
+            [
+              "かもしれない, みたいだ",
+              "学生かもしれません",
+              "静かみたいです"
+            ],
+            [
+              "ようだ",
+              "学生のようです",
+              "静かなようです"
+            ],
+            [
+              "んです, ので, のに",
+              "学生なんです",
+              "静かなんです"
+            ],
+            [
+              "기본 명사 수식",
+              "学生のかばん",
+              "静かな部屋"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "text",
+          "text": "学生なんです는 学生だんです가 아니라 だ→な＋んです다. 学生かもしれません에는 だ가 없다. 学生のようです에는 の가 온다. 표를 네 가지 다른 “시제”로 생각하지 말고 뒤 문형에 맞는 연결 방식으로 본다.\n\n과거 부정이면 学生じゃなかったんです, 과거 긍정이면 静かだったと思います다. 현재 긍정의 규칙을 다른 시제까지 덮어씌워 静かだったなと思います로 만들지 않는다. 일반적인 명사＋の도 관계 표현의 기본형이지 모든 명사 연결에 の가 반드시 필요한 것은 아니다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-03"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "そうだ — 들은 말과 보이는 모습은 다른 접속",
+      "goal": "そうだ — 들은 말과 보이는 모습은 다른 접속",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "원문 S108의 보통형＋そうだ 표는 전문, 즉 들은 이야기를 뜻한다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "- 보충 전문: この店はおいしいそうです。 — 이 가게는 맛있다고 합니다. 맛있다는 정보 おいしい를 들었다.\n- 보충 양태: この料理はおいしそうです。 — 이 요리는 맛있어 보입니다. 눈앞의 모습으로 판단한다. おいしい의 마지막 い를 떼고 そう를 붙였다.\n- 보충 전문: 彼は学生だそうです。 — 그는 학생이라고 합니다. 명사 현재 긍정의 だ를 유지한다.\n- 보충 양태: この部屋は静かそうです。 — 이 방은 조용해 보입니다. な형용사 어간＋そう다.\n\n양태에서는 동사 ます어간＋そう로 “곧 …할 것 같다”를 말하기도 한다. 雨が降りそうです는 비가 올 것 같습니다. 명사에 양태 そう를 같은 방식으로 직접 붙이는 것은 기본 문형이 아니다. 좋은 모습은 いいそう가 아니라 よさそう다. 형태와 정보의 근거를 함께 확인한다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "명사 수식은 짧은 문장을 앞에 넣는 것이다",
+      "goal": "명사 수식은 짧은 문장을 앞에 넣는 것이다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "昨日買った本を読みます。",
+              "reading": "きのうかったほんをよみます。",
+              "meaning": "어제 산 책을 읽습니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "昨日買った가 本을 설명하고, 本を読みます가 주된 서술이다. 買った는 책을 산 과거, 読みます는 현재 습관이나 미래 행동이어서 서로 시간이 달라도 가능하다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "カートの中にジュースやお菓子などが入っています。",
+              "reading": "カートのなかにジュースやかしなどがはいっています。",
+              "meaning": "카트 안에 주스와 과자 등이 들어 있습니다."
+            }
+          ],
+          "sourceIds": [
+            "S103"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-03"
+        },
+        {
+          "type": "text",
+          "text": "や/など는 대표 예시다. 목록 전체를 다 열거하는 と와 구별한다. 入っています는 들어 있는 상태를 말한다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-06",
+      "title": "4컷 이야기의 구조를 잡기",
+      "goal": "4컷 이야기의 구조를 잡기",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "수업 S103–S106의 슈퍼마켓 이야기에서는 장소·인물 → 행동·예상 → 문제 발견 → 결과를 말한다. 그림에 없는 지갑의 실제 위치는 확정하지 않는다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-01"
+        },
+        {
+          "type": "text",
+          "text": "기존 필기를 정돈한 학습용 보충 답안\n\n男の人はスーパーで買い物をしていました。\n\n短い列に並びましたが、前の人がたくさん買ったので、時間がかかりました。\n\nお金を払おうとしたとき、財布を忘れたことに気づきました。\n\nそれで、何も買わないで家に帰りました。\n\n남자는 슈퍼에서 쇼핑 중이었습니다. 짧은 줄에 섰지만 앞사람이 물건을 많이 사서 시간이 걸렸습니다. 돈을 내려 할 때 지갑을 잊고 온 것을 알아차렸습니다. 그래서 아무것도 사지 않고 집에 돌아갔습니다. 並ぶ(줄을 서다)는 원문 行きました 대신 상황을 명확하게 한 보충 어휘다.\n\n- 買い物をしていました: 사건 당시의 진행·배경.\n- 並びましたが: 예상과 다른 결과로 연결. 列는 줄이다.\n- 買ったので: 앞사람의 구매가 오래 걸린 이유. 동사 과거 보통형＋ので.\n- 払おうとしたとき: 돈을 내려고 했지만 아직 내지 못한 단계.\n- 財布を忘れたことに気づきました: 잊은 대상은 を, 발견 내용은 ことに로 묶음.\n- 何も買わないで: 아무것도 구매하지 않은 채 돌아온 결과.\n\n그림을 실시간 묘사할 때 현재형을 쓰고 지난 사건 전체를 회상할 때 과거형을 쓸 수 있다. 처음 연습할 때는 시점을 정해 문장 끝을 일관되게 맞춘다. 한 문장 안의 모든 절을 무조건 같은 시제로 만드는 것과는 다르다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-07",
+      "title": "원문 오류를 개념과 연결한다",
+      "goal": "원문 오류를 개념과 연결한다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "예문 속 표현을 소리 내어 읽고, 아래 설명에서 그 표현이 맡은 역할을 찾아보세요.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-01"
+        },
+        {
+          "type": "text",
+          "text": "S105의 財布が忘れた는 財布を忘れた로 교정한다. S104의 잘린 인쇄 답안 뒷부분은 재구성해 원문으로 제시하지 않는다. 긴 답변을 자연스럽게 만들 때도 문법적 교정과 그림에 없는 사건 창작을 구별한다.",
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-02"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘내일 보는 영화’에서 ‘보는’을 보통형으로 써 보세요.",
+            "explanation": "예시 답변은 明日見る映画입니다.\n\n읽기  あした みる えいが\n\n뜻  내일 보는 영화\n\n見る가 바로 뒤의 映画를 꾸며요. 明日가 미래의 시간임을 알려 줍니다."
+          },
+          "sourceIds": [
+            "S109"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "정중하게 말하고 싶으면 学生ですと思います라고 하면 되는가?",
+            "explanation": "学生だと思います가 기본이다. 생각의 내용은 보통형 学生だ, 문장 전체의 정중함은 思います가 만든다."
+          },
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "おいしいそうです와 おいしそうです는?",
+            "explanation": "おいしいそうです는 맛있다고 들은 정보, おいしそうです는 맛있어 보인다는 모습 판단이다. 접속과 근거가 모두 다르다."
+          },
+          "sourceIds": [
+            "lesson-11"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-11",
+      "label": "기존 일본어 학습 노트 11단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S101",
+      "label": "귀가 직전 그림"
+    },
+    {
+      "id": "S102",
+      "label": "의지·발견·とき 필기 p58"
+    },
+    {
+      "id": "S103",
+      "label": "슈퍼마켓 4컷 첫 설명"
+    },
+    {
+      "id": "S104",
+      "label": "슈퍼마켓 4컷 대기 설명"
+    },
+    {
+      "id": "S105",
+      "label": "슈퍼마켓 4컷 지갑 발견"
+    },
+    {
+      "id": "S106",
+      "label": "슈퍼마켓 4컷 결말"
+    },
+    {
+      "id": "S107",
+      "label": "정중형·보통형 전체표 p2"
+    },
+    {
+      "id": "S108",
+      "label": "뒤 표현별 보통형 연결표 p3"
+    },
+    {
+      "id": "S109",
+      "label": "정중형·보통형 표 p45"
+    },
+    {
+      "id": "S110",
+      "label": "정중형·보통형 표 필기 p45"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "stories-and-plain-form-word-001",
+      "word": "上",
+      "reading": "うえ",
+      "meaning": "위",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-002",
+      "word": "中",
+      "reading": "なか",
+      "meaning": "안·속",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-003",
+      "word": "人",
+      "reading": "にん",
+      "meaning": "사람을 세는 단위",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-004",
+      "word": "何",
+      "reading": "なに／なん",
+      "meaning": "무엇",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-005",
+      "word": "前",
+      "reading": "まえ",
+      "meaning": "앞",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-006",
+      "word": "学生",
+      "reading": "がくせい",
+      "meaning": "학생",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-007",
+      "word": "家",
+      "reading": "いえ",
+      "meaning": "집",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-008",
+      "word": "帰り",
+      "reading": "かえり",
+      "meaning": "돌아감·돌아오는 길",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-009",
+      "word": "帰りました",
+      "reading": "かえりました",
+      "meaning": "돌아갔습니다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-010",
+      "word": "店",
+      "reading": "みせ",
+      "meaning": "가게",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-011",
+      "word": "忘れた",
+      "reading": "わすれた",
+      "meaning": "잊었다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-012",
+      "word": "思います",
+      "reading": "おもいます",
+      "meaning": "생각합니다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-013",
+      "word": "思う",
+      "reading": "おもう",
+      "meaning": "생각하다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-014",
+      "word": "払おう",
+      "reading": "はらおう",
+      "meaning": "지불하자·지불하려고",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-015",
+      "word": "料理",
+      "reading": "りょうり",
+      "meaning": "요리",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-016",
+      "word": "明日",
+      "reading": "あした",
+      "meaning": "내일",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-017",
+      "word": "映画",
+      "reading": "えいが",
+      "meaning": "영화",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-018",
+      "word": "昨日",
+      "reading": "きのう",
+      "meaning": "어제",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-019",
+      "word": "時",
+      "reading": "とき",
+      "meaning": "때",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-020",
+      "word": "時間",
+      "reading": "じかん",
+      "meaning": "시간",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-021",
+      "word": "書く",
+      "reading": "かく",
+      "meaning": "쓰다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-022",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-023",
+      "word": "机",
+      "reading": "つくえ",
+      "meaning": "책상",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-024",
+      "word": "泳ぐ",
+      "reading": "およぐ",
+      "meaning": "수영하다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-025",
+      "word": "男",
+      "reading": "おとこ",
+      "meaning": "남자",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-026",
+      "word": "短い",
+      "reading": "みじかい",
+      "meaning": "짧다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-027",
+      "word": "行きました",
+      "reading": "いきました",
+      "meaning": "갔습니다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-028",
+      "word": "行きます",
+      "reading": "いきます",
+      "meaning": "갑니다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-029",
+      "word": "行く",
+      "reading": "いく",
+      "meaning": "가다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-030",
+      "word": "見る",
+      "reading": "みる",
+      "meaning": "보다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-031",
+      "word": "話す",
+      "reading": "はなす",
+      "meaning": "말하다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-032",
+      "word": "読みます",
+      "reading": "よみます",
+      "meaning": "읽습니다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-033",
+      "word": "財布",
+      "reading": "さいふ",
+      "meaning": "지갑",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-034",
+      "word": "買い物",
+      "reading": "かいもの",
+      "meaning": "쇼핑",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-035",
+      "word": "買った",
+      "reading": "かった",
+      "meaning": "샀다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-036",
+      "word": "部屋",
+      "reading": "へや",
+      "meaning": "방",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-037",
+      "word": "間",
+      "reading": "あいだ",
+      "meaning": "사이",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-038",
+      "word": "降りそう",
+      "reading": "ふりそう",
+      "meaning": "곧 내릴 것 같다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-039",
+      "word": "雨",
+      "reading": "あめ",
+      "meaning": "비",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-040",
+      "word": "静か",
+      "reading": "しずか",
+      "meaning": "조용하다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-041",
+      "word": "飲む",
+      "reading": "のむ",
+      "meaning": "마시다",
+      "note": ""
+    },
+    {
+      "id": "stories-and-plain-form-word-042",
+      "word": "高い",
+      "reading": "たかい",
+      "meaning": "비싸다·높다",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-11",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S101",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S102",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S103",
+      "status": "covered",
+      "pageIds": [
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S104",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S105",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S106",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S107",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S108",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S109",
+      "status": "reference",
+      "pageIds": [
+        "lesson-01",
+        "practice"
+      ],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "S110",
+      "status": "reference",
+      "pageIds": [],
+      "reason": "기존 학습 노트가 연결하는 수업 자료"
+    }
+  ]
+}

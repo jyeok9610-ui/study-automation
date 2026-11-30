@@ -1,0 +1,1158 @@
+{
+  "id": "supplement-requests-and-review",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 13권",
+  "title": "부탁을 주고받고 대안을 제시해요",
+  "subtitle": "수혜 표현·방침·목적 이동",
+  "level": "입문",
+  "minutes": 27,
+  "coverColor": "#72536F",
+  "summary": "누가 도움을 주는지 찾고 부탁에 답하면서 다른 방법을 제안해요.",
+  "objectives": [
+    "누가 도움을 주는지 찾고 부탁에 답하면서 다른 방법을 제안해요."
+  ],
+  "prerequisites": [
+    "일본어 12권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "누가 누구에게 도움을 주는가",
+      "goal": "누가 도움을 주는지 찾고 부탁에 답하면서 다른 방법을 제안해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "title": "이 사전 좀 빌려주실래요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "この辞書を貸してもらえますか。",
+              "reading": "この じしょを かして もらえますか。",
+              "meaning": "이 사전을 빌려주실 수 있나요?",
+              "role": "question"
+            },
+            {
+              "ja": "すみません、今使っています。午後なら貸せます。",
+              "reading": "すみません、いま つかっています。ごごなら かせます。",
+              "meaning": "지금 쓰고 있어요. 오후라면 빌려드릴 수 있습니다.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S119"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "text",
+          "text": "기본 재료는 동사의 て형이다. 아래는 같은 “설명하기”를 관점만 바꾼 보충 예문이다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "표현",
+            "문장",
+            "관점"
+          ],
+          "rows": [
+            [
+              "てあげる",
+              "私は友達に説明してあげました。나는 친구에게 설명해 주었습니다.",
+              "내가 도움을 주는 쪽"
+            ],
+            [
+              "てくれる",
+              "友達が私に説明してくれました。친구가 나에게 설명해 주었습니다.",
+              "친구가 나 쪽에 도움을 줌"
+            ],
+            [
+              "てもらう",
+              "私は友達に説明してもらいました。나는 친구에게 설명을 받았습니다.",
+              "내가 도움을 받은 쪽"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        },
+        {
+          "type": "text",
+          "text": "してくれる에서는 행동한 친구가 주어, してもらう에서는 도움을 받은 내가 주어다. 같은 사건도 다르게 말할 수 있다. 실제 수혜의 범위는 화자가 자기편으로 보는 사람까지 넓어질 수 있으므로 항상 나 한 명으로 제한하지 않는다.\n\nてあげる는 도움을 강조하는 관점이어서 상대와 관계에 따라 생색처럼 들릴 수 있다. 현재는 무조건 모든 “해 주다”에 붙이기보다 누가 행동하고 누구에게 도움이 되는지부터 읽는다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "부탁할 때는 능력보다 상대의 협력을 묻는다",
+      "goal": "부탁할 때는 능력보다 상대의 협력을 묻는다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "すみません、辞書を貸してもらえますか。",
+              "reading": "すみません、じしょをかしてもらえますか。",
+              "meaning": "죄송하지만 사전을 빌려주실 수 있나요?"
+            }
+          ],
+          "sourceIds": [
+            "S119",
+            "S123",
+            "S124"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "貸す→貸して는 상대가 빌려주는 행동이다. もらえますか는 내가 그 도움을 받을 수 있는지 묻는다. 한국어의 “내가 빌리다”를 보고 借りる를 넣으면 같은 틀이 되지 않는다.\n\n수업: 面接の時に着るスーツを貸してくれませんか。 — 면접 때 입을 정장을 빌려주시겠어요? 面接の時に着る가 スーツ를 꾸미고, 貸してくれませんか가 부탁이다. 스ーツを 앞에서 명사 수식 덩어리를 먼저 묶으면 길어도 읽기 쉽다.\n\nS119의 犬、預かってもらえますか는 개를 맡아줄 수 있는지 부탁한다. 預かる는 맡아서 보관·돌보다, 부탁하는 화자가 상대에게 맡기는 預ける와 관점이 다르다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "ないようにしています — 방침·지속적인 노력",
+      "goal": "ないようにしています — 방침·지속적인 노력",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "辞書は貸さないようにしています。",
+              "reading": "じしょはかさないようにしています。",
+              "meaning": "사전은 빌려주지 않으려고 하고 있어요."
+            }
+          ],
+          "sourceIds": [
+            "S119",
+            "S120",
+            "S121",
+            "S122",
+            "S123",
+            "S124",
+            "S125",
+            "S126",
+            "S127",
+            "S128",
+            "S129",
+            "S130",
+            "S131",
+            "S132",
+            "S133",
+            "S134",
+            "S135",
+            "S136",
+            "S137",
+            "S138"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "text",
+          "text": "貸す→貸さない에 ようにしています를 붙인다. 지금 이 순간 사전을 빌려주지 않고 있다는 동작 묘사보다 평소 지키는 방침에 가깝다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "今ダイエット中ですから、食べないようにしています。",
+              "reading": "いまだいえっとちゅうですから、たべないようにしています。",
+              "meaning": "지금 다이어트 중이라 먹지 않으려고 하고 있어요."
+            }
+          ],
+          "sourceIds": [
+            "S119",
+            "S120",
+            "S121",
+            "S122",
+            "S123",
+            "S124",
+            "S125",
+            "S126",
+            "S127",
+            "S128",
+            "S129",
+            "S130",
+            "S131",
+            "S132",
+            "S133",
+            "S134",
+            "S135",
+            "S136",
+            "S137",
+            "S138"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-03"
+        },
+        {
+          "type": "text",
+          "text": "문장 밖의 음식·상황이 무엇인지 함께 확인한다. 이 문형이 의도적으로 조절하는 습관·노력을 표현한다는 점이 핵심이다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "毎日、少し歩くようにしています。",
+              "reading": "まいにち、すこしあるくようにしています。",
+              "meaning": "매일 조금 걷도록 하고 있습니다."
+            }
+          ],
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-05"
+        },
+        {
+          "type": "text",
+          "text": "긍정 습관에도 사전형＋ようにしている를 쓸 수 있다. 歩こうと思います라는 의향과 달리 지속적으로 실천하려는 습관을 나타낸다. つもり/予定와의 비교는 10을 본다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-06"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "거절 뒤에 가능한 사람·시간·방법을 제시한다",
+      "goal": "거절 뒤에 가능한 사람·시간·방법을 제시한다",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "キムさんに頼んでみたらどうですか。",
+              "reading": "キムさんにたのんでみたらどうですか。",
+              "meaning": "김 씨에게 부탁해 보면 어떨까요?"
+            }
+          ],
+          "sourceIds": [
+            "S125"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "text",
+          "text": "頼む→頼んで, てみる로 시도, たらどうですか로 제안을 만든다. 형태가 여러 겹이어도 하나씩 연결하면 된다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "実はうち、ペット禁止なんです。",
+              "reading": "じつはうち、きんしなんです。",
+              "meaning": "사실 저희 집은 반려동물을 키우는 게 금지돼 있어요."
+            }
+          ],
+          "sourceIds": [
+            "S125"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-03"
+        },
+        {
+          "type": "text",
+          "text": "禁止라는 명사＋なんです로 거절의 배경을 설명한다. 그 뒤 他の人に頼んでみたらどうですか로 다른 사람이라는 대안을 준다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "実は今日は都合が悪いんです。明日なら大丈夫ですが、明日はどうですか。",
+              "reading": "じつはきょうはつごうがわるいんです。あしたならだいじょうぶですが、あしたはどうですか。",
+              "meaning": "오늘은 사정이 여의치 않아요."
+            }
+          ],
+          "sourceIds": [
+            "S125"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-05"
+        },
+        {
+          "type": "text",
+          "text": "내일이라면 괜찮은데 내일은 어떠세요? 시간 문제에는 시간 대안을 낸다. 상대의 부탁 전체를 거절한 것인지 특정 조건만 어려운 것인지 구별한다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-06"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "일상 답변의 새 표현",
+      "goal": "일상 답변의 새 표현",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "毎日欠かさず書いています。",
+              "reading": "まいにちかかさずかいています。",
+              "meaning": "매일 빠짐없이 쓰고 있습니다."
+            }
+          ],
+          "sourceIds": [
+            "S120",
+            "S122"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "欠かす(거르다)의 부정 연결 ず를 포함한 欠かさず를 “거르지 않고”라는 덩어리로 익힌다. ている는 여기서 매일 이어지는 습관이다.\n\nダイアリではなく、アプリに書いています는 다이어리가 아니라 앱에 적는다는 대비다. 일반적인 표기는 ダイアリー를 쓴다. Nではなく、N은 명사 A를 부정하고 B를 고르는 표현으로, 모든 동사 행동을 ないで로 잇는 것과 다르다.\n\nジムではなく、家でヨガやストレッチをしています는 헬스장이 아니라 집에서 요가·스트레칭 등을 한다는 뜻이다. 場所の では와 행동 장소 で, 예시 나열 や를 구별한다.\n\nその代わり、お茶を飲んでいます는 커피 대신 차를 마신다는 대체다. サークルにも参加しています는 동아리에도 참여한다는 뜻으로, 参加する의 대상 に에 も가 더해졌다. 抹茶는 말차다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-06",
+      "title": "발표에 대한 설명 — 잘함과 자신감",
+      "goal": "발표에 대한 설명 — 잘함과 자신감",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "どちらかというと、私は人前で話すのが苦手です。",
+              "reading": "どちらかというと、わたしはひとまえではなすのがにがてです。",
+              "meaning": "굳이 어느 쪽인가 하면 저는 사람들 앞에서 말하는 것이 어려워요."
+            }
+          ],
+          "sourceIds": [
+            "S121"
+          ],
+          "provenance": "source",
+          "id": "lesson-06-01"
+        },
+        {
+          "type": "text",
+          "text": "人前で話す / の / が / 苦手です로 나눈다. 人前에서 말하는 행동 전체를 の로 명사화했다. 上手는 기량, 得意는 자신 있는 영역, 苦手는 자신 없거나 꺼리는 영역이라는 차이를 다시 확인한다.\n\nプレゼンの時はいつもどきどきします는 발표할 때 늘 두근거린다는 뜻이다. どきどき는 긴장·심장 두근거림, わくわく는 기대·설렘이다. 모든 긴장을 설렘으로 바꿔 번역하지 않는다. 계획 표현의 퍼센트 메모는 10처럼 의향·작정·일정의 차이로 읽는다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-02"
+        }
+      ]
+    },
+    {
+      "id": "lesson-07",
+      "title": "…하러 가다 — 이동 목적의 に",
+      "goal": "…하러 가다 — 이동 목적의 に",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "映画を見に行きます。",
+              "reading": "えいがをみにいきます。",
+              "meaning": "영화를 보러 갑니다."
+            }
+          ],
+          "sourceIds": [
+            "S126"
+          ],
+          "provenance": "source",
+          "id": "lesson-07-01"
+        },
+        {
+          "type": "text",
+          "text": "見ます의 어간 見에 に를 붙인다. 映画を는 보는 대상이고 見に는 가는 목적이다. 見るに行く나 見ますに行く로 만들지 않는다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-02"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "형태",
+            "수업 예",
+            "뜻"
+          ],
+          "rows": [
+            [
+              "ます어간＋に行く",
+              "買いに行く / 食べに行く / 飲みに行く",
+              "사러 / 먹으러 / 마시러 가다"
+            ],
+            [
+              "활동 명사＋に行く",
+              "買い物に行く / 食事に行く",
+              "쇼핑하러 / 식사하러 가다"
+            ],
+            [
+              "목적지＋に＋목적＋に行く",
+              "公園に散歩に行きます",
+              "공원에 산책하러 갑니다"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-03"
+        },
+        {
+          "type": "text",
+          "text": "に가 두 번 나와도 각각 목적지와 목적이어서 역할이 다르다. 보충: 駅へ友達を迎えに行きます。 — 역으로 친구를 마중하러 갑니다. 迎える는 맞이하다, 迎え가 어간이다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-04"
+        }
+      ]
+    },
+    {
+      "id": "lesson-08",
+      "title": "보강 자료의 허가·진행·착용을 다시 읽기",
+      "goal": "보강 자료의 허가·진행·착용을 다시 읽기",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "S128–S129의 掃除中ですか、入ってはいけません은 이유 접속의 ら가 빠져 있다. 학습용은 掃除中ですから、入ってはいけません — 청소 중이므로 들어가면 안 됩니다. 질문 ですか와 이유 ですから를 섞지 않는다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-01"
+        },
+        {
+          "type": "text",
+          "text": "換気中ですから、開けてはいけません은 무엇을 열지·상황이 무엇인지 불명확하다. 원문을 이유가 확정된 규칙으로 외우지 않는다. 새로 만든 별도 보충 상황: 換気中ですから、窓を閉めないでください。 — 환기 중이므로 창문을 닫지 말아 주세요. 이 문장은 원문을 읽어 복원한 것이 아니라 이해를 돕는 응용이다.\n\nS130–S131의 テニスを習っています는 테니스를 배우고 있습니다. 習う(배우다)와 練習する(연습하다)를 구별한다. 花に水をやっています는 꽃에 물을 주고 있음, 魚にえさをやっています는 물고기에게 먹이를 주고 있음이다.\n\nケーキを切っています는 자르는 진행, シャツを着ています는 입고 있는 상태다. 07과 08의 같은 발음·다른 그룹·다른 상태를 실제 예문에서 확인한다. S134·S136–S138의 반복 활용표는 새 문법을 추가한 것으로 계산하지 않고 11·12로 돌아가 복습한다.",
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-02"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "‘창문을 열어 주실 수 있나요?’라고 협력을 요청해 보세요.",
+            "explanation": "예시 답변은 窓を開けてもらえますか。입니다.\n\n읽기  まどを あけて もらえますか。\n\n뜻  창문을 열어 주실 수 있나요?\n\n상대가 해 줄 행동의 て형 開けて 뒤에 もらえますか를 붙여요."
+          },
+          "sourceIds": [
+            "S119"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "친구가 나에게 설명해 줬다. くれる와 もらう로 각각 말하면?",
+            "explanation": "友達が説明してくれました。私は友達に説明してもらいました。행동한 친구가 주어인지, 도움을 받은 내가 주어인지가 달라진다. 의미하는 사건은 같다."
+          },
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "辞書を借りてもらえますか가 “사전을 빌려주세요”의 같은 문장인가?",
+            "explanation": "같지 않다. 借りる는 상대가 어딘가에서 빌리는 행동을 부탁하는 관점이 될 수 있다. 내가 상대의 사전을 빌리고 싶은 수업 문장은 貸してもらえますか로 상대의 “빌려주다”를 쓴다."
+          },
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 3",
+          "reflection": {
+            "prompt": "映画を見る와 영화 보러 가다를 연결하면?",
+            "explanation": "映画を見に行きます。見る의 ます어간 見＋に行く. 見るに行きます가 아니다."
+          },
+          "sourceIds": [
+            "lesson-13"
+          ],
+          "provenance": "supplement",
+          "id": "practice-04"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-13",
+      "label": "기존 일본어 학습 노트 13단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S119",
+      "label": "부탁·거절 필기본 p5"
+    },
+    {
+      "id": "S120",
+      "label": "일상·취향 필기본 p4"
+    },
+    {
+      "id": "S121",
+      "label": "발표와 계획 표현 필기 p5"
+    },
+    {
+      "id": "S122",
+      "label": "일상·취향 원본 p4"
+    },
+    {
+      "id": "S123",
+      "label": "부탁·거절 필기본 p5 반복"
+    },
+    {
+      "id": "S124",
+      "label": "부탁·거절 원본 p5"
+    },
+    {
+      "id": "S125",
+      "label": "야구·고기 초대 거절"
+    },
+    {
+      "id": "S126",
+      "label": "목적 이동 필기 p3"
+    },
+    {
+      "id": "S127",
+      "label": "콘서트·커피 초대 필기"
+    },
+    {
+      "id": "S128",
+      "label": "허가·금지·장소·능력 필기 p2"
+    },
+    {
+      "id": "S129",
+      "label": "허가·금지·장소·능력 원본 p2"
+    },
+    {
+      "id": "S130",
+      "label": "행동·착용 필기 p1"
+    },
+    {
+      "id": "S131",
+      "label": "행동·착용 원본 p1"
+    },
+    {
+      "id": "S132",
+      "label": "초대 거절 출제유형 p9"
+    },
+    {
+      "id": "S133",
+      "label": "거절 쿠션·이유·대안 p8"
+    },
+    {
+      "id": "S134",
+      "label": "んです 변환 필기 p50"
+    },
+    {
+      "id": "S135",
+      "label": "초대 수락 출제유형"
+    },
+    {
+      "id": "S136",
+      "label": "책의 보통체 표"
+    },
+    {
+      "id": "S137",
+      "label": "동사 활용 총정리 p76"
+    },
+    {
+      "id": "S138",
+      "label": "보통형 2 p49"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "supplement-requests-and-review-word-001",
+      "word": "丈夫",
+      "reading": "じょうぶ",
+      "meaning": "튼튼하다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-002",
+      "word": "上",
+      "reading": "うえ",
+      "meaning": "위",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-003",
+      "word": "上手",
+      "reading": "じょうず",
+      "meaning": "잘하다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-004",
+      "word": "中",
+      "reading": "なか",
+      "meaning": "안·속",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-005",
+      "word": "予定",
+      "reading": "よてい",
+      "meaning": "일정·예정",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-006",
+      "word": "人",
+      "reading": "にん",
+      "meaning": "사람을 세는 단위",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-007",
+      "word": "今",
+      "reading": "いま",
+      "meaning": "지금",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-008",
+      "word": "今日",
+      "reading": "きょう",
+      "meaning": "오늘",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-009",
+      "word": "使っています",
+      "reading": "つかっています",
+      "meaning": "사용하고 있습니다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-010",
+      "word": "公園",
+      "reading": "こうえん",
+      "meaning": "공원",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-011",
+      "word": "切って",
+      "reading": "きって",
+      "meaning": "자르고",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-012",
+      "word": "前",
+      "reading": "まえ",
+      "meaning": "앞",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-013",
+      "word": "午後",
+      "reading": "ごご",
+      "meaning": "오후",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-014",
+      "word": "友達",
+      "reading": "ともだち",
+      "meaning": "친구",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-015",
+      "word": "場所",
+      "reading": "ばしょ",
+      "meaning": "장소",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-016",
+      "word": "大丈夫",
+      "reading": "だいじょうぶ",
+      "meaning": "괜찮다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-017",
+      "word": "家",
+      "reading": "いえ",
+      "meaning": "집",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-018",
+      "word": "少し",
+      "reading": "すこし",
+      "meaning": "조금",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-019",
+      "word": "得意",
+      "reading": "とくい",
+      "meaning": "잘하다·자신 있다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-020",
+      "word": "思います",
+      "reading": "おもいます",
+      "meaning": "생각합니다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-021",
+      "word": "散歩",
+      "reading": "さんぽ",
+      "meaning": "산책",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-022",
+      "word": "明日",
+      "reading": "あした",
+      "meaning": "내일",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-023",
+      "word": "映画",
+      "reading": "えいが",
+      "meaning": "영화",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-024",
+      "word": "時",
+      "reading": "とき",
+      "meaning": "때",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-025",
+      "word": "書いて",
+      "reading": "かいて",
+      "meaning": "쓰고",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-026",
+      "word": "歩く",
+      "reading": "あるく",
+      "meaning": "걷다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-027",
+      "word": "水",
+      "reading": "みず",
+      "meaning": "물",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-028",
+      "word": "犬",
+      "reading": "いぬ",
+      "meaning": "개",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-029",
+      "word": "着て",
+      "reading": "きて",
+      "meaning": "입고",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-030",
+      "word": "着る",
+      "reading": "きる",
+      "meaning": "옷을 입다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-031",
+      "word": "私",
+      "reading": "わたし",
+      "meaning": "나·저",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-032",
+      "word": "窓",
+      "reading": "まど",
+      "meaning": "창문",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-033",
+      "word": "練習",
+      "reading": "れんしゅう",
+      "meaning": "연습",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-034",
+      "word": "苦手",
+      "reading": "にがて",
+      "meaning": "서툴다·자신 없다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-035",
+      "word": "行きます",
+      "reading": "いきます",
+      "meaning": "갑니다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-036",
+      "word": "行く",
+      "reading": "いく",
+      "meaning": "가다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-037",
+      "word": "見ます",
+      "reading": "みます",
+      "meaning": "봅니다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-038",
+      "word": "見る",
+      "reading": "みる",
+      "meaning": "보다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-039",
+      "word": "話す",
+      "reading": "はなす",
+      "meaning": "말하다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-040",
+      "word": "買い物",
+      "reading": "かいもの",
+      "meaning": "쇼핑",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-041",
+      "word": "貸して",
+      "reading": "かして",
+      "meaning": "빌려주고",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-042",
+      "word": "貸す",
+      "reading": "かす",
+      "meaning": "빌려주다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-043",
+      "word": "貸せます",
+      "reading": "かせます",
+      "meaning": "빌려줄 수 있습니다",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-044",
+      "word": "辞書",
+      "reading": "じしょ",
+      "meaning": "사전",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-045",
+      "word": "開けて",
+      "reading": "あけて",
+      "meaning": "열고",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-046",
+      "word": "駅",
+      "reading": "えき",
+      "meaning": "역",
+      "note": ""
+    },
+    {
+      "id": "supplement-requests-and-review-word-047",
+      "word": "魚",
+      "reading": "さかな",
+      "meaning": "생선",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-13",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "lesson-08",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S119",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S120",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S121",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-06"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S122",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S123",
+      "status": "covered",
+      "pageIds": [
+        "lesson-02",
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S124",
+      "status": "covered",
+      "pageIds": [
+        "lesson-02",
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S125",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-04"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S126",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-07"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S127",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S128",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S129",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S130",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S131",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S132",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S133",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S134",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S135",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S136",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S137",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S138",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    }
+  ]
+}

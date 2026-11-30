@@ -1,0 +1,1375 @@
+{
+  "id": "hearsay-and-appearance",
+  "version": "1.0.0",
+  "subject": "japanese",
+  "section": "일본어 15권",
+  "title": "들은 소식과 눈에 보이는 모습을 말해요",
+  "subtitle": "전언과 겉모습·そうです·らしい",
+  "level": "기초",
+  "minutes": 27,
+  "coverColor": "#795544",
+  "summary": "소식을 전하는 そうです와 겉모습을 말하는 そうです를 구분해요.",
+  "objectives": [
+    "소식을 전하는 そうです와 겉모습을 말하는 そうです를 구분해요."
+  ],
+  "prerequisites": [
+    "일본어 14권까지의 표현을 이어서 공부합니다."
+  ],
+  "pages": [
+    {
+      "id": "lesson-01",
+      "title": "한 글자 차이를 먼저 들어 볼게요",
+      "goal": "소식을 전하는 そうです와 겉모습을 말하는 そうです를 구분해요.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "title": "일기예보에서는 뭐라고 했어요?",
+          "type": "example",
+          "examples": [
+            {
+              "ja": "天気予報では何と言っていましたか。",
+              "reading": "てんきよほうでは なんと いっていましたか。",
+              "meaning": "일기예보에서는 뭐라고 했습니까?",
+              "role": "question"
+            },
+            {
+              "ja": "明日は雨が降るそうです。",
+              "reading": "あしたは あめが ふるそうです。",
+              "meaning": "내일은 비가 온다고 합니다.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S156"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-01"
+        },
+        {
+          "type": "text",
+          "text": "친구가 이 요리를 먹어 봤대요. 나는 그 친구에게 들은 평가를 다른 사람에게 전해요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "この料理はおいしいそうです。",
+              "reading": "この りょうりは おいしいそうです。",
+              "meaning": "이 요리는 맛있다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-03"
+        },
+        {
+          "type": "text",
+          "text": "おいしい＝맛있다라는 말을 들었어요. 그 말의 모양을 유지해서 おいしい＋そうです라고 전해요. 문법 책에서 이런 사용을 ‘전언’ 또는 ‘전문’이라고 불러요. 여기서 전문은 전문가라는 뜻이 아니라 남에게서 얻은 말을 전함이라는 뜻이에요.\n\n이번에는 식탁에 음식이 나왔어요. 아직 먹어 보지는 않았지만 보기에 맛있을 것 같아요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "この料理はおいしそうです。",
+              "reading": "この りょうりは おいしそうです。",
+              "meaning": "이 요리는 맛있어 보여요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-05"
+        },
+        {
+          "type": "text",
+          "text": "이번에는 おいしい의 마지막 い를 빼고 そうです를 붙여요. 이렇게 보고 느낀 모습이나 곧 일어날 듯한 일을 말하는 사용을 ‘양태’라고 부르기도 해요. 용어보다 친구에게 들었나요, 눈앞의 모습을 보고 말하나요?를 먼저 생각해 주세요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-06"
+        }
+      ]
+    },
+    {
+      "id": "lesson-02",
+      "title": "수업의 ‘…라고 해요’를 읽어 볼게요",
+      "goal": "수업의 ‘…라고 해요’를 읽어 볼게요",
+      "minutes": 5,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "天気予報によると、土曜日は雨が降るそうです。",
+              "reading": "てんきよほうに よると、どようびは あめが ふるそうです。",
+              "meaning": "일기예보에 따르면 토요일에는 비가 온다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "S160"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-01"
+        },
+        {
+          "type": "text",
+          "text": "내가 하늘을 보고 짐작한 말이 아니라 일기예보에서 들은 소식이에요. 雨が降る라는 내용을 그대로 두고 そうです를 붙였어요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "今日、ユニクロで大セールがあるそうですよ。",
+              "reading": "きょう、ユニクロで だいセールが あるそうですよ。",
+              "meaning": "오늘 유니클로에서 큰 세일을 한다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "S160"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-03"
+        },
+        {
+          "type": "text",
+          "text": "ある는 행사가 있다는 말이에요. あるそうです는 그런 행사가 있다고 들었다는 말이고, で는 행사가 열리는 장소를 알려 줘요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "宝くじが当たったそうですよ。",
+              "reading": "たからくじが あたったそうですよ。",
+              "meaning": "복권에 당첨됐다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "S160"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-05"
+        },
+        {
+          "type": "text",
+          "text": "当たった는 당첨됐다는 과거 내용이에요. 과거형 뒤에도 そうです를 붙여서 이미 일어난 일에 관해 들은 소식을 전할 수 있어요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-06"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "来週の土曜日に花火大会が（　）そうですよ。一緒に見に行きませんか。",
+              "reading": "らいしゅうの どようびに はなびたいかいが（　）そうですよ。いっしょに みに いきませんか。",
+              "meaning": "다음 주 토요일에 불꽃놀이 행사가 …한다고 해요. 같이 보러 가지 않을래요?"
+            }
+          ],
+          "sourceIds": [
+            "S160"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-07"
+        },
+        {
+          "type": "text",
+          "text": "인쇄문은 빈칸이에요. S160 필기에는 ある가 들어 있어요. 그 필기대로 읽으면 행사가 있다고 들었고, 함께 보러 가자고 초대하는 흐름이에요.\n\n\n\n명사와 な형용사의 현재 긍정은 だ를 남겨요. 그 차이를 교재 예문으로 확인해 보세요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-08"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "天気予報によると、明日は曇るそうです。",
+              "reading": "てんきよほうに よると、あしたは くもるそうです。",
+              "meaning": "일기예보에 따르면 내일은 흐린다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "S160"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-09"
+        },
+        {
+          "type": "text",
+          "text": "예보에서 얻은 정보를 전하므로 曇る를 그대로 두고 そうです를 붙여요. 曇りそうです는 하늘을 보고 흐려질 듯하다고 판단할 때 쓸 수 있어요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-10"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "ガイドブックによると、この町はとてもにぎやかだそうです。",
+              "reading": "ガイドブックに よると、この まちは とても にぎやかだそうです。",
+              "meaning": "가이드북에 따르면 이 동네는 아주 번화하다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "S160"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-11"
+        },
+        {
+          "type": "text",
+          "text": "책에서 읽은 소식도 전할 수 있어요. にぎやか는 な형용사여서 현재 긍정의 내용을 전할 때 だ를 유지해요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-12"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "パクさんの話によると、キムさんは独身だそうです。",
+              "reading": "パクさんの はなしに よると、キムさんは どくしんだそうです。",
+              "meaning": "박 씨의 말에 따르면 김 씨는 독신이라고 해요."
+            }
+          ],
+          "sourceIds": [
+            "S160"
+          ],
+          "provenance": "source",
+          "id": "lesson-02-13"
+        },
+        {
+          "type": "text",
+          "text": "박 씨가 정보의 출처예요. 独身은 명사여서 独身だそうです라고 말해요. 교재 속 인물 설정이에요.\n\n\n\n‘번화하다고 들었어요’는 にぎやかだそうです, ‘번화해 보여요’는 にぎやかそうです예요. 앞에서 말한 だ 하나가 무슨 일을 하는지 같이 봐 주세요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-14"
+        }
+      ]
+    },
+    {
+      "id": "lesson-03",
+      "title": "수업의 ‘…해 보여요’를 읽어 볼게요",
+      "goal": "수업의 ‘…해 보여요’를 읽어 볼게요",
+      "minutes": 6,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "わあ、おいしそうです。",
+              "reading": "わあ、おいしそうです。",
+              "meaning": "와, 맛있어 보여요."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-01"
+        },
+        {
+          "type": "text",
+          "text": "눈앞의 음식을 보고 말해요. おいしい에서 마지막 い를 빼고 そうです를 붙여요. 아직 먹었다는 뜻은 아니에요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "いつも元気そうです。",
+              "reading": "いつも げんきそうです。",
+              "meaning": "항상 기운이 있어 보여요."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-03"
+        },
+        {
+          "type": "text",
+          "text": "元気です라고 단정하기보다 겉으로 보이는 모습을 말해요. 元気だそうです라고 하면 건강하다고 들었다는 다른 뜻이 돼요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "このかばん、便利そうですね。",
+              "reading": "この かばん、べんりそうですね。",
+              "meaning": "이 가방, 편리해 보이네요."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-05"
+        },
+        {
+          "type": "text",
+          "text": "便利는 な형용사예요. 여기서는 な나 だ를 붙이지 않고 便利そう라고 해요. このかばん 뒤의 は를 생략한 회화예요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-06"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "いまにも雨が（　）そうですね。",
+              "reading": "いまにも あめが（　）そうですね。",
+              "meaning": "금방이라도 비가 … 것 같네요."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-07"
+        },
+        {
+          "type": "text",
+          "text": "먹구름을 보고 비가 곧 올 듯하다고 말하는 상황이에요. 보충 완성은 降りそうです예요. 인쇄문 빈칸에 새 답을 넣을 때는 降り라고 넣어요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-08"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "ボタンが取れそうですね。",
+              "reading": "ボタンが とれそうですね。",
+              "meaning": "단추가 떨어질 것 같네요."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-09"
+        },
+        {
+          "type": "text",
+          "text": "단추가 달랑거리는 모습을 보고 곧 떨어질 듯하다고 말해요. 이미 떨어졌다는 뜻은 아니에요. 取れる → 取れます → 取れそう입니다.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-10"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "このかばんは高そうです。",
+              "reading": "この かばんは たかそうです。",
+              "meaning": "이 가방은 비싸 보여요."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-11"
+        },
+        {
+          "type": "text",
+          "text": "가격표를 확인해 비싸다고 말한 것이 아니라 겉모습으로 판단해요. 高い의 마지막 い를 빼요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-12"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "前より元気そうですね。",
+              "reading": "まえより げんきそうですね。",
+              "meaning": "전보다 기운이 있어 보이네요."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-03-13"
+        },
+        {
+          "type": "text",
+          "text": "前より는 전보다예요. 건강검사 결과를 확정하는 말이 아니라 상대의 모습을 보고 하는 말이에요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-14"
+        },
+        {
+          "type": "table",
+          "title": "앞말을 바꾸는 방법을 한 번만 정리해요",
+          "headers": [
+            "말하고 싶은 것",
+            "원래 말",
+            "모습·기미를 말해요"
+          ],
+          "rows": [
+            [
+              "맛있어 보여요",
+              "おいしい",
+              "おいしそうです。"
+            ],
+            [
+              "비싸 보여요",
+              "高い（たかい）",
+              "高そうです。（たかそうです。）"
+            ],
+            [
+              "편리해 보여요",
+              "便利だ（べんりだ）",
+              "便利そうです。（べんりそうです。）"
+            ],
+            [
+              "비가 곧 올 것 같아요",
+              "降ります（ふります）",
+              "降りそうです。（ふりそうです。）"
+            ]
+          ],
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-15"
+        },
+        {
+          "type": "text",
+          "text": "동사에서 ます를 빼고 남은 부분을 ます어간이라고 해요. 여기서는 降ります → 降り → 降りそうです의 ‘降り’예요. 사전형 降る에 곧바로 붙인 降るそうです는 비가 온다고 들었다는 다른 문장이에요.\n\n부정도 보충 예문으로 비교해 볼게요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-16"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "雨は降らないそうです。",
+              "reading": "あめは ふらないそうです。",
+              "meaning": "비는 오지 않는다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-17"
+        },
+        {
+          "type": "text",
+          "text": "이건 안 온다는 예보를 전하는 말이에요. 雨は降りそうにありません。(あめは ふりそうに ありません。 / 비가 올 것 같지 않아요.)는 하늘 등의 상황을 보고 가능성이 없어 보인다고 하는 표현이에요. 사진의 부정형 메모를 둘 중 한 뜻에 무조건 적용하지 않아요.\n\n좋아 보인다는 말은 よさそうです, 맛있지 않아 보인다는 말은 おいしくなさそうです예요. いい·ない는 모양을 그대로 붙이지 않는 점만 지금 기억해 두세요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-18"
+        }
+      ]
+    },
+    {
+      "id": "lesson-04",
+      "title": "화재 소식을 전하는 대화를 이어 읽어요",
+      "goal": "화재 소식을 전하는 대화를 이어 읽어요",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "사이렌을 직접 들은 일과, 화재 장소를 나중에 들은 소식이 한 대화에 함께 나와요. 모든 문장을 ‘직접 본 사실’로 똑같이 읽지 말아 주세요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-01"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "昨日の火事の話、聞きましたか。",
+              "reading": "きのうの かじの はなし、ききましたか。",
+              "meaning": "어제 화재 소식 들었어요?",
+              "role": "question"
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-02"
+        },
+        {
+          "type": "text",
+          "text": "昨日の火事の話는 어제 화재 이야기예요. 말할 때 話 뒤의 を를 생략했어요. 聞きましたか는 들었는지 묻는 과거 질문이에요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-03"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "はい、ゆうべ、急にサイレンの音がしてびっくりしました。",
+              "reading": "はい、ゆうべ、きゅうに サイレンの おとがして びっくりしました。",
+              "meaning": "네, 어젯밤 갑자기 사이렌 소리가 나서 깜짝 놀랐어요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-04"
+        },
+        {
+          "type": "text",
+          "text": "音がする는 소리가 나다라는 표현이에요. 소리가 났고, 그래서 놀랐다는 두 일을 て로 이어요. ゆうべ는 어젯밤이에요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-05"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "話によると、公園の近くであったそうですね。",
+              "reading": "はなしに よると、こうえんの ちかくで あったそうですね。",
+              "meaning": "들리는 얘기로는 공원 근처에서 났다고 하네요."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-06"
+        },
+        {
+          "type": "text",
+          "text": "화재가 어디서 났는지 들은 내용을 전해요. で는 사건이 일어난 장소이고, あった는 있었다라는 과거예요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-07"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "でも、ケガした人がなくて、本当によかったですね。",
+              "reading": "でも、けがした ひとが なくて、ほんとうに よかったですね。",
+              "meaning": "그래도 다친 사람이 없어서 정말 다행이네요."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-04-08"
+        },
+        {
+          "type": "text",
+          "text": "ケガした人는 다친 사람이에요. 없었다는 상황과 다행이라는 감상을 연결해요. 원문은 人がなくて이며, 보충 표현 人がいなくて와 구별해요.\n\n\n\n필기의 낱말도 따로 모아 볼게요. 事故（じこ）＝사고, 空を飛ぶ（そらを とぶ）＝하늘을 날다, 飛んで（とんで）＝날아서/날고, 作る（つくる）→作った（つくった）＝만들다→만들었다예요. 朝（あさ）＝아침, 昼（ひる）＝낮, 夜（よる）＝밤이며, 필기의 夜 옆 한국어 ‘저녁’은 학습할 때 ‘밤’으로 구별해 둘게요.\n\n필기의 とても楽しみですね。(とても たのしみですね。 / 정말 기대되네요.)는 별도 표현이에요. 부상자가 없어 다행이라는 화재 대화의 대답으로 이어 붙이면 뜻이 어색해져요. 기대되는 약속이나 행사를 이야기할 때 쓸 수 있는 말로 따로 익혀 주세요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-09"
+        }
+      ]
+    },
+    {
+      "id": "lesson-05",
+      "title": "らしい도 만났어요 — 두 가지 장면을 나누어요",
+      "goal": "らしい도 만났어요 — 두 가지 장면을 나누어요",
+      "minutes": 5,
+      "blocks": [
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "あのレストランのハンバーグはとっても美味しいらしいよ。",
+              "reading": "あの レストランの ハンバーグは とっても おいしいらしいよ。",
+              "meaning": "저 레스토랑의 함박스테이크는 아주 맛있다고 하더라."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-01"
+        },
+        {
+          "type": "text",
+          "text": "ハンバーグ는 함박스테이크예요. 햄버거 빵이 있는 ハンバーガー와 구별해요. 들은 평가 등을 바탕으로 말하는 らしい예요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-02"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "来月、BTSの新曲が出るらしいよ。",
+              "reading": "らいげつ、BTSの しんきょくが でるらしいよ。",
+              "meaning": "다음 달에 BTS의 신곡이 나온대."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-03"
+        },
+        {
+          "type": "text",
+          "text": "수업 예문 속 소식이에요. 실제 발매 일정으로 확인한 내용은 아니에요. 出る는 출시되다/나오다라는 뜻이에요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-04"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "最近、仕事大変らしいね。大丈夫？",
+              "reading": "さいきん、しごと たいへんらしいね。だいじょうぶ？",
+              "meaning": "요즘 일이 힘들다면서. 괜찮아?"
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-05"
+        },
+        {
+          "type": "text",
+          "text": "친한 사이에서 조사를 생략한 말이에요. 들은 사정을 꺼낸 뒤 상대를 걱정하는 질문을 덧붙여요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-06"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "週末、（　）があるらしいですけど、キムさんは参加しますか？",
+              "reading": "しゅうまつ、（　）が あるらしいですけど、キムさんは さんかしますか。",
+              "meaning": "주말에 …가 있다고 하던데 김 씨는 참가하나요?"
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-07"
+        },
+        {
+          "type": "text",
+          "text": "빈칸에는 행사 이름 등이 들어갈 수 있어요. 들은 소식을 배경으로 꺼내고 상대의 계획을 물어요.\n\n\n\nそうです와 らしい를 ‘정확도 100%와 80%’로 외우지는 마세요. 둘 다 실제 사실을 보증하는 장치는 아니에요. そうです는 들은 내용을 보고하듯 전하는 데 자주 쓰이고, らしい는 얻은 정보나 정황을 바탕으로 ‘그렇다고 하더라/그런 모양이야’라고 말할 수 있어요. 같은 장면에서 둘 다 가능한 경우도 있어요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-08"
+        },
+        {
+          "type": "example",
+          "examples": [
+            {
+              "ja": "子どもらしいです。",
+              "reading": "こどもらしいです。",
+              "meaning": "아이다워요."
+            }
+          ],
+          "sourceIds": [
+            "S156",
+            "S157",
+            "S158",
+            "S160",
+            "S161",
+            "S165",
+            "S166",
+            "S171"
+          ],
+          "provenance": "source",
+          "id": "lesson-05-09"
+        },
+        {
+          "type": "text",
+          "text": "같은 らしい여도 여기서는 아이에게서 떠올리는 특징을 말해요. 아래에서 아이인 듯하다는 추정 해석과 문맥으로 구별해요.\n\n\n\n아이답게 즐겁게 노는 모습을 보고 子どもらしいです라고 하면 ‘아이다워요’라고 읽을 수 있어요. 이때는 남에게서 ‘아이다’라는 말을 전한 것이 아니죠. 반대로 사람의 정체를 추정하는 다른 문맥에서는 ‘아이인 모양이에요’도 가능해요. 모양 하나만 보지 말고 앞 상황을 같이 봐 주세요.",
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-10"
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "title": "이해 확인과 말하기",
+      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 보기",
+          "reflection": {
+            "prompt": "예보를 들은 대신 먹구름을 보고 ‘곧 비가 올 것 같아요’라고 말해 보세요.",
+            "explanation": "예시 답변은 もうすぐ雨が降りそうです。입니다.\n\n읽기  もうすぐ あめが ふりそうです。\n\n뜻  곧 비가 올 것 같습니다.\n\n눈앞의 모습을 바탕으로 말하므로 降ります에서 ます를 뺀 降り에 そうです를 붙여요."
+          },
+          "sourceIds": [
+            "S156"
+          ],
+          "provenance": "supplement",
+          "id": "practice-01"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 1",
+          "reflection": {
+            "prompt": "친구에게 맛있다고 들었어요. おいしいそうです와 おいしそうです 중 무엇이 맞을까요?",
+            "explanation": "おいしいそうです(おいしいそうです)가 맞아요. 들은 평가 おいしい를 그대로 두고 소식을 전해요. 눈앞의 음식을 보고 느낀 모습은 おいしそうです예요."
+          },
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "practice-02"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 2",
+          "reflection": {
+            "prompt": "먹구름을 보고 비가 곧 올 것 같다고 말해요. 降るそうです와 降りそうです 중 어느 쪽일까요?",
+            "explanation": "降りそうです(ふりそうです)가 잘 맞아요. 降ります의 ます를 빼고 そうです를 붙였어요. 降るそうです는 비가 온다는 소식을 들었다는 뜻이에요."
+          },
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "practice-03"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 3",
+          "reflection": {
+            "prompt": "らしい라고 했으니 사실일 가능성을 정확히 80%라고 계산해도 될까요?",
+            "explanation": "아니에요. 말투·정보의 근거·문맥을 봐야 해요. 들은 정보나 정황을 바탕으로 전할 수 있지만 문형만으로 확률이 정해지지는 않아요."
+          },
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "practice-04"
+        },
+        {
+          "type": "reflection",
+          "title": "확인 4",
+          "reflection": {
+            "prompt": "子どもらしい가 언제나 아이라고 들었다는 뜻일까요?",
+            "explanation": "아니에요. 아이답다는 뜻도 있어요. 아이다운 모습에 대한 말인지, 그 사람이 아이인 듯하다는 추정인지 앞 상황과 함께 구별해요."
+          },
+          "sourceIds": [
+            "lesson-15"
+          ],
+          "provenance": "supplement",
+          "id": "practice-05"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "lesson-15",
+      "label": "기존 일본어 학습 노트 15단원 · 설명·표·확인 문제"
+    },
+    {
+      "id": "S156",
+      "label": "そうです 두 종류"
+    },
+    {
+      "id": "S157",
+      "label": "화재 대화 p21"
+    },
+    {
+      "id": "S158",
+      "label": "교재 p97 예문"
+    },
+    {
+      "id": "S160",
+      "label": "そうです 두 종류"
+    },
+    {
+      "id": "S161",
+      "label": "화재 대화 p21"
+    },
+    {
+      "id": "S165",
+      "label": "화재 대화 p21"
+    },
+    {
+      "id": "S166",
+      "label": "화재 대화 p21"
+    },
+    {
+      "id": "S171",
+      "label": "と・のに・らしい p25"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "hearsay-and-appearance-word-001",
+      "word": "一緒",
+      "reading": "いっしょ",
+      "meaning": "함께",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-002",
+      "word": "丈夫",
+      "reading": "じょうぶ",
+      "meaning": "튼튼하다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-003",
+      "word": "人",
+      "reading": "にん",
+      "meaning": "사람을 세는 단위",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-004",
+      "word": "今",
+      "reading": "いま",
+      "meaning": "지금",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-005",
+      "word": "今日",
+      "reading": "きょう",
+      "meaning": "오늘",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-006",
+      "word": "仕事",
+      "reading": "しごと",
+      "meaning": "일",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-007",
+      "word": "何",
+      "reading": "なに／なん",
+      "meaning": "무엇",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-008",
+      "word": "何と",
+      "reading": "なんと",
+      "meaning": "무엇이라고·어떻게",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-009",
+      "word": "作る",
+      "reading": "つくる",
+      "meaning": "만들다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-010",
+      "word": "便利",
+      "reading": "べんり",
+      "meaning": "편리하다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-011",
+      "word": "元気",
+      "reading": "げんき",
+      "meaning": "기운차다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-012",
+      "word": "公園",
+      "reading": "こうえん",
+      "meaning": "공원",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-013",
+      "word": "前",
+      "reading": "まえ",
+      "meaning": "앞",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-014",
+      "word": "土曜日",
+      "reading": "どようび",
+      "meaning": "토요일",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-015",
+      "word": "夜",
+      "reading": "よる",
+      "meaning": "밤",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-016",
+      "word": "大丈夫",
+      "reading": "だいじょうぶ",
+      "meaning": "괜찮다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-017",
+      "word": "大変",
+      "reading": "たいへん",
+      "meaning": "힘들다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-018",
+      "word": "天気",
+      "reading": "てんき",
+      "meaning": "날씨",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-019",
+      "word": "天気予報",
+      "reading": "てんきよほう",
+      "meaning": "일기예보",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-020",
+      "word": "子ども",
+      "reading": "こども",
+      "meaning": "아이",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-021",
+      "word": "料理",
+      "reading": "りょうり",
+      "meaning": "요리",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-022",
+      "word": "明日",
+      "reading": "あした",
+      "meaning": "내일",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-023",
+      "word": "昨日",
+      "reading": "きのう",
+      "meaning": "어제",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-024",
+      "word": "昼",
+      "reading": "ひる",
+      "meaning": "낮·점심 무렵",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-025",
+      "word": "最近",
+      "reading": "さいきん",
+      "meaning": "최근",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-026",
+      "word": "朝",
+      "reading": "あさ",
+      "meaning": "아침",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-027",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-028",
+      "word": "来月",
+      "reading": "らいげつ",
+      "meaning": "다음 달",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-029",
+      "word": "来週",
+      "reading": "らいしゅう",
+      "meaning": "다음 주",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-030",
+      "word": "楽",
+      "reading": "らく",
+      "meaning": "편하다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-031",
+      "word": "火事",
+      "reading": "かじ",
+      "meaning": "화재",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-032",
+      "word": "美味しい",
+      "reading": "おいしい",
+      "meaning": "맛있다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-033",
+      "word": "聞きました",
+      "reading": "ききました",
+      "meaning": "들었습니다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-034",
+      "word": "行きません",
+      "reading": "いきません",
+      "meaning": "가지 않습니다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-035",
+      "word": "近く",
+      "reading": "ちかく",
+      "meaning": "근처",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-036",
+      "word": "週末",
+      "reading": "しゅうまつ",
+      "meaning": "주말",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-037",
+      "word": "降りそう",
+      "reading": "ふりそう",
+      "meaning": "곧 내릴 것 같다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-038",
+      "word": "降る",
+      "reading": "ふる",
+      "meaning": "비나 눈이 내리다",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-039",
+      "word": "雨",
+      "reading": "あめ",
+      "meaning": "비",
+      "note": ""
+    },
+    {
+      "id": "hearsay-and-appearance-word-040",
+      "word": "高い",
+      "reading": "たかい",
+      "meaning": "비싸다·높다",
+      "note": ""
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "lesson-15",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S156",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "practice"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S157",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-04",
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S158",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-04",
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S160",
+      "status": "covered",
+      "pageIds": [
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S161",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-04",
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S165",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-04",
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S166",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-04",
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "S171",
+      "status": "covered",
+      "pageIds": [
+        "lesson-03",
+        "lesson-04",
+        "lesson-05"
+      ],
+      "reason": "학습 설명·예문에서 사용"
+    }
+  ]
+}
