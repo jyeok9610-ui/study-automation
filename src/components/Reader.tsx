@@ -18,16 +18,30 @@ function QuestionCard({block}:{block:Block}) {
   {reveal&&<div className="explanation"><strong>함께 이해하기</strong><p><WordText text={q.explanation}/></p></div>}
   {selected!==null&&<ResetButton onClick={()=>{setSelected(null);setReveal(false);}}/>}</div>;
 }
+function ExampleView({example}:{example:NonNullable<Block['examples']>[number]}){
+  return <div className="example">
+    {example.role&&<p className="example-role">{example.role==='question'?'질문 :':'답변 :'}</p>}
+    <div className="example-speech">
+      <p className="japanese" lang="ja"><WordText text={example.ja}/></p>
+      <SpeechButton text={example.reading} label="일본어 예문"/>
+    </div>
+    <p className="reading" lang="ja">{example.reading}</p>
+    <p className="meaning">{example.meaning}</p>
+    {example.note&&<p><WordText text={example.note}/></p>}
+  </div>;
+}
+
 function ReflectionCard({block}:{block:Block}) {
   const question=block.reflection!,[answer,setAnswer]=useState('');
   const answerId=block.id+'-answer',hintId=block.id+'-hint';
   return <div className="question reflection"><h3>{block.title||'생각을 적어 볼까요?'}</h3>
-    <p className="reflection-prompt">{question.prompt}</p>
+    <p className="reflection-prompt"><WordText text={question.prompt}/></p>
     <label className="field-label" htmlFor={answerId}>생각 적기</label>
     <textarea id={answerId} aria-describedby={hintId} rows={4} maxLength={5000} value={answer} onChange={event=>setAnswer(event.target.value)}/>
     <p id={hintId} className="reflection-hint">이 답은 페이지를 떠나거나 새로고침하면 비워집니다. 보관할 생각은 메모에 적어주세요.</p>
     <details className="reflection-explanation"><summary>해설과 검토 기준 보기</summary>
-      <div className="explanation">{question.explanation.split(/\n{2,}/).map((text,index)=><p key={index}>{text}</p>)}</div>
+      {block.examples?.map((example,index)=><ExampleView key={index} example={example}/>)}
+      <div className="explanation">{question.explanation.split(/\n{2,}/).map((text,index)=><p key={index}><WordText text={text}/></p>)}</div>
     </details>
   </div>;
 }
@@ -37,18 +51,7 @@ function BlockView({block,showSources,epoch}:{block:Block;showSources:boolean;ep
     {block.type==='question'?<QuestionCard key={block.id+'-'+epoch} block={block}/>:block.type==='reflection'?<ReflectionCard key={block.id+'-'+epoch} block={block}/>:<>
       {block.title&&<h2><WordText text={block.title}/></h2>}
       {block.text&&block.text.split(/\n{2,}/).map((v,i)=><p key={i}><WordText text={v}/></p>)}
-      {block.examples?.map((example,index)=>(
-        <div className="example" key={index}>
-          {example.role&&<p className="example-role">{example.role==='question'?'질문 :':'답변 :'}</p>}
-          <div className="example-speech">
-            <p className="japanese" lang="ja"><WordText text={example.ja}/></p>
-            <SpeechButton text={example.reading} label="일본어 예문"/>
-          </div>
-          <p className="reading" lang="ja">{example.reading}</p>
-          <p className="meaning">{example.meaning}</p>
-          {example.note&&<p><WordText text={example.note}/></p>}
-        </div>
-      ))}
+      {block.examples?.map((example,index)=><ExampleView key={index} example={example}/>)}
       {block.type==='table'&&<div className="table-scroll" role="region" aria-label={block.title||'학습 표'} tabIndex={0}><table><thead><tr>{block.headers?.map((h,i)=><th key={i}><WordText text={h}/></th>)}</tr></thead><tbody>{block.rows?.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j}><WordText text={cell}/></td>)}</tr>)}</tbody></table></div>}
       {block.type==='dialogue'&&<DialogueLab/>}{block.type==='position'&&<PositionLab/>}{block.type==='sentence'&&<SentenceLab/>}{block.type==='counter'&&<CounterLab/>}
     </>}

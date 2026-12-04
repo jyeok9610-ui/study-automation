@@ -1,12 +1,12 @@
 {
   "id": "daily-questions",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "subject": "japanese",
   "section": "일본어 6권",
   "title": "일상 질문에 한 문장 더 답해요",
   "subtitle": "질문의 초점·이유·前に",
   "level": "입문",
-  "minutes": 24,
+  "minutes": 70,
   "coverColor": "#466A5B",
   "summary": "질문이 묻는 정보를 먼저 답하고 행동의 시간이나 이유를 덧붙여요.",
   "objectives": [
@@ -19,8 +19,8 @@
     {
       "id": "lesson-01",
       "title": "질문의 빈자리를 먼저 찾는다",
-      "goal": "질문이 묻는 정보를 먼저 답하고 행동의 시간이나 이유를 덧붙여요.",
-      "minutes": 3,
+      "goal": "질문이 장소·시간·대상 중 무엇을 묻는지 먼저 찾아요.",
+      "minutes": 8,
       "blocks": [
         {
           "title": "집에 가기 전에 뭘 했어요?",
@@ -102,14 +102,66 @@
           ],
           "provenance": "supplement",
           "id": "lesson-01-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "どこで昼ご飯を食べますか。",
+              "reading": "どこで ひるごはんを たべますか。",
+              "meaning": "어디에서 점심을 먹어요?",
+              "role": "question"
+            },
+            {
+              "ja": "学校で食べます。",
+              "reading": "がっこうで たべます。",
+              "meaning": "학교에서 먹어요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "どこ가 자리만 비워 두었어요. 그 자리를 学校로 바꾸고, 행동 장소를 표시하는 で는 그대로 두세요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘언제 아침을 먹어요?’에 ‘일곱 시에 먹어요’라고 답해 보세요.",
+            "explanation": "지금 필요한 정보는 시간이에요. 구체적 시각인 七時 뒤에 に를 붙여요."
+          },
+          "examples": [
+            {
+              "ja": "七時に食べます。",
+              "reading": "しちじに たべます。",
+              "meaning": "일곱 시에 먹어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-02",
       "title": "이유를 붙이면 답변이 연결된다",
-      "goal": "이유를 붙이면 답변이 연결된다",
-      "minutes": 3,
+      "goal": "좋아하는 이유를 から로 이어 상대의 왜라는 질문에 답해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "example",
@@ -134,14 +186,84 @@
           ],
           "provenance": "supplement",
           "id": "lesson-02-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "どうしてこの店によく来ますか。",
+              "reading": "どうして この みせに よく きますか。",
+              "meaning": "왜 이 가게에 자주 와요?",
+              "role": "question"
+            },
+            {
+              "ja": "パンがおいしいですから。",
+              "reading": "パンが おいしいですから。",
+              "meaning": "빵이 맛있기 때문이에요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "どうして는 이유를 물어요. 이유 문장을 만든 다음 から를 붙이면 앞 질문과 자연스럽게 연결돼요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘왜 걸어가요?’에 이유가 들어 있는 답은?",
+            "options": [
+              "近いですから。",
+              "近くまで行きます。"
+            ],
+            "answer": 0,
+            "explanation": "近いですから는 걸어가는 이유를 말해요. 近くまで行きます는 가까운 곳까지 간다는 말이에요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘가까워서 자주 가요’를 이유부터 말해 보세요.",
+            "explanation": "近いですから가 이유를, よく行きます가 그에 따른 행동을 말해요."
+          },
+          "examples": [
+            {
+              "ja": "近いですから、よく行きます。",
+              "reading": "ちかいですから、よく いきます。",
+              "meaning": "가까워서 자주 가요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-03",
       "title": "ところ는 장소인가, 막 하려는 참인가",
-      "goal": "ところ는 장소인가, 막 하려는 참인가",
-      "minutes": 3,
+      "goal": "ところ 앞뒤를 보고 장소인지 행동 직전인지 판단해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "example",
@@ -190,14 +312,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-03-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "今から昼ご飯を食べるところです。",
+              "reading": "いまから ひるごはんを たべる ところです。",
+              "meaning": "지금 막 점심을 먹으려던 참이에요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "今から와 행동인 食べる를 함께 보세요. 무엇을 할 수 있는 장소를 정의하는 말보다, 이제 곧 시작할 행동을 설명하는 말이에요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘지금 막 집에 가려던 참이에요’를 말해 보세요.",
+            "explanation": "帰る는 아직 시작하지 않은 행동이라 사전형으로 두고 ところです를 이어요."
+          },
+          "examples": [
+            {
+              "ja": "今から家に帰るところです。",
+              "reading": "いまから いえに かえる ところです。",
+              "meaning": "지금 막 집에 돌아가려던 참이에요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-04",
       "title": "前に — 과거 이야기여도 앞 동사는 사전형",
-      "goal": "前に — 과거 이야기여도 앞 동사는 사전형",
-      "minutes": 3,
+      "goal": "이미 끝난 일도 ‘하기 전에’의 앞 동사를 사전형으로 둬요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "example",
@@ -246,14 +413,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-04-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "昨日、出かける前に窓を閉めました。",
+              "reading": "きのう、でかける まえに まどを しめました。",
+              "meaning": "어제 외출하기 전에 창문을 닫았어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "어제 한 일인데 出かける는 사전형이에요. ‘외출하기 전에’를 만들고, 실제로 닫았다는 과거는 끝의 閉めました에서 보여 줘요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘어젯밤 자기 전에 물을 마셨어요’를 말해 보세요.",
+            "explanation": "寝る前に로 순서를 만들고, 과거는 飲みました로 나타내요."
+          },
+          "examples": [
+            {
+              "ja": "昨日の夜、寝る前に水を飲みました。",
+              "reading": "きのうの よる、ねる まえに みずを のみました。",
+              "meaning": "어젯밤 자기 전에 물을 마셨어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-05",
       "title": "생선 답변을 한 문장씩 이해하기",
-      "goal": "생선 답변을 한 문장씩 이해하기",
-      "minutes": 3,
+      "goal": "좋아하는 음식과 실제로 먹는 빈도를 나누어 말해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "example",
@@ -278,14 +490,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-05-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "魚は好きですが、家ではあまり食べません。",
+              "reading": "さかなは すきですが、いえでは あまり たべません。",
+              "meaning": "생선은 좋아하지만 집에서는 별로 먹지 않아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "좋아한다는 말과 자주 먹는다는 말은 같은 정보가 아니에요. が로 두 사실을 연결하고, 집에 한정할 때는 家では라고 해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘좋아하지만 별로 먹지 않아요’와 맞는 문장은?",
+            "options": [
+              "好きですから、よく食べます。",
+              "好きですが、あまり食べません。"
+            ],
+            "answer": 1,
+            "explanation": "취향과 실제 행동을 が로 대비했어요. あまり 뒤에는 食べません이 이어져요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘고기는 좋아하지만 집에서는 별로 구워 먹지 않아요’를 말해 보세요.",
+            "explanation": "肉は가 취향의 대상이에요. 家では 뒤의 あまり에는 부정형 焼きません을 이어요."
+          },
+          "examples": [
+            {
+              "ja": "肉は好きですが、家ではあまり焼きません。",
+              "reading": "にくは すきですが、いえでは あまり やきません。",
+              "meaning": "고기는 좋아하지만 집에서는 별로 굽지 않아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-06",
       "title": "귀가 답변을 읽는 법",
-      "goal": "귀가 답변을 읽는 법",
-      "minutes": 3,
+      "goal": "귀가 답변에서 퇴근 시각과 집에 도착하는 시각을 구별해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "text",
@@ -394,14 +669,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-06-07"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "仕事は六時に終わります。家には七時ごろ帰ります。",
+              "reading": "しごとは ろくじに おわります。いえには しちじごろ かえります。",
+              "meaning": "일은 여섯 시에 끝나요. 집에는 일곱 시쯤 돌아가요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "終わります는 일이 끝나는 시각, 帰ります는 집으로 돌아가는 시각이에요. ごろ가 붙으면 정확한 시각 대신 ‘쯤’이에요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘일곱 시쯤 퇴근하고 집에는 여덟 시쯤 와요’를 두 문장으로 말해 보세요.",
+            "explanation": "일과 집을 문장 앞에 각각 놓으면 두 시각이 뒤섞이지 않아요."
+          },
+          "examples": [
+            {
+              "ja": "仕事は七時ごろ終わります。家には八時ごろ帰ります。",
+              "reading": "しごとは しちじごろ おわります。いえには はちじごろ かえります。",
+              "meaning": "일은 일곱 시쯤 끝나요. 집에는 여덟 시쯤 돌아가요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-07",
       "title": "내가 답변을 만드는 순서 — 보충 예문",
-      "goal": "내가 답변을 만드는 순서 — 보충 예문",
-      "minutes": 3,
+      "goal": "직접 답한 다음 빈도나 이유를 한 가지 더 보태요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -420,14 +740,84 @@
           ],
           "provenance": "supplement",
           "id": "lesson-07-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "休みの日は何をしますか。",
+              "reading": "やすみの ひは なにを しますか。",
+              "meaning": "쉬는 날에는 무엇을 해요?",
+              "role": "question"
+            },
+            {
+              "ja": "よく本を読みます。静かな時間が好きですから。",
+              "reading": "よく ほんを よみます。しずかな じかんが すきですから。",
+              "meaning": "책을 자주 읽어요. 조용한 시간이 좋거든요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "何を에 먼저 本を読みます로 답해요. 그 뒤에 빈도나 이유를 더하면 첫 문장을 다시 읽지 않고도 요점을 알 수 있어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "何時に帰りますか에 먼저 답할 정보는?",
+            "options": [
+              "七時ごろ帰ります。",
+              "駅から帰ります。"
+            ],
+            "answer": 0,
+            "explanation": "何時는 귀가 시각을 물어요. 駅から는 돌아오는 출발점을 알려 줘요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "쉬는 날 자주 산책하고, 걷는 것을 좋아한다는 이유를 붙이세요.",
+            "explanation": "よく散歩します로 행동을 답하고, 歩くのが好きですから로 좋아하는 까닭을 덧붙였어요."
+          },
+          "examples": [
+            {
+              "ja": "よく散歩します。歩くのが好きですから。",
+              "reading": "よく さんぽします。あるくのが すきですから。",
+              "meaning": "산책을 자주 해요. 걷는 것이 좋거든요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-practice"
         }
       ]
     },
     {
       "id": "practice",
       "title": "이해 확인과 말하기",
-      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
-      "minutes": 3,
+      "goal": "언제 무엇을 하는지 묻고 순서까지 담아 답해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "reflection",
@@ -467,6 +857,58 @@
           ],
           "provenance": "supplement",
           "id": "practice-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "寝る前に何をしますか。",
+              "reading": "ねる まえに なにを しますか。",
+              "meaning": "자기 전에 무엇을 해요?",
+              "role": "question"
+            },
+            {
+              "ja": "歯を磨きます。そのあとで少し本を読みます。",
+              "reading": "はを みがきます。その あとで すこし ほんを よみます。",
+              "meaning": "이를 닦아요. 그 뒤에 책을 조금 읽어요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "질문에서 ‘자기 전에’라는 시간 틀이 이미 있어요. 답변에서는 그 안에서 하는 행동과 순서를 말하면 돼요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘아침 먹기 전에 창문을 열어요. 그 뒤에 커피를 마셔요’를 말해 보세요.",
+            "explanation": "사전형 食べる 뒤에 前に가 와요. そのあとで는 방금 말한 일을 기준으로 다음 행동을 꺼내요."
+          },
+          "examples": [
+            {
+              "ja": "朝ご飯を食べる前に窓を開けます。そのあとでコーヒーを飲みます。",
+              "reading": "あさごはんを たべる まえに まどを あけます。その あとで コーヒーを のみます。",
+              "meaning": "아침을 먹기 전에 창문을 열어요. 그 뒤에 커피를 마셔요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-practice"
         }
       ]
     }
@@ -515,6 +957,10 @@
     {
       "id": "S060",
       "label": "상자와 접시 그림"
+    },
+    {
+      "id": "applied-practice-20261204",
+      "label": "2026-12-04 학습용 보충 예문 및 연습"
     }
   ],
   "glossary": [
@@ -970,6 +1416,21 @@
         "lesson-06"
       ],
       "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "applied-practice-20261204",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
     }
   ]
 }

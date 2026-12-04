@@ -1,12 +1,12 @@
 {
   "id": "stories-and-plain-form",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "subject": "japanese",
   "section": "일본어 11권",
   "title": "보통형으로 사건을 이야기해요",
   "subtitle": "보통형·명사 수식·그림 이야기",
   "level": "입문",
-  "minutes": 24,
+  "minutes": 72,
   "coverColor": "#795544",
   "summary": "동사와 형용사의 보통형을 구분하고 일어난 일을 순서대로 설명해요.",
   "objectives": [
@@ -19,8 +19,8 @@
     {
       "id": "lesson-01",
       "title": "보통형은 반말 전용 문법이 아니다",
-      "goal": "동사와 형용사의 보통형을 구분하고 일어난 일을 순서대로 설명해요.",
-      "minutes": 3,
+      "goal": "정중한 문장 안에서도 인용 부분에 보통형을 써 봐요.",
+      "minutes": 8,
       "blocks": [
         {
           "title": "어제 산 책은 어디에 있어요?",
@@ -62,14 +62,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-01-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "明日は雨が降ると思います。",
+              "reading": "あしたは あめが ふると おもいます。",
+              "meaning": "내일은 비가 올 것 같아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "내 생각의 내용은 雨が降る예요. 그 부분은 보통형에 두고, 상대에게 말하는 문장 끝은 思います로 정중하게 맺어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘친구가 올 거라고 생각해요’를 정중하게 말해 보세요.",
+            "explanation": "来ます가 아닌 보통형 来る 뒤에 と를 붙여 생각의 내용을 받아요."
+          },
+          "examples": [
+            {
+              "ja": "友達が来ると思います。",
+              "reading": "ともだちが くると おもいます。",
+              "meaning": "친구가 올 거라고 생각해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-02",
       "title": "네 품사의 보통형을 비교한다",
-      "goal": "네 품사의 보통형을 비교한다",
-      "minutes": 3,
+      "goal": "동사·い형용사·な형용사·명사의 문장 끝을 비교해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "table",
@@ -124,14 +169,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-02-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "図書館に行く。近い。静かだ。今日は休みだ。",
+              "reading": "としょかんに いく。ちかい。しずかだ。きょうは やすみだ。",
+              "meaning": "도서관에 가. 가까워. 조용해. 오늘은 쉬는 날이야."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "行く와 近い는 그 자체로 끝낼 수 있어요. 静か와 休み를 보통형으로 단정할 때는 だ를 붙일 수 있어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "보통형을 알맞게 쓴 문장은?",
+            "options": [
+              "この町は静かい。",
+              "この町は静かだ。"
+            ],
+            "answer": 1,
+            "explanation": "静か는 な형용사라 보통형의 단정에 だ를 써요. い를 새로 붙이지 않아요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘이 방은 넓어. 저 방은 조용해’를 보통형으로 적어 보세요.",
+            "explanation": "広い는 い로 끝나요. 조용하다는 静かだ로 끝내요."
+          },
+          "examples": [
+            {
+              "ja": "この部屋は広い。あの部屋は静かだ。",
+              "reading": "この へやは ひろい。あの へやは しずかだ。",
+              "meaning": "이 방은 넓어. 저 방은 조용해."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-03",
       "title": "だ·생략·な·の — 뒤에 무엇이 오느냐를 본다",
-      "goal": "だ·생략·な·の — 뒤에 무엇이 오느냐를 본다",
-      "minutes": 3,
+      "goal": "명사 앞에서는 な형용사를 な로, 명사를 の로 연결해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "text",
@@ -190,14 +298,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-03-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "静かな部屋で、学校の友達と勉強します。",
+              "reading": "しずかな へやで、がっこうの ともだちと べんきょう します。",
+              "meaning": "조용한 방에서 학교 친구와 공부해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "静かだ에서 말이 끝날 때의 だ는 여기 쓰지 않아요. 部屋 앞에는 静かな, 友達 앞에는 学校の가 어울려요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘깨끗한 방에서 일본어 책을 읽어요’를 말해 보세요.",
+            "explanation": "きれい는 끝소리가 い지만 な형용사예요. 日本語와 本은 둘 다 명사라 の로 연결해요."
+          },
+          "examples": [
+            {
+              "ja": "きれいな部屋で日本語の本を読みます。",
+              "reading": "きれいな へやで にほんごの ほんを よみます。",
+              "meaning": "깨끗한 방에서 일본어 책을 읽어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-04",
       "title": "そうだ — 들은 말과 보이는 모습은 다른 접속",
-      "goal": "そうだ — 들은 말과 보이는 모습은 다른 접속",
-      "minutes": 3,
+      "goal": "‘온다고 해요’와 ‘올 것 같아요’를 そう 앞에서 구별해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -216,14 +369,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-04-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "明日、雨が降るそうです。今にも雨が降りそうです。",
+              "reading": "あした、あめが ふるそうです。いまにも あめが ふりそうです。",
+              "meaning": "내일 비가 온대요. 금방이라도 비가 올 것 같아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "降るそうです는 들은 소식을 전해요. 降りそうです는 하늘 같은 단서를 보고 내린 판단이에요. る와 り를 비교해 보세요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "하늘이 잿빛인 것을 보고 ‘비가 올 것 같아요’라면?",
+            "options": [
+              "雨が降るそうです。",
+              "雨が降りそうです。"
+            ],
+            "answer": 1,
+            "explanation": "관찰은 降りそう, 전해 들은 소식은 降るそう예요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "빵을 보고 ‘맛있어 보여요’라고 해 보세요.",
+            "explanation": "눈앞에서 받은 인상을 말해요. おいしい에서 い를 빼고 そうです를 붙여요."
+          },
+          "examples": [
+            {
+              "ja": "おいしそうです。",
+              "reading": "おいしそうです。",
+              "meaning": "맛있어 보여요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-05",
       "title": "명사 수식은 짧은 문장을 앞에 넣는 것이다",
-      "goal": "명사 수식은 짧은 문장을 앞에 넣는 것이다",
-      "minutes": 3,
+      "goal": "짧은 문장을 명사 앞에 붙여 어떤 것인지 알려 줘요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "example",
@@ -272,14 +488,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-05-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "昨日駅で買った本を読みました。",
+              "reading": "きのう えきで かった ほんを よみました。",
+              "meaning": "어제 역에서 산 책을 읽었어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "昨日駅で買った가 전부 本을 설명해요. 책을 읽었다는 중심 행동은 本を読みました로 찾을 수 있어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘친구가 만든 케이크를 먹었어요’를 말해 보세요.",
+            "explanation": "友達が作った까지가 케이크 설명이에요. 먹은 대상인 ケーキ 뒤에 を가 와요."
+          },
+          "examples": [
+            {
+              "ja": "友達が作ったケーキを食べました。",
+              "reading": "ともだちが つくった ケーキを たべました。",
+              "meaning": "친구가 만든 케이크를 먹었어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-06",
       "title": "4컷 이야기의 구조를 잡기",
-      "goal": "4컷 이야기의 구조를 잡기",
-      "minutes": 3,
+      "goal": "이야기를 시작·문제·행동·결과로 나눠 말해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -298,14 +559,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-06-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "朝、駅に着きました。切符がありませんでした。切符を買って、電車に乗りました。",
+              "reading": "あさ、えきに つきました。きっぷが ありませんでした。きっぷを かって、でんしゃに のりました。",
+              "meaning": "아침에 역에 도착했어요. 표가 없었어요. 표를 사서 기차에 탔어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "역에 간 상황, 표가 없는 문제, 표를 산 행동, 탑승 결과를 이 순서로 놓았어요. 길게 한 문장으로 묶지 않아도 사건 흐름이 보여요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘표가 없었다’ 다음에 문제 해결을 보여 주는 행동은?",
+            "options": [
+              "切符を買いました。",
+              "朝になりました。"
+            ],
+            "answer": 0,
+            "explanation": "표를 샀다는 행동이 표가 없었던 문제를 해결해요. 아침이 됐다는 말은 상황을 설명해요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘집에 도착했어요. 열쇠가 없었어요. 가족에게 전화했어요’를 순서대로 말해 보세요.",
+            "explanation": "도착, 부족한 물건, 해결을 위해 한 행동을 한 문장씩 두었어요."
+          },
+          "examples": [
+            {
+              "ja": "家に着きました。鍵がありませんでした。家族に電話しました。",
+              "reading": "いえに つきました。かぎが ありませんでした。かぞくに でんわ しました。",
+              "meaning": "집에 도착했어요. 열쇠가 없었어요. 가족에게 전화했어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-07",
       "title": "원문 오류를 개념과 연결한다",
-      "goal": "원문 오류를 개념과 연결한다",
-      "minutes": 3,
+      "goal": "문장의 실제 시각을 보고 끝의 시제를 고쳐 봐요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -324,14 +648,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-07-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "昨日、駅で会った友達と昼ご飯を食べました。",
+              "reading": "きのう、えきで あった ともだちと ひるごはんを たべました。",
+              "meaning": "어제 역에서 만난 친구와 점심을 먹었어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "만남은 会った, 점심은 食べました로 각각 이미 끝난 일이에요. た형이 명사 앞에 있어도 그 앞의 사건 시간을 따로 확인해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "어제 빌린 책을 꾸미는 표현은?",
+            "options": [
+              "昨日借ります本",
+              "昨日借りた本"
+            ],
+            "answer": 1,
+            "explanation": "과거인 借りた를 명사 本 바로 앞에 붙여 어떤 책인지 설명해요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘어제 도서관에서 빌린 책을 읽었어요’를 만들어 보세요.",
+            "explanation": "빌렸다는 설명을 借りた本으로, 실제로 책을 읽었다는 일을 読みました로 표현해요."
+          },
+          "examples": [
+            {
+              "ja": "昨日図書館で借りた本を読みました。",
+              "reading": "きのう としょかんで かりた ほんを よみました。",
+              "meaning": "어제 도서관에서 빌린 책을 읽었어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-practice"
         }
       ]
     },
     {
       "id": "practice",
       "title": "이해 확인과 말하기",
-      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
-      "minutes": 3,
+      "goal": "어떤 물건인지 설명하고 뒤 문장에서 이야기를 이어가요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "reflection",
@@ -371,6 +758,51 @@
           ],
           "provenance": "supplement",
           "id": "practice-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "駅で拾った財布を交番に届けました。",
+              "reading": "えきで ひろった さいふを こうばんに とどけました。",
+              "meaning": "역에서 주운 지갑을 파출소에 가져다줬어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "駅で拾った는 지갑을 설명해요. 財布を 뒤에는 그 지갑에 실제로 한 행동이 나와요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘길에서 주운 열쇠를 파출소에 가져다줬어요’로 바꿔 말해 보세요.",
+            "explanation": "道で拾った가 열쇠를 설명하고, 交番に가 가져다준 곳을 알려 줘요."
+          },
+          "examples": [
+            {
+              "ja": "道で拾った鍵を交番に届けました。",
+              "reading": "みちで ひろった かぎを こうばんに とどけました。",
+              "meaning": "길에서 주운 열쇠를 파출소에 가져다줬어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-practice"
         }
       ]
     }
@@ -419,6 +851,10 @@
     {
       "id": "S110",
       "label": "정중형·보통형 표 필기 p45"
+    },
+    {
+      "id": "applied-practice-20261204",
+      "label": "2026-12-04 학습용 보충 예문 및 연습"
     }
   ],
   "glossary": [
@@ -797,6 +1233,21 @@
       "status": "reference",
       "pageIds": [],
       "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "applied-practice-20261204",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
     }
   ]
 }

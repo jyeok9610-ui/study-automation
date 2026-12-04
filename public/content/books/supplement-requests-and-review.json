@@ -1,12 +1,12 @@
 {
   "id": "supplement-requests-and-review",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "subject": "japanese",
   "section": "일본어 13권",
   "title": "부탁을 주고받고 대안을 제시해요",
   "subtitle": "수혜 표현·방침·목적 이동",
   "level": "입문",
-  "minutes": 27,
+  "minutes": 80,
   "coverColor": "#72536F",
   "summary": "누가 도움을 주는지 찾고 부탁에 답하면서 다른 방법을 제안해요.",
   "objectives": [
@@ -19,8 +19,8 @@
     {
       "id": "lesson-01",
       "title": "누가 누구에게 도움을 주는가",
-      "goal": "누가 도움을 주는지 찾고 부탁에 답하면서 다른 방법을 제안해요.",
-      "minutes": 3,
+      "goal": "같은 도움을 주는 쪽과 받는 쪽에서 표현해요.",
+      "minutes": 8,
       "blocks": [
         {
           "title": "이 사전 좀 빌려주실래요?",
@@ -92,14 +92,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-01-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "友達が駅まで送ってくれました。友達に駅まで送ってもらいました。",
+              "reading": "ともだちが えきまで おくって くれました。ともだちに えきまで おくって もらいました。",
+              "meaning": "친구가 역까지 데려다줬어요. 친구에게 역까지 데려다주는 도움을 받았어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "두 문장에서 데려다준 사람은 친구예요. くれる에서는 友達が, 나를 도움 받는 쪽에 놓은 もらう에서는 友達に를 써요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘친구가 제 가방을 들어 줬어요’를 두 관점으로 말해 보세요.",
+            "explanation": "持って라는 행동은 같아요. 도움을 준 사람을 주어로 삼으면 が, 도움을 받았음을 말하면 に로 표현해요."
+          },
+          "examples": [
+            {
+              "ja": "友達がかばんを持ってくれました。友達にかばんを持ってもらいました。",
+              "reading": "ともだちが かばんを もって くれました。ともだちに かばんを もって もらいました。",
+              "meaning": "친구가 가방을 들어 줬어요. 친구에게 가방을 들어 달라고 해서 도움을 받았어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-02",
       "title": "부탁할 때는 능력보다 상대의 협력을 묻는다",
-      "goal": "부탁할 때는 능력보다 상대의 협력을 묻는다",
-      "minutes": 3,
+      "goal": "협력을 구하는 부탁을 てもらえますか로 말해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "example",
@@ -126,14 +171,84 @@
           ],
           "provenance": "supplement",
           "id": "lesson-02-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "この書類を見てもらえますか。",
+              "reading": "この しょるいを みて もらえますか。",
+              "meaning": "이 서류를 봐 주실 수 있나요?",
+              "role": "question"
+            },
+            {
+              "ja": "はい、今見ます。",
+              "reading": "はい、いま みます。",
+              "meaning": "네, 지금 볼게요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "상대가 볼 능력이 있는지 확인하는 시험이 아니에요. 내가 도움을 받을 수 있을지 물으며 상대에게 협력을 부탁해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "상대에게 문을 닫아 달라고 협력을 부탁하려면?",
+            "options": [
+              "ドアを閉められますか。",
+              "ドアを閉めてもらえますか。"
+            ],
+            "answer": 1,
+            "explanation": "どちら도 문맥에 따라 부탁에 쓰일 수 있지만, 閉めてもらえますか가 내 쪽에서 도움을 받을 수 있냐고 직접 물어요. 閉められますか는 가능 여부를 묻는 데에도 쓰여요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘여기에 이름을 써 주실 수 있나요?’라고 말해 보세요.",
+            "explanation": "書く를 書いて로 바꾸고 もらえますか를 붙여요."
+          },
+          "examples": [
+            {
+              "ja": "ここに名前を書いてもらえますか。",
+              "reading": "ここに なまえを かいて もらえますか。",
+              "meaning": "여기에 이름을 써 주실 수 있나요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-03",
       "title": "ないようにしています — 방침·지속적인 노력",
-      "goal": "ないようにしています — 방침·지속적인 노력",
-      "minutes": 3,
+      "goal": "계속 지키려는 생활 방침을 ないようにしています로 표현해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "example",
@@ -244,14 +359,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-03-06"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "寝る前にスマホを見ないようにしています。",
+              "reading": "ねる まえに スマホを みない ように して います。",
+              "meaning": "자기 전에 휴대폰을 보지 않으려고 해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "見ない가 피하려는 행동이에요. ようにしています를 붙이면 그 방침을 평소에도 지키려는 뜻이 돼요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘밤에는 커피를 마시지 않으려고 해요’를 말해 보세요.",
+            "explanation": "飲む를 飲まない로 바꾸어요. 夜は를 앞에 넣으면 방침이 적용되는 시간도 알 수 있어요."
+          },
+          "examples": [
+            {
+              "ja": "夜はコーヒーを飲まないようにしています。",
+              "reading": "よるは コーヒーを のまない ように して います。",
+              "meaning": "밤에는 커피를 마시지 않으려고 해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-04",
       "title": "거절 뒤에 가능한 사람·시간·방법을 제시한다",
-      "goal": "거절 뒤에 가능한 사람·시간·방법을 제시한다",
-      "minutes": 3,
+      "goal": "부탁을 거절한 뒤 상대에게 가능한 다른 방법을 알려 줘요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "example",
@@ -324,14 +484,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-04-06"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "今は手伝えません。三時なら手伝えます。",
+              "reading": "いまは てつだえません。さんじなら てつだえます。",
+              "meaning": "지금은 도와드릴 수 없어요. 세 시라면 도와드릴 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "어렵다고만 말하면 상대가 다음에 어떻게 할지 몰라요. 三時なら를 붙여 다시 부탁할 수 있는 때를 알려 줘요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘오늘은 못 가요. 내일이라면 갈 수 있어요’라고 답해 보세요.",
+            "explanation": "같은 가능형 行ける를 써서 오늘은 부정, 내일은 긍정으로 말해요."
+          },
+          "examples": [
+            {
+              "ja": "今日は行けません。明日なら行けます。",
+              "reading": "きょうは いけません。あしたなら いけます。",
+              "meaning": "오늘은 갈 수 없어요. 내일이라면 갈 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-05",
       "title": "일상 답변의 새 표현",
-      "goal": "일상 답변의 새 표현",
-      "minutes": 3,
+      "goal": "매일 빠짐없이 하는 습관을 欠かさず로 말해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "example",
@@ -357,14 +562,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-05-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "毎朝欠かさずニュースを聞いています。",
+              "reading": "まいあさ かかさず ニュースを きいて います。",
+              "meaning": "매일 아침 빠짐없이 뉴스를 듣고 있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "欠かさず는 ‘거르는 날 없이’라는 뜻이에요. 毎朝와 함께 쓰면 聞いています가 지금 한 번 듣는 중이라는 뜻보다 계속 하는 습관으로 들려요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘커피 대신 차를 마셔요’를 나타낸 것은?",
+            "options": [
+              "コーヒーではなく、お茶を飲みます。",
+              "コーヒーとお茶を飲みます。"
+            ],
+            "answer": 0,
+            "explanation": "ではなく는 앞의 선택을 제외하고 뒤의 것을 대신 택해요. と는 여기서 두 음료를 모두 마신다는 말이에요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘매일 빠짐없이 일본어 일기를 쓰고 있어요’를 말해 보세요.",
+            "explanation": "毎日欠かさず로 빈도를 강조하고, 어떤 언어로 쓰는지는 日本語で로 표시해요."
+          },
+          "examples": [
+            {
+              "ja": "毎日欠かさず日本語で日記を書いています。",
+              "reading": "まいにち かかさず にほんごで にっきを かいて います。",
+              "meaning": "매일 빠짐없이 일본어로 일기를 쓰고 있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-06",
       "title": "발표에 대한 설명 — 잘함과 자신감",
-      "goal": "발표에 대한 설명 — 잘함과 자신감",
-      "minutes": 3,
+      "goal": "잘하는 기술과 그 일에 대한 자신감을 별개로 말해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "example",
@@ -389,14 +657,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-06-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "説明は得意ですが、発表にはまだ自信がありません。",
+              "reading": "せつめいは とくいですが、はっぴょうには まだ じしんが ありません。",
+              "meaning": "설명은 잘하지만 발표에는 아직 자신이 없어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "得意는 상대적으로 잘하는 활동을 말해요. 自信がある는 그 일을 해낼 수 있다고 느끼는 마음이에요. 두 가지가 항상 같은 것은 아니에요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘발표에 아직 자신이 없어요’의 자신감에 해당하는 부분은?",
+            "options": [
+              "得意ではありません",
+              "まだ自信がありません"
+            ],
+            "answer": 1,
+            "explanation": "自信은 스스로 할 수 있다고 느끼는 마음이에요. 得意는 어떤 일을 잘하는지를 표현해요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘글 쓰기는 잘하지만 말하기에는 자신이 없어요’를 말해 보세요.",
+            "explanation": "글을 쓰는 능력은 得意, 말할 때의 마음은 自信がありません으로 표현해요."
+          },
+          "examples": [
+            {
+              "ja": "文章を書くのは得意ですが、話すことには自信がありません。",
+              "reading": "ぶんしょうを かくのは とくいですが、はなす ことには じしんが ありません。",
+              "meaning": "글 쓰기는 잘하지만 말하기에는 자신이 없어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-07",
       "title": "…하러 가다 — 이동 목적의 に",
-      "goal": "…하러 가다 — 이동 목적의 に",
-      "minutes": 3,
+      "goal": "이동 목적을 동사의 ます어간과 に로 표현해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "example",
@@ -460,14 +791,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-07-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "図書館に本を借りに行きます。",
+              "reading": "としょかんに ほんを かりに いきます。",
+              "meaning": "도서관에 책을 빌리러 가요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "図書館に는 가는 곳이에요. 借ります의 借り에 붙은 に는 왜 가는지, 즉 목적을 말해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘역에 친구를 마중하러 가요’를 迎える로 말해 보세요.",
+            "explanation": "駅に가 목적지, 迎えに가 이동 목적이에요. 마중하는 대상인 친구는 友達を예요."
+          },
+          "examples": [
+            {
+              "ja": "駅に友達を迎えに行きます。",
+              "reading": "えきに ともだちを むかえに いきます。",
+              "meaning": "역에 친구를 마중하러 가요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-08",
       "title": "보강 자료의 허가·진행·착용을 다시 읽기",
-      "goal": "보강 자료의 허가·진행·착용을 다시 읽기",
-      "minutes": 3,
+      "goal": "착용 상태와 규칙을 한 대화에서 구별해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -486,14 +862,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-08-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "子どもは帽子をかぶっています。ここではかぶってもいいですか。",
+              "reading": "こどもは ぼうしを かぶって います。ここでは かぶっても いいですか。",
+              "meaning": "아이가 모자를 쓰고 있어요. 여기서 써도 돼요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "かぶっています는 모자를 이미 쓰고 있는 상태예요. かぶってもいいですか는 그 행동이 허용되는지 묻는 질문이에요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘신발을 벗어도 돼요?’에 알맞은 것은?",
+            "options": [
+              "靴を脱いでもいいですか。",
+              "靴を脱いでいますか。"
+            ],
+            "answer": 0,
+            "explanation": "てもいいですか는 허가를 물어요. ている 형태로 끝난 두 번째는 지금 벗는 중인지 또는 벗은 상태인지 물어요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "안으로 들어가기 전에 ‘여기서 신발을 벗어도 돼요?’라고 물어보세요.",
+            "explanation": "脱ぐ에는 て형 脱いで를 써요. 뒤에 もいいですか를 붙여 허가를 물어요."
+          },
+          "examples": [
+            {
+              "ja": "ここで靴を脱いでもいいですか。",
+              "reading": "ここで くつを ぬいでも いいですか。",
+              "meaning": "여기서 신발을 벗어도 돼요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-applied-practice"
         }
       ]
     },
     {
       "id": "practice",
       "title": "이해 확인과 말하기",
-      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
-      "minutes": 3,
+      "goal": "목적을 설명하고 필요한 도움을 정중하게 부탁해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "reflection",
@@ -546,6 +985,51 @@
           ],
           "provenance": "supplement",
           "id": "practice-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "資料を取りに来ました。場所を教えてもらえますか。",
+              "reading": "しりょうを とりに きました。ばしょを おしえて もらえますか。",
+              "meaning": "자료를 가지러 왔어요. 어디에 있는지 알려 주실 수 있나요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "取りに来ました가 방문 목적이에요. 상대에게 장소를 알려 달라고 할 때는 教えてもらえますか로 부탁해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘책을 빌리러 왔어요. 이 책을 찾아 주실 수 있나요?’라고 말해 보세요.",
+            "explanation": "목적에는 借りに, 상대가 해 주길 바라는 행동에는 探してもらえますか가 어울려요."
+          },
+          "examples": [
+            {
+              "ja": "本を借りに来ました。この本を探してもらえますか。",
+              "reading": "ほんを かりに きました。この ほんを さがして もらえますか。",
+              "meaning": "책을 빌리러 왔어요. 이 책을 찾아 주실 수 있나요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-practice"
         }
       ]
     }
@@ -634,6 +1118,10 @@
     {
       "id": "S138",
       "label": "보통형 2 p49"
+    },
+    {
+      "id": "applied-practice-20261204",
+      "label": "2026-12-04 학습용 보충 예문 및 연습"
     }
   ],
   "glossary": [
@@ -1153,6 +1641,22 @@
         "lesson-03"
       ],
       "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "applied-practice-20261204",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "lesson-08",
+        "practice"
+      ],
+      "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "id": "verb-review-and-nai",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "subject": "japanese",
   "section": "일본어 9권",
   "title": "하지 않는 행동과 부탁을 말해요",
   "subtitle": "ない형·ないで·なくて",
   "level": "입문",
-  "minutes": 24,
+  "minutes": 70,
   "coverColor": "#72536F",
   "summary": "동사를 부정형으로 바꾸고 부탁, 동반 상황, 이유를 구별해요.",
   "objectives": [
@@ -19,8 +19,8 @@
     {
       "id": "lesson-01",
       "title": "ない형은 부정 문장과 다음 문법의 출발점",
-      "goal": "동사를 부정형으로 바꾸고 부탁, 동반 상황, 이유를 구별해요.",
-      "minutes": 3,
+      "goal": "1그룹과 2그룹을 구별해 ない형을 만들어요.",
+      "minutes": 8,
       "blocks": [
         {
           "title": "설탕 없이 마셔요?",
@@ -96,14 +96,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-01-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "今日は泳がないです。朝ご飯も食べないです。",
+              "reading": "きょうは およがないです。あさごはんも たべないです。",
+              "meaning": "오늘은 수영하지 않아요. 아침도 먹지 않아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "1그룹 泳ぐ는 끝을 が로 바꿔 泳がない가 돼요. 2그룹 食べる는 る를 빼고 ない를 붙여요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "買う를 ない형으로 바꿔 ‘오늘은 빵을 사지 않아요’를 말해 보세요.",
+            "explanation": "う로 끝나는 買う는 買わない가 돼요. 바뀐 부분 わ를 소리 내어 읽어 보세요."
+          },
+          "examples": [
+            {
+              "ja": "今日はパンを買わないです。",
+              "reading": "きょうは パンを かわないです。",
+              "meaning": "오늘은 빵을 사지 않아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-02",
       "title": "현재 부정·과거 부정·연결을 따로 본다",
-      "goal": "현재 부정·과거 부정·연결을 따로 본다",
-      "minutes": 3,
+      "goal": "‘안 해요’와 ‘안 했어요’의 부정 끝을 바꿔 봐요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "table",
@@ -148,14 +193,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-02-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "今日は出かけないです。昨日も出かけなかったです。",
+              "reading": "きょうは でかけないです。きのうも でかけなかったです。",
+              "meaning": "오늘은 외출하지 않아요. 어제도 외출하지 않았어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "出かけない의 ない를 なかった로 바꾸면 지난 일의 부정이 돼요. です는 두 문장을 정중하게 마무리해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "어제 읽지 않았다는 부분을 채워 보세요. 昨日は本を（　）。",
+            "options": [
+              "読まないです",
+              "読まなかったです"
+            ],
+            "answer": 1,
+            "explanation": "昨日의 부정은 読まない의 ない를 なかった로 바꿔 표시해요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘어제는 책을 읽지 않았어요’를 読む의 ない형에서 만들어 보세요.",
+            "explanation": "読む에서 読まない를 만든 뒤 ない 자리에 なかった를 넣어요."
+          },
+          "examples": [
+            {
+              "ja": "昨日は本を読まなかったです。",
+              "reading": "きのうは ほんを よまなかったです。",
+              "meaning": "어제는 책을 읽지 않았어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-03",
       "title": "ないで와 なくて는 바꿔 끼우기만 하는 꼬리가 아니다",
-      "goal": "ないで와 なくて는 바꿔 끼우기만 하는 꼬리가 아니다",
-      "minutes": 3,
+      "goal": "‘하지 않고’와 ‘하지 못해’를 문장 관계에 맞춰 골라요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "example",
@@ -228,14 +336,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-03-06"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "傘を持たないで出かけました。",
+              "reading": "かさを もたないで でかけました。",
+              "meaning": "우산을 들지 않고 나갔어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "우산을 챙기지 않은 채 외출했어요. ないで는 이렇게 앞 행동을 하지 않은 채 뒤 행동을 할 때 쓸 수 있어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘우산이 없어서 곤란했어요’를 なくて로 이어 보세요.",
+            "explanation": "傘がない가 곤란해진 이유예요. ない의 연결 형태인 なくて로 그 이유를 이었어요."
+          },
+          "examples": [
+            {
+              "ja": "傘がなくて困りました。",
+              "reading": "かさが なくて こまりました。",
+              "meaning": "우산이 없어서 곤란했어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-04",
       "title": "하지 말라는 부탁과 규칙상 금지",
-      "goal": "하지 말라는 부탁과 규칙상 금지",
-      "minutes": 3,
+      "goal": "부탁할 때의 ないでください와 규칙을 알리는 금지를 구별해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "example",
@@ -260,14 +413,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-04-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "ここでは大きな声で話さないでください。",
+              "reading": "ここでは おおきな こえで はなさないで ください。",
+              "meaning": "여기서는 큰 소리로 말하지 말아 주세요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "부탁의 대상은 상대의 행동이에요. 話す를 話さない로 바꾼 뒤 でください를 더했어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "飲む를 써서 ‘마시지 말아 주세요’라고 부탁하려면?",
+            "options": [
+              "飲まないでください。",
+              "飲まなくてもいいです。"
+            ],
+            "answer": 0,
+            "explanation": "ないでください는 하지 말아 달라는 부탁, なくてもいい는 하지 않아도 된다는 허용이에요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "도서관 규칙으로 ‘여기서는 음식을 먹으면 안 돼요’를 말해 보세요.",
+            "explanation": "규칙으로 막는 행동을 食べて로 만들고 はいけません을 붙여요."
+          },
+          "examples": [
+            {
+              "ja": "ここでは食べてはいけません。",
+              "reading": "ここでは たべては いけません。",
+              "meaning": "여기서는 먹으면 안 돼요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-05",
       "title": "의문사＋も＋부정",
-      "goal": "의문사＋も＋부정",
-      "minutes": 3,
+      "goal": "의문사에 も와 부정을 붙여 ‘아무것도’와 ‘아무도’를 표현해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "example",
@@ -292,14 +508,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-05-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "冷蔵庫には何もありません。",
+              "reading": "れいぞうこには なにも ありません。",
+              "meaning": "냉장고에는 아무것도 없어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "何も와 ありません이 짝을 이뤄요. 둘을 함께 읽으면 안에 든 것이 하나도 없다는 뜻이 돼요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘아무것도 먹지 않았어요’에 알맞은 것은?",
+            "options": [
+              "何か食べませんでした。",
+              "何も食べませんでした。"
+            ],
+            "answer": 1,
+            "explanation": "전부 부정하려면 의문사 何에 も와 부정형을 함께 써요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘교실에는 아무도 없었어요’를 말해 보세요.",
+            "explanation": "사람이므로 誰も, 사람이 없었다는 사실은 いませんでした로 표현해요."
+          },
+          "examples": [
+            {
+              "ja": "教室には誰もいませんでした。",
+              "reading": "きょうしつには だれも いませんでした。",
+              "meaning": "교실에는 아무도 없었어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-06",
       "title": "비슷한 동사도 주체·대상·그룹이 다르다",
-      "goal": "비슷한 동사도 주체·대상·그룹이 다르다",
-      "minutes": 3,
+      "goal": "뜻이 비슷한 동사도 상대와 목적어에 붙는 조사를 함께 익혀요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "text",
@@ -358,14 +637,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-06-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "駅で友達に会いました。駅で友達を待ちました。",
+              "reading": "えきで ともだちに あいました。えきで ともだちを まちました。",
+              "meaning": "역에서 친구를 만났어요. 역에서 친구를 기다렸어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "두 문장 모두 역에서 일어나니 駅で는 같아요. 만나는 상대는 友達に, 기다리는 대상은 友達を예요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘역에서 버스를 기다려요’를 말해 보세요.",
+            "explanation": "待つ의 대상인 バス 뒤에도 を를 붙여요. 장소는 駅で예요."
+          },
+          "examples": [
+            {
+              "ja": "駅でバスを待ちます。",
+              "reading": "えきで バスを まちます。",
+              "meaning": "역에서 버스를 기다려요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-07",
       "title": "동사 부정도 명사를 꾸밀 수 있다",
-      "goal": "동사 부정도 명사를 꾸밀 수 있다",
-      "minutes": 3,
+      "goal": "부정형을 명사 앞에 놓아 어떤 사람인지 설명해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "text",
@@ -399,14 +723,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-07-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "朝ご飯を食べない人もいます。",
+              "reading": "あさごはんを たべない ひとも います。",
+              "meaning": "아침을 먹지 않는 사람도 있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "朝ご飯を食べない 전체가 바로 뒤의 人을 설명해요. 말을 끊어 읽을 때도 이 설명은 人 앞에 붙여 읽어 보세요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘술을 마시지 않는 친구’를 한 덩어리로 말해 보세요.",
+            "explanation": "飲む를 飲まない로 바꾸고, 꾸미는 대상 友達를 그 뒤에 놓아요."
+          },
+          "examples": [
+            {
+              "ja": "お酒を飲まない友達。",
+              "reading": "おさけを のまない ともだち。",
+              "meaning": "술을 마시지 않는 친구."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-practice"
         }
       ]
     },
     {
       "id": "practice",
       "title": "이해 확인과 말하기",
-      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
-      "minutes": 3,
+      "goal": "부정형을 사람 묘사와 부탁에 각각 써 봐요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "reflection",
@@ -446,6 +815,51 @@
           ],
           "provenance": "supplement",
           "id": "practice-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "肉を食べない人がいます。料理に肉を入れないでください。",
+              "reading": "にくを たべない ひとが います。りょうりに にくを いれないで ください。",
+              "meaning": "고기를 먹지 않는 사람이 있어요. 요리에 고기를 넣지 말아 주세요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "첫 ない형은 사람을 설명해요. 두 번째 ない형에는 でください가 붙어 상대에게 부탁하는 말이 됐어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘커피를 마시지 않는 사람이 있어요. 커피를 주문하지 말아 주세요’로 바꿔 보세요.",
+            "explanation": "飲まない의 뒤에는 人, 注文しない의 뒤에는 でください를 놓아 각각의 역할을 완성해요."
+          },
+          "examples": [
+            {
+              "ja": "コーヒーを飲まない人がいます。コーヒーを注文しないでください。",
+              "reading": "コーヒーを のまない ひとが います。コーヒーを ちゅうもんしないで ください。",
+              "meaning": "커피를 마시지 않는 사람이 있어요. 커피를 주문하지 말아 주세요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-practice"
         }
       ]
     }
@@ -494,6 +908,10 @@
     {
       "id": "S090",
       "label": "ないで 행동과 금지 요청 p54"
+    },
+    {
+      "id": "applied-practice-20261204",
+      "label": "2026-12-04 학습용 보충 예문 및 연습"
     }
   ],
   "glossary": [
@@ -866,6 +1284,21 @@
         "practice"
       ],
       "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "applied-practice-20261204",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
     }
   ]
 }

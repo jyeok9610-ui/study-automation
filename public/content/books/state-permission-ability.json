@@ -1,12 +1,12 @@
 {
   "id": "state-permission-ability",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "subject": "japanese",
   "section": "일본어 8권",
   "title": "상태를 설명하고 허락을 구해요",
   "subtitle": "결과 상태·순서·허가·금지",
   "level": "입문",
-  "minutes": 24,
+  "minutes": 70,
   "coverColor": "#446582",
   "summary": "지금 보이는 상태를 말하고 무엇을 해도 되는지 물어요.",
   "objectives": [
@@ -19,8 +19,8 @@
     {
       "id": "lesson-01",
       "title": "ている의 결과 상태를 이해하기",
-      "goal": "지금 보이는 상태를 말하고 무엇을 해도 되는지 물어요.",
-      "minutes": 3,
+      "goal": "물건이 변한 뒤 유지되는 상태를 ている로 설명해요.",
+      "minutes": 8,
       "blocks": [
         {
           "title": "여기서 사진을 찍어도 돼요?",
@@ -107,14 +107,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-01-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "時計が止まっています。",
+              "reading": "とけいが とまって います。",
+              "meaning": "시계가 멈춰 있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "시계가 멈추는 변화는 이미 일어났고 지금도 움직이지 않아요. 그 상태를 止まっています라고 표현해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘불이 켜져 있어요’를 つく로 말해 보세요.",
+            "explanation": "불이 켜진 상태가 이어져요. 電気が로 지금 상태를 말할 대상을 세웠어요."
+          },
+          "examples": [
+            {
+              "ja": "電気がついています。",
+              "reading": "でんきが ついて います。",
+              "meaning": "불이 켜져 있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-02",
       "title": "내가 바꾸는 행동과 사물의 변화",
-      "goal": "내가 바꾸는 행동과 사물의 변화",
-      "minutes": 3,
+      "goal": "사람이 바꾸는 행동과 물건에 생긴 변화를 짝으로 익혀요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -133,14 +178,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-02-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "私が窓を開けます。風で窓が開きます。",
+              "reading": "わたしが まどを あけます。かぜで まどが あきます。",
+              "meaning": "제가 창문을 열어요. 바람 때문에 창문이 열려요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "開けます는 누가 무엇을 여는지 보여 줘요. 開きます에서는 창문 자체가 어떤 변화를 겪었는지 말해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "물체가 저절로 움직인 장면에 어울리는 것은?",
+            "options": [
+              "ドアが開きました。",
+              "私がドアを開けました。"
+            ],
+            "answer": 0,
+            "explanation": "ドアが開きました에서 변화를 겪는 것은 문이에요. 두 번째에서는 내가 그 변화를 일으켜요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘제가 문을 닫아요’와 ‘문이 닫혀요’를 각각 말해 보세요.",
+            "explanation": "사람의 행동에는 ドアを閉めます, 문에 생긴 변화에는 ドアが閉まります를 골라요."
+          },
+          "examples": [
+            {
+              "ja": "私がドアを閉めます。ドアが閉まります。",
+              "reading": "わたしが ドアを しめます。ドアが しまります。",
+              "meaning": "제가 문을 닫아요. 문이 닫혀요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-03",
       "title": "やすい·にくい — 하기 쉬움·어려움",
-      "goal": "やすい·にくい — 하기 쉬움·어려움",
-      "minutes": 3,
+      "goal": "동사에서 ます를 떼어 쉽고 어려운 행동을 설명해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "text",
@@ -198,14 +306,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-03-05"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "このペンは書きやすいです。",
+              "reading": "この ペンは かきやすいです。",
+              "meaning": "이 펜은 쓰기 쉬워요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "書きます에서 書き만 남겨 やすい를 붙여요. 여기서는 값이 싸다는 安い가 아니라 動作가 쉽다는 표현이에요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘이 글씨는 읽기 어려워요’를 読みます로 만들어 보세요.",
+            "explanation": "読み 뒤에 にくい를 붙였어요. 어려운 행동이 읽기라는 점이 앞부분에 들어 있어요."
+          },
+          "examples": [
+            {
+              "ja": "この字は読みにくいです。",
+              "reading": "この じは よみにくいです。",
+              "meaning": "이 글씨는 읽기 어려워요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-04",
       "title": "てしまう — 완료와 유감",
-      "goal": "てしまう — 완료와 유감",
-      "minutes": 3,
+      "goal": "てしまう가 일을 끝냈다는 뜻인지 유감인지 상황에서 읽어요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "example",
@@ -254,14 +407,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-04-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "大事なメモを捨ててしまいました。",
+              "reading": "だいじな メモを すてて しまいました。",
+              "meaning": "중요한 메모를 버리고 말았어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "大事な가 중요한 물건임을 알려 줘요. 버린 일이 끝났고 되돌리기 어려워, 이 문장에서는 유감이 드러나요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘남겨 둔 케이크를 다 먹어 버렸어요’를 말해 보세요.",
+            "explanation": "全部가 남은 것 없이 먹었다는 단서예요. てしまいました는 다 먹었다는 뜻과 아쉬움을 함께 담을 수 있어요."
+          },
+          "examples": [
+            {
+              "ja": "残しておいたケーキを全部食べてしまいました。",
+              "reading": "のこして おいた ケーキを ぜんぶ たべて しまいました。",
+              "meaning": "남겨 둔 케이크를 전부 먹어 버렸어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-05",
       "title": "前に·てから·たあと — 순서와 접속",
-      "goal": "前に·てから·たあと — 순서와 접속",
-      "minutes": 3,
+      "goal": "앞·뒤 순서를 동사 모양과 함께 표현해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "table",
@@ -306,14 +504,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-05-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "手を洗ってから、ご飯を食べます。",
+              "reading": "てを あらってから、ごはんを たべます。",
+              "meaning": "손을 씻고 나서 밥을 먹어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "먼저 하는 洗う를 洗って로 바꿔 から 앞에 두었어요. 같은 순서를 ‘밥 먹기 전에 손을 씻어요’라고 반대로 잡을 수도 있어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘밥을 먹은 뒤’로 연결하려면?",
+            "options": [
+              "食べる前に",
+              "食べたあとで"
+            ],
+            "answer": 1,
+            "explanation": "食べたあとで는 먹기가 먼저예요. 食べる前に는 먹기보다 앞선 시간을 말해요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "같은 순서를 食べる前に를 사용해 말해 보세요.",
+            "explanation": "前に 앞에는 나중에 할 행동인 食べる를 사전형으로 두어요. 두 문장 모두 손을 먼저 씻어요."
+          },
+          "examples": [
+            {
+              "ja": "ご飯を食べる前に手を洗います。",
+              "reading": "ごはんを たべる まえに てを あらいます。",
+              "meaning": "밥을 먹기 전에 손을 씻어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-06",
       "title": "허가·금지·부탁은 서로 다른 행동이다",
-      "goal": "허가·금지·부탁은 서로 다른 행동이다",
-      "minutes": 3,
+      "goal": "같은 행동도 허가·금지·부탁에 맞춰 끝을 바꿔요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "table",
@@ -397,14 +658,66 @@
           ],
           "provenance": "supplement",
           "id": "lesson-06-05"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "ここで写真を撮ってもいいですか。",
+              "reading": "ここで しゃしんを とっても いいですか。",
+              "meaning": "여기서 사진을 찍어도 돼요?",
+              "role": "question"
+            },
+            {
+              "ja": "ここでは撮ってはいけません。",
+              "reading": "ここでは とっては いけません。",
+              "meaning": "여기서는 찍으면 안 돼요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "撮って는 두 문장에 공통이에요. 허가는 てもいい, 규칙상 금지는 てはいけない를 붙여 의도를 달리해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "친구에게 ‘여기서 제 사진을 찍어 주세요’라고 부탁해 보세요.",
+            "explanation": "이번에는 상대가 해 주길 부탁하므로 撮って 뒤에 ください를 붙여요."
+          },
+          "examples": [
+            {
+              "ja": "ここで私の写真を撮ってください。",
+              "reading": "ここで わたしの しゃしんを とって ください。",
+              "meaning": "여기서 제 사진을 찍어 주세요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-07",
       "title": "가능은 허가와 다르다",
-      "goal": "가능은 허가와 다르다",
-      "minutes": 3,
+      "goal": "행동을 할 수 있는 조건과 해도 된다는 허가를 구별해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -423,14 +736,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-07-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "この電話で写真を撮ることができます。",
+              "reading": "この でんわで しゃしんを とる ことが できます。",
+              "meaning": "이 전화기로 사진을 찍을 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "전화기에 촬영 기능이 있다는 말이에요. 어떤 장소에서 찍어도 된다는 허가를 받는 일은 따로 물어야 해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘여기서는 와이파이를 쓸 수 있어요’에서 기능이나 환경의 가능을 표현한 것은?",
+            "options": [
+              "ここではWi-Fiを使うことができます。",
+              "ここでWi-Fiを使ってください。"
+            ],
+            "answer": 0,
+            "explanation": "ことができます가 이용할 수 있다는 뜻이에요. 使ってください는 상대에게 써 달라고 부탁하는 말이에요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "도서관 직원에게 ‘여기서 사진을 찍어도 돼요?’라고 물어보세요.",
+            "explanation": "규칙을 묻는 상황이라 てもいいですか를 써요. ことができますか는 가능 여부를 묻는 문장이에요."
+          },
+          "examples": [
+            {
+              "ja": "ここで写真を撮ってもいいですか。",
+              "reading": "ここで しゃしんを とっても いいですか。",
+              "meaning": "여기서 사진을 찍어도 돼요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-practice"
         }
       ]
     },
     {
       "id": "practice",
       "title": "이해 확인과 말하기",
-      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
-      "minutes": 3,
+      "goal": "상태를 설명한 뒤 필요한 부탁을 덧붙여요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "reflection",
@@ -470,6 +846,51 @@
           ],
           "provenance": "supplement",
           "id": "practice-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "窓が開いています。窓を閉めてください。",
+              "reading": "まどが あいて います。まどを しめて ください。",
+              "meaning": "창문이 열려 있어요. 창문을 닫아 주세요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "첫 문장은 창문이 어떤 상태인지, 두 번째는 상대가 해 주었으면 하는 행동을 말해요. 그래서 첫 문장은 窓が, 두 번째는 窓を예요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘문이 닫혀 있어요. 문을 열어 주세요’로 바꿔 말해 보세요.",
+            "explanation": "닫힌 결과는 閉まっています, 열어 달라는 부탁은 開けてください로 말해요."
+          },
+          "examples": [
+            {
+              "ja": "ドアが閉まっています。ドアを開けてください。",
+              "reading": "ドアが しまって います。ドアを あけて ください。",
+              "meaning": "문이 닫혀 있어요. 문을 열어 주세요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-practice"
         }
       ]
     }
@@ -518,6 +939,10 @@
     {
       "id": "S080",
       "label": "금지·가능 어휘 p56"
+    },
+    {
+      "id": "applied-practice-20261204",
+      "label": "2026-12-04 학습용 보충 예문 및 연습"
     }
   ],
   "glossary": [
@@ -848,6 +1273,21 @@
         "practice"
       ],
       "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "applied-practice-20261204",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
     }
   ]
 }

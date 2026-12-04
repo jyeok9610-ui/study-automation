@@ -1,12 +1,12 @@
 {
   "id": "noni-and-expectations",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "subject": "japanese",
   "section": "일본어 18권",
   "title": "기대와 다른 결과를 설명해요",
   "subtitle": "のに·ので",
   "level": "기초",
-  "minutes": 20,
+  "minutes": 54,
   "coverColor": "#466A5B",
   "summary": "예상과 달랐던 일의 앞뒤를 のに로 연결해요.",
   "objectives": [
@@ -19,8 +19,8 @@
     {
       "id": "lesson-01",
       "title": "기대했던 일과 실제 일을 나누어 봐요",
-      "goal": "예상과 달랐던 일의 앞뒤를 のに로 연결해요.",
-      "minutes": 3,
+      "goal": "のに 앞에서 기대를 만들고 뒤에서 실제 결과를 확인해요.",
+      "minutes": 8,
       "blocks": [
         {
           "title": "예약했는데 왜 못 들어갔어요?",
@@ -68,14 +68,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-01-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "たくさん寝たのに、まだ眠いです。",
+              "reading": "たくさん ねたのに、まだ ねむいです。",
+              "meaning": "많이 잤는데도 아직 졸려요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "많이 잤으면 덜 졸릴 거라고 기대할 수 있어요. のに 뒤에 나온 ‘아직 졸려요’가 그 기대와 맞지 않는 실제 상태예요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘일찍 나왔는데도 늦었어요’를 말해 보세요.",
+            "explanation": "앞의 早く出た가 늦지 않으리라는 기대를 만들고, 遅れました가 결과를 알려 줘요."
+          },
+          "examples": [
+            {
+              "ja": "早く出たのに、遅れました。",
+              "reading": "はやく でたのに、おくれました。",
+              "meaning": "일찍 나왔는데도 늦었어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-02",
       "title": "수업 예문을 다른 상황에서도 읽어요",
-      "goal": "수업 예문을 다른 상황에서도 읽어요",
-      "minutes": 5,
+      "goal": "수업의 のに 형태를 가격과 맛이 다른 새 상황에 적용해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "example",
@@ -221,14 +266,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-02-12"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "このパンは安いのに、とてもおいしいです。",
+              "reading": "この パンは やすいのに、とても おいしいです。",
+              "meaning": "이 빵은 저렴한데도 아주 맛있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "安い는 그 자체로 のに에 붙어요. 말하는 사람이 가격이 저렴한 빵에 별 기대를 하지 않았다는 점도 읽을 수 있어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘이 방은 넓은데도 집세가 저렴해요’를 말해 보세요.",
+            "explanation": "広い를 그대로 のに 앞에 두어요. 넓으면 집세가 비쌀 거라는 기대와 다른 결과예요."
+          },
+          "examples": [
+            {
+              "ja": "この部屋は広いのに、家賃が安いです。",
+              "reading": "この へやは ひろいのに、やちんが やすいです。",
+              "meaning": "이 방은 넓은데도 집세가 저렴해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-03",
       "title": "ので와 모양이 비슷해서 헷갈릴 수 있어요",
-      "goal": "ので와 모양이 비슷해서 헷갈릴 수 있어요",
-      "minutes": 3,
+      "goal": "ので의 이유와 のに의 기대에 어긋나는 결과를 비교해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "text",
@@ -277,14 +367,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-03-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "雨が降っているので、家にいます。雨が降っているのに、人がたくさん公園にいます。",
+              "reading": "あめが ふって いるので、いえに います。あめが ふって いるのに、ひとが たくさん こうえんに います。",
+              "meaning": "비가 와서 집에 있어요. 비가 오는데도 사람이 공원에 많이 있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "첫 문장의 비는 집에 있는 이유예요. 두 번째에서는 비가 오면 공원에 사람이 적으리라는 예상과 실제가 달라요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘평일인데도 사람이 많아요’를 ので와 のに 중 알맞은 것으로 말해 보세요.",
+            "explanation": "평일에는 사람이 적을 거라는 기대에서 벗어나므로 명사 平日 뒤에 なのに가 와요."
+          },
+          "examples": [
+            {
+              "ja": "平日なのに、人が多いです。",
+              "reading": "へいじつなのに、ひとが おおいです。",
+              "meaning": "평일인데도 사람이 많아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-04",
       "title": "앞에 붙는 모양은 이렇게 달라져요",
-      "goal": "앞에 붙는 모양은 이렇게 달라져요",
-      "minutes": 3,
+      "goal": "동사·い형용사와 달리 명사·な형용사에는 なのに를 붙여요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "table",
@@ -329,14 +464,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-04-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "休みなのに早く起きました。この部屋は静かなのに、なかなか眠れません。",
+              "reading": "やすみなのに はやく おきました。この へやは しずかなのに、なかなか ねむれません。",
+              "meaning": "쉬는 날인데도 일찍 일어났어요. 이 방은 조용한데도 좀처럼 잠이 안 와요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "休み는 명사, 静か는 な형용사예요. 둘 다 のに와 연결할 때 가운데 な가 필요해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "休み는 명사예요. ‘휴일인데도’의 모양은?",
+            "options": [
+              "休みなのに",
+              "休みのに"
+            ],
+            "answer": 0,
+            "explanation": "명사 뒤에는 な를 넣어 休みなのに로 연결해요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘이 가방은 가벼운데도 튼튼해요’를 말하고 な가 필요한지 확인해 보세요.",
+            "explanation": "軽い는 い형용사라 가운데 な를 넣지 않아요. 軽いのに로 바로 이어져요."
+          },
+          "examples": [
+            {
+              "ja": "このかばんは軽いのに、丈夫です。",
+              "reading": "この かばんは かるいのに、じょうぶです。",
+              "meaning": "이 가방은 가벼운데도 튼튼해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-05",
       "title": "のに의 뒤가 꼭 나쁜 결과인 것은 아니에요",
-      "goal": "のに의 뒤가 꼭 나쁜 결과인 것은 아니에요",
-      "minutes": 3,
+      "goal": "예상과 달라서 기쁜 경우에도 のに를 써요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -355,14 +553,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-05-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "初めて作ったのに、うまくできました。",
+              "reading": "はじめて つくったのに、うまく できました。",
+              "meaning": "처음 만들었는데도 잘됐어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "처음이면 어렵거나 실수할 거라고 예상했어요. 실제로는 잘됐으니 놀랍거나 기쁜 결과에도 のに가 어울려요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "初めて作ったのに、うまくできました에서 실제로 일어난 일은?",
+            "options": [
+              "처음이라 실패했다.",
+              "처음 만들었는데 잘됐다."
+            ],
+            "answer": 1,
+            "explanation": "のに 뒤의 うまくできました에서 긍정적인 결과를 확인할 수 있어요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘처음 만났는데도 편하게 이야기할 수 있었어요’를 말해 보세요.",
+            "explanation": "기대와 달리 대화가 편했어요. 부정적인 결과가 없어도 会ったのに를 쓸 수 있어요."
+          },
+          "examples": [
+            {
+              "ja": "初めて会ったのに、気軽に話せました。",
+              "reading": "はじめて あったのに、きがるに はなせました。",
+              "meaning": "처음 만났는데도 편하게 이야기할 수 있었어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-practice"
         }
       ]
     },
     {
       "id": "practice",
       "title": "이해 확인과 말하기",
-      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
-      "minutes": 3,
+      "goal": "문장에 직접 나오지 않은 기대를 찾아 말해 봐요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "reflection",
@@ -415,6 +676,51 @@
           ],
           "provenance": "supplement",
           "id": "practice-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "この店は安いのに、お客さんが少ないです。",
+              "reading": "この みせは やすいのに、おきゃくさんが すくないです。",
+              "meaning": "이 가게는 저렴한데도 손님이 적어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "말하는 사람은 가격이 저렴하면 손님이 많을 수 있다고 생각했어요. 실제로는 적다는 점을 뒤에 놓았어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘비가 왔는데도 경기가 열렸어요’를 말하고 어떤 기대가 있었는지 생각해 보세요.",
+            "explanation": "비라면 경기가 취소될 수 있다고 보았지만 실제로 열렸어요. 降った 뒤에 のに를 붙여 연결해요."
+          },
+          "examples": [
+            {
+              "ja": "雨が降ったのに、試合がありました。",
+              "reading": "あめが ふったのに、しあいが ありました。",
+              "meaning": "비가 왔는데도 경기가 열렸어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-practice"
         }
       ]
     }
@@ -427,6 +733,10 @@
     {
       "id": "S171",
       "label": "と・のに・らしい p25"
+    },
+    {
+      "id": "applied-practice-20261204",
+      "label": "2026-12-04 학습용 보충 예문 및 연습"
     }
   ],
   "glossary": [
@@ -552,6 +862,19 @@
         "practice"
       ],
       "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "applied-practice-20261204",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "practice"
+      ],
+      "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
     }
   ]
 }

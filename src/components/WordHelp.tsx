@@ -8,9 +8,18 @@ import kanjiMeanings from '../content/japanese-kanji.json';
 import { createWordMatcher, type GlossaryEntry, type WordPart } from '../lib/words';
 
 const meanings:Record<string,string>=kanjiMeanings;
+const characterEntries=new Map<string,GlossaryEntry>(Object.entries(meanings).map(([word,meaning])=>
+ [word,{id:'kanji-'+word.codePointAt(0)!.toString(16),word,reading:'',meaning,note:''}]
+));
 const WordContext=createContext<{split:(text:string)=>WordPart[];open:(entry:GlossaryEntry,anchor:HTMLButtonElement)=>void}|null>(null);
 
+function withCharacterHelp(part:WordPart):WordPart[]{
+ if(part.entry)return [part];
+ return part.text.split(/(\p{Script=Han})/u).filter(Boolean).map(text=>({text,entry:characterEntries.get(text)}));
+}
+
 export function WordDefinition({entry}:{entry:GlossaryEntry}){
+ if(!entry.reading)return <p className="word-meaning">{entry.meaning}</p>;
  const guide=getReadingGuide(entry);
  const characters=[...new Set(entry.word.match(/\p{Script=Han}/gu)||[])];
  return <><p className="word-reading" lang="ja"><ReadingAudio reading={entry.reading} wordReading={entry.reading} label={'단어 '+entry.word}/></p><p className="word-meaning">{entry.meaning}</p>
@@ -23,7 +32,10 @@ export function WordHelpProvider({children,entries,enabled=true}:{entries:Glossa
  const speech=useDeviceSpeech();
  const [selection,setSelection]=useState<{entry:GlossaryEntry;anchor:HTMLButtonElement}|null>(null);
  const popup=useRef<HTMLDivElement>(null),closeButton=useRef<HTMLButtonElement>(null),titleId=useId();
- const split=useMemo(()=>createWordMatcher(enabled?getWordEntries(entries):[]),[entries,enabled]);
+ const split=useMemo(()=>{
+  const matchWords=createWordMatcher(enabled?getWordEntries(entries):[]);
+  return enabled?(text:string)=>matchWords(text).flatMap(withCharacterHelp):matchWords;
+ },[entries,enabled]);
  const close=(restore=false)=>{popup.current?.hidePopover();if(restore&&selection?.anchor.isConnected)requestAnimationFrame(()=>selection.anchor.focus({preventScroll:true}));};
  useEffect(()=>{
   if(!selection||!popup.current)return;
@@ -53,9 +65,10 @@ export function WordHelpProvider({children,entries,enabled=true}:{entries:Glossa
 export function WordText({text}:{text:string}){
  const context=useContext(WordContext);
  if(!context)return <>{text}</>;
- return <>{context.split(text).map((part,index)=>part.entry?<button key={index} className="word-link" lang="ja" aria-label={part.text+' 단어 풀이'} aria-haspopup="dialog" onClick={event=>context.open(part.entry!,event.currentTarget)}>{part.text}</button>:part.text)}</>;
+ return <>{context.split(text).map((part,index)=>part.entry?<button key={index} className="word-link" lang="ja" aria-label={part.text+(part.entry.reading?' 단어 풀이':' 한자 풀이')} aria-haspopup="dialog" onClick={event=>context.open(part.entry!,event.currentTarget)}>{part.text}</button>:part.text)}</>;
 }
 function WordPronunciation({entry}:{entry:GlossaryEntry}){
+ if(!entry.reading)return <>{entry.word}</>;
  const guide=getReadingGuide(entry);
  if(!guide)return <>{entry.word}</>;
  return <>{guide.parts.map((part,index)=>/\p{Script=Han}|\d/u.test(part.text)?<ruby key={index}>{part.text}<rt aria-hidden="true">{part.reading}</rt></ruby>:part.text)}</>;

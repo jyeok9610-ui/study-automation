@@ -1,12 +1,12 @@
 {
   "id": "advice-reasons-and-opinions",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "subject": "japanese",
   "section": "일본어 14권",
   "title": "이유를 들어 조언하고 의견을 말해요",
   "subtitle": "し·ほうがいい·ので·と思う",
   "level": "입문",
-  "minutes": 42,
+  "minutes": 94,
   "coverColor": "#466A5B",
   "summary": "특징을 덧붙이고 사정을 설명한 뒤 조언과 의견을 자연스럽게 말해요.",
   "objectives": [
@@ -19,8 +19,8 @@
     {
       "id": "lesson-01",
       "title": "답변의 뼈대 — 선택하고 이유를 설명한 뒤 의견을 말하기",
-      "goal": "특징을 덧붙이고 사정을 설명한 뒤 조언과 의견을 자연스럽게 말해요.",
-      "minutes": 3,
+      "goal": "선택한 것, 그 이유, 내 의견을 차례로 한 답변에 담아요.",
+      "minutes": 8,
       "blocks": [
         {
           "title": "피곤할 때는 어떻게 하면 좋을까요?",
@@ -62,14 +62,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-01-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "私は電車がいいです。速いですし、駅も近いので、便利だと思います。",
+              "reading": "わたしは でんしゃが いいです。はやいですし、えきも ちかいので、べんりだと おもいます。",
+              "meaning": "저는 전철이 좋아요. 빠른 데다 역도 가까워서 편리하다고 생각해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "첫 문장에서 무엇을 골랐는지 밝혀요. 뒤에서 빠르다는 이유와 역이 가깝다는 이유를 주고, 내가 내린 판단으로 마무리해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "가깝고 조용해서 이 카페가 공부에 좋다고 답해 보세요.",
+            "explanation": "このカフェがいいです로 선택부터 말했어요. 까닭을 붙인 뒤 いいと思います로 내 판단을 표현했어요."
+          },
+          "examples": [
+            {
+              "ja": "私はこのカフェがいいです。近いですし、静かなので、勉強にいいと思います。",
+              "reading": "わたしは この カフェが いいです。ちかいですし、しずかなので、べんきょうに いいと おもいます。",
+              "meaning": "저는 이 카페가 좋아요. 가깝고 조용해서 공부하기 좋다고 생각해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-02",
       "title": "～し、～し、それに — 여러 특징과 이유를 더하기",
-      "goal": "～し、～し、それに — 여러 특징과 이유를 더하기",
-      "minutes": 5,
+      "goal": "し와 それに로 선택을 뒷받침할 근거를 둘 이상 보태요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -192,14 +237,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-02-09"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "この部屋は明るいし、広いです。それに、駅から近いです。",
+              "reading": "この へやは あかるいし、ひろいです。それに、えきから ちかいです。",
+              "meaning": "이 방은 밝고 넓어요. 게다가 역에서도 가까워요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "し는 근거의 목록을 열어 줘요. それに는 문장을 끊은 뒤 좋은 점을 하나 더 보탤 때 쓸 수 있어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘이 식당은 저렴하고 맛있어요. 게다가 조용해요’를 말해 보세요.",
+            "explanation": "安い 뒤에 し를 직접 붙였어요. 静かです는 それに로 따로 보탰어요."
+          },
+          "examples": [
+            {
+              "ja": "この店は安いし、おいしいです。それに、静かです。",
+              "reading": "この みせは やすいし、おいしいです。それに、しずかです。",
+              "meaning": "이 식당은 저렴하고 맛있어요. 게다가 조용해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-03",
       "title": "～たほうがいい／～ないほうがいい — 행동을 조언하기",
-      "goal": "～たほうがいい／～ないほうがいい — 행동을 조언하기",
-      "minutes": 4,
+      "goal": "권하는 행동과 피하라고 할 행동에 서로 다른 활용을 써요.",
+      "minutes": 9,
       "blocks": [
         {
           "type": "table",
@@ -298,14 +388,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-03-08"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "熱があるなら、今日は休んだほうがいいです。",
+              "reading": "ねつが あるなら、きょうは やすんだ ほうが いいです。",
+              "meaning": "열이 있다면 오늘은 쉬는 편이 좋아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "권하는 행동 休む를 休んだ로 바꿔 ほうがいい와 이어요. 이 た형은 언제 쉬었는지가 아니라 조언의 모양이에요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘오늘은 무리하지 않는 편이 좋아요’를 말해 보세요.",
+            "explanation": "피하라고 하는 행동은 しない처럼 ない형을 그대로 ほうがいい 앞에 놓아요."
+          },
+          "examples": [
+            {
+              "ja": "今日は無理をしないほうがいいです。",
+              "reading": "きょうは むりを しない ほうが いいです。",
+              "meaning": "오늘은 무리하지 않는 편이 좋아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-04",
       "title": "～たらどうですか／～てみたらどうですか — 선택과 시도를 제안하기",
-      "goal": "～たらどうですか／～てみたらどうですか — 선택과 시도를 제안하기",
-      "minutes": 4,
+      "goal": "바로 하라고 권하기보다 한 번 시도해 보라고 제안해요.",
+      "minutes": 9,
       "blocks": [
         {
           "type": "text",
@@ -393,14 +528,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-04-05"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "初めてなら、この短い本を読んでみたらどうですか。",
+              "reading": "はじめてなら、この みじかい ほんを よんで みたら どうですか。",
+              "meaning": "처음이라면 이 짧은 책을 읽어 보면 어때요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "読んでみる는 읽어 보며 어떤지 확인하는 일이에요. みたらどうですか로 바꾸면 그 선택을 상대에게 열어 둬요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘이 신발을 신어 보면 어때요?’를 말해 보세요.",
+            "explanation": "신는 동사 履く의 て형 履いて 뒤에 みたらどうですか를 붙여요."
+          },
+          "examples": [
+            {
+              "ja": "この靴を履いてみたらどうですか。",
+              "reading": "この くつを はいて みたら どうですか。",
+              "meaning": "이 신발을 신어 보면 어때요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-05",
       "title": "～ので — 이유를 다음 행동·의견에 연결하기",
-      "goal": "～ので — 이유를 다음 행동·의견에 연결하기",
-      "minutes": 4,
+      "goal": "ので 앞에 이유를 놓고 다음 행동이나 결정을 말해요.",
+      "minutes": 9,
       "blocks": [
         {
           "type": "table",
@@ -509,14 +689,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-05-08"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "明日は休みなので、今夜はゆっくりできます。",
+              "reading": "あしたは やすみなので、こんやは ゆっくり できます。",
+              "meaning": "내일은 쉬는 날이라서 오늘 밤은 여유롭게 보낼 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "休み는 명사라 なので로 이어져요. 뒤에는 휴일이라는 사실 때문에 가능해진 행동이 나와요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘이 방은 조용해서 여기에서 공부할게요’를 말해 보세요.",
+            "explanation": "静か도 この部屋は静かだ처럼 말할 수 있는 な형용사이므로 なので를 붙여요."
+          },
+          "examples": [
+            {
+              "ja": "この部屋は静かなので、ここで勉強します。",
+              "reading": "この へやは しずかなので、ここで べんきょう します。",
+              "meaning": "이 방은 조용해서 여기서 공부할게요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-06",
       "title": "～と思う — 생각·예상과 이미 일어난 일에 대한 판단",
-      "goal": "～と思う — 생각·예상과 이미 일어난 일에 대한 판단",
-      "minutes": 4,
+      "goal": "앞으로 일어날 일과 이미 일어난 일에 대한 판단을 구별해요.",
+      "minutes": 9,
       "blocks": [
         {
           "type": "text",
@@ -631,14 +856,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-06-08"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "田中さんはもう帰ったと思います。",
+              "reading": "たなかさんは もう かえったと おもいます。",
+              "meaning": "다나카 씨는 이미 돌아간 것 같아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "말하는 지금의 생각은 思います예요. 그 생각의 내용이 과거이므로 帰った를 と 앞에 놓아요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘다나카 씨가 내일 올 것 같아요’를 말해 보세요.",
+            "explanation": "생각하는 때는 지금이지만, 생각 속 행동은 내일이에요. 来る를 と 앞에 놓아요."
+          },
+          "examples": [
+            {
+              "ja": "田中さんは明日来ると思います。",
+              "reading": "たなかさんは あした くると おもいます。",
+              "meaning": "다나카 씨가 내일 올 것 같아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-07",
       "title": "수업 대화 전체를 실제로 나누어 읽기",
-      "goal": "수업 대화 전체를 실제로 나누어 읽기",
-      "minutes": 7,
+      "goal": "대화를 읽으며 상황 설명에서 제안으로 넘어가는 지점을 찾아요.",
+      "minutes": 12,
       "blocks": [
         {
           "type": "text",
@@ -679,14 +949,66 @@
           ],
           "provenance": "supplement",
           "id": "lesson-07-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "駅の近くで勉強したいんですが、どこがいいですか。",
+              "reading": "えきの ちかくで べんきょう したいんですが、どこが いいですか。",
+              "meaning": "역 근처에서 공부하고 싶은데 어디가 좋아요?",
+              "role": "question"
+            },
+            {
+              "ja": "近くの図書館は静かなので、行ってみたらどうですか。",
+              "reading": "ちかくの としょかんは しずかなので、いって みたら どうですか。",
+              "meaning": "근처 도서관이 조용하니 가 보면 어때요?",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "질문은 필요한 조건을 밝히고 장소를 물어요. 답변은 도서관을 고른 이유를 먼저 주고 마지막에 가 보라고 제안해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘근처 카페는 자리가 넓으니 가 보면 어때요?’라고 다른 장소를 제안해 보세요.",
+            "explanation": "広い는 い형용사라 ので 앞에 그대로 둬요. 제안 부분 行ってみたらどうですか는 유지해요."
+          },
+          "examples": [
+            {
+              "ja": "近くのカフェは席が広いので、行ってみたらどうですか。",
+              "reading": "ちかくの カフェは せきが ひろいので、いって みたら どうですか。",
+              "meaning": "근처 카페는 자리가 넓으니 가 보면 어때요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-08",
       "title": "오늘 표시한 활용을 한 번에 복습하기",
-      "goal": "오늘 표시한 활용을 한 번에 복습하기",
-      "minutes": 5,
+      "goal": "같은 동사도 조언·생각에 따라 앞의 활용을 바꿔 봐요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "table",
@@ -865,14 +1187,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-08-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "今日は早く帰ったほうがいいと思います。",
+              "reading": "きょうは はやく かえった ほうが いいと おもいます。",
+              "meaning": "오늘은 일찍 돌아가는 편이 좋다고 생각해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "帰った를 ほうがいい와 묶어 조언을 만들었어요. 그 묶음 전체에 と思います를 붙여 조언을 내 생각으로 표현했어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘오늘은 무리하지 않는 편이 좋다고 생각해요’를 만들어 보세요.",
+            "explanation": "피하라는 조언은 しないほうがいい예요. と思います는 그 뒤에 붙어요."
+          },
+          "examples": [
+            {
+              "ja": "今日は無理をしないほうがいいと思います。",
+              "reading": "きょうは むりを しない ほうが いいと おもいます。",
+              "meaning": "오늘은 무리하지 않는 편이 좋다고 생각해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-08-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-09",
       "title": "추가 응용 — 내 답변을 만들어 보기",
-      "goal": "추가 응용 — 내 답변을 만들어 보기",
-      "minutes": 3,
+      "goal": "상대가 말한 사정을 반영해 구체적인 다음 행동을 권해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -891,14 +1258,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-09-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "外は雨なので、今日は家で映画を見たらどうですか。",
+              "reading": "そとは あめなので、きょうは いえで えいがを みたら どうですか。",
+              "meaning": "밖에 비가 오니 오늘은 집에서 영화 보는 게 어때요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-09-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "비가 온다는 사정이 집에서 할 일을 제안하는 까닭이에요. 장소와 행동을 함께 넣으면 상대가 무엇을 하면 좋을지 알기 쉬워요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-09-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "상대가 피곤하다는 사정을 듣고 쉬어 보라고 제안하려면?",
+            "options": [
+              "少し休んでみたらどうですか。",
+              "少し休んでしまいました。"
+            ],
+            "answer": 0,
+            "explanation": "첫 문장은 잠깐 쉬는 것을 선택지로 열어 줘요. 두 번째 문장은 내가 이미 조금 쉬었다는 말이에요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-09-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "날씨가 좋다는 이유로 근처 공원을 걸어 보자고 제안해 보세요.",
+            "explanation": "いいので로 사정을 꺼내고 歩いてみたらどうですか로 구체적인 시도를 제안했어요."
+          },
+          "examples": [
+            {
+              "ja": "天気がいいので、近くの公園を歩いてみたらどうですか。",
+              "reading": "てんきが いいので、ちかくの こうえんを あるいて みたら どうですか。",
+              "meaning": "날씨가 좋으니 가까운 공원을 걸어 보면 어때요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-09-applied-practice"
         }
       ]
     },
     {
       "id": "practice",
       "title": "이해 확인과 말하기",
-      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
-      "minutes": 3,
+      "goal": "같은 상황을 보고 이유와 조언을 자연스럽게 이어요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "reflection",
@@ -977,6 +1407,51 @@
           ],
           "provenance": "supplement",
           "id": "practice-06"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "明日は朝が早いので、今日は早く寝たほうがいいです。",
+              "reading": "あしたは あさが はやいので、きょうは はやく ねた ほうが いいです。",
+              "meaning": "내일 아침 일찍 일정이 있으니 오늘 일찍 자는 편이 좋아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "ので 앞이 근거, 寝たほうがいい가 제안한 행동이에요. 내일 사정 때문에 오늘 행동을 권하는 관계예요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘내일 시험이라 오늘은 밤늦게까지 놀지 않는 편이 좋다고 생각해요’를 말해 보세요.",
+            "explanation": "명사 試験에는 なので, 피할 행동에는 遊ばないほうがいい, 내 판단에는 と思います를 썼어요."
+          },
+          "examples": [
+            {
+              "ja": "明日は試験なので、今日は夜遅くまで遊ばないほうがいいと思います。",
+              "reading": "あしたは しけんなので、きょうは よる おそくまで あそばない ほうが いいと おもいます。",
+              "meaning": "내일 시험이라 오늘 밤늦게까지 놀지 않는 편이 좋다고 생각해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-practice"
         }
       ]
     }
@@ -1049,6 +1524,10 @@
     {
       "id": "S155",
       "label": "복습 조언 p18"
+    },
+    {
+      "id": "applied-practice-20261204",
+      "label": "2026-12-04 학습용 보충 예문 및 연습"
     }
   ],
   "glossary": [
@@ -1739,6 +2218,23 @@
         "lesson-04"
       ],
       "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "applied-practice-20261204",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "lesson-08",
+        "lesson-09",
+        "practice"
+      ],
+      "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
     }
   ]
 }

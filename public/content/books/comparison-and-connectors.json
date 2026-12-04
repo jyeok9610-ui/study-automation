@@ -1,12 +1,12 @@
 {
   "id": "comparison-and-connectors",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "subject": "japanese",
   "section": "일본어 4권",
   "title": "비교하고 이유를 이어 말해요",
   "subtitle": "비교·빈도·접속사",
   "level": "입문",
-  "minutes": 22,
+  "minutes": 63,
   "coverColor": "#446582",
   "summary": "비교 기준과 결론을 찾고 빈도와 앞뒤 문장의 관계를 말해요.",
   "objectives": [
@@ -19,8 +19,8 @@
     {
       "id": "lesson-01",
       "title": "비교에서는 기준과 결론을 나누어 본다",
-      "goal": "비교 기준과 결론을 찾고 빈도와 앞뒤 문장의 관계를 말해요.",
-      "minutes": 3,
+      "goal": "비교의 기준을 より로 표시하고 어느 쪽이 더 큰지 말해요.",
+      "minutes": 8,
       "blocks": [
         {
           "title": "전철과 버스, 어느 쪽이 더 빨라요?",
@@ -62,14 +62,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-01-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "このかばんはあのかばんより大きいです。",
+              "reading": "この かばんは あの かばんより おおきいです。",
+              "meaning": "이 가방은 저 가방보다 커요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "비교할 대상을 먼저 말하고, 기준이 되는 저 가방 뒤에 より를 붙여요. 大きい인 것은 이 가방이에요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘이 방은 저 방보다 조용해요’를 말해 보세요.",
+            "explanation": "비교 기준인 あの部屋 뒤에 より를 놓으면 돼요."
+          },
+          "examples": [
+            {
+              "ja": "この部屋はあの部屋より静かです。",
+              "reading": "この へやは あの へやより しずかです。",
+              "meaning": "이 방은 저 방보다 조용해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-02",
       "title": "두 개 비교·최고·둘 다를 구별하기",
-      "goal": "두 개 비교·최고·둘 다를 구별하기",
-      "minutes": 3,
+      "goal": "둘 중 하나를 고를 때와 여럿 중 최고를 고를 때를 구별해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "table",
@@ -114,14 +159,84 @@
           ],
           "provenance": "supplement",
           "id": "lesson-02-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "電車とバスと、どちらが速いですか。",
+              "reading": "でんしゃと バスと、どちらが はやいですか。",
+              "meaning": "전철과 버스 중 어느 쪽이 더 빨라요?",
+              "role": "question"
+            },
+            {
+              "ja": "電車のほうが速いです。",
+              "reading": "でんしゃの ほうが はやいです。",
+              "meaning": "전철 쪽이 더 빨라요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "둘이 후보라면 どちら로 묻고, 선택한 쪽 뒤에 のほうが를 붙여 답할 수 있어요. 셋 이상이라면 범위를 먼저 밝히고 いちばん을 써요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "둘밖에 없다고 했을 때 질문에 쓸 말은?",
+            "options": [
+              "どちら",
+              "だれ"
+            ],
+            "answer": 0,
+            "explanation": "전철과 버스처럼 두 가지를 비교하면 どちら예요. だれ는 사람의 신원을 물어요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "세 가방 중 어느 것이 가장 가벼운지 물어보세요.",
+            "explanation": "この三つのかばんの中で가 비교 범위이고, どれ가 아직 모르는 대상을 물어요."
+          },
+          "examples": [
+            {
+              "ja": "この三つのかばんの中で、どれがいちばん軽いですか。",
+              "reading": "この みっつの かばんの なかで、どれが いちばん かるいですか。",
+              "meaning": "이 가방 세 개 중 어느 것이 가장 가벼워요?"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-03",
       "title": "비슷한 형용사의 뜻을 상황에 맞춘다",
-      "goal": "비슷한 형용사의 뜻을 상황에 맞춘다",
-      "minutes": 3,
+      "goal": "‘이르다’와 ‘빠르다’를 상황에 맞는 한자로 써요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -140,14 +255,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-03-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "早い時間の電車に乗ります。この電車はとても速いです。",
+              "reading": "はやい じかんの でんしゃに のります。この でんしゃは とても はやいです。",
+              "meaning": "이른 시간의 전철을 타요. 이 전철은 매우 빨라요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "두 단어 모두 はやい로 읽어요. 이른 시각을 가리킬 때는 早い, 전철의 이동 속도를 가리킬 때는 速い를 써요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "수프가 뜨거울 때 어떤 한자를 써요?",
+            "options": [
+              "暑い",
+              "熱い"
+            ],
+            "answer": 1,
+            "explanation": "수프처럼 손에 닿는 물체와 음식의 온도에는 熱い를 써요. 暑い는 날씨나 공기가 더울 때 써요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘이 버스는 속도가 빨라요’에서 알맞은 한자를 골라 말해 보세요.",
+            "explanation": "버스의 출발 시각이 아닌 이동 속도를 말하므로 速い를 골라요."
+          },
+          "examples": [
+            {
+              "ja": "このバスは速いです。",
+              "reading": "この バスは はやいです。",
+              "meaning": "이 버스는 빨라요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-04",
       "title": "빈도 부사는 얼마나 자주인지 설명한다",
-      "goal": "빈도 부사는 얼마나 자주인지 설명한다",
-      "minutes": 3,
+      "goal": "빈도 부사와 문장 끝의 긍정·부정을 함께 골라요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "table",
@@ -231,14 +409,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-04-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "朝はよくお茶を飲みますが、夜はあまり飲みません。",
+              "reading": "あさは よく おちゃを のみますが、よるは あまり のみません。",
+              "meaning": "아침에는 차를 자주 마시지만 밤에는 별로 마시지 않아요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "よく는 자주 한다는 말로 쓰였어요. ‘별로’라는 뜻의 あまり 뒤에서는 마시지 않는다는 부정형을 써요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘일요일에는 가끔 요리해요’를 말해 보세요.",
+            "explanation": "ときどき는 가끔 하는 일을 말하므로 뒤에 긍정형 します를 썼어요."
+          },
+          "examples": [
+            {
+              "ja": "日曜日はときどき料理をします。",
+              "reading": "にちようびは ときどき りょうりを します。",
+              "meaning": "일요일에는 가끔 요리해요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-05",
       "title": "접속사를 선택하면 생각의 관계가 달라진다",
-      "goal": "접속사를 선택하면 생각의 관계가 달라진다",
-      "minutes": 4,
+      "goal": "그래서와 하지만 중 문장의 관계에 맞는 접속사를 골라요.",
+      "minutes": 9,
       "blocks": [
         {
           "type": "example",
@@ -356,14 +579,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-05-07"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "今日は雨です。だから、家で昼ご飯を食べます。",
+              "reading": "きょうは あめです。だから、いえで ひるごはんを たべます。",
+              "meaning": "오늘은 비가 와요. 그래서 집에서 점심을 먹어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "비가 오는 일이 집에서 먹기로 한 이유예요. 앞에서 이유를 말하고 뒤에서 그에 따른 결정을 말하면 だから를 쓸 수 있어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘오늘은 비가 와요. 하지만 산책을 할 거예요’를 연결해 보세요.",
+            "explanation": "보통 비가 오면 산책을 피하리라 기대해요. 그 기대와 다른 결정을 말하므로 でも가 어울려요."
+          },
+          "examples": [
+            {
+              "ja": "今日は雨です。でも、散歩します。",
+              "reading": "きょうは あめです。でも、さんぽします。",
+              "meaning": "오늘은 비가 와요. 하지만 산책을 할 거예요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-06",
       "title": "비교 답을 길게 만드는 법 — 보충 예문",
-      "goal": "비교 답을 길게 만드는 법 — 보충 예문",
-      "minutes": 3,
+      "goal": "비교 결론 뒤에 이유를 한 문장 더 붙여요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -382,14 +650,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-06-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "バスより電車のほうが便利です。駅が家の近くにありますから。",
+              "reading": "バスより でんしゃの ほうが べんりです。えきが いえの ちかくに ありますから。",
+              "meaning": "버스보다 전철이 편리해요. 역이 집 가까이에 있거든요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "첫 문장으로 결론을 먼저 알려 줘요. 상대가 궁금해할 이유는 다음 문장에서 から로 덧붙일 수 있어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "두 가방 중 이쪽이 가볍다고 먼저 결론을 내려면?",
+            "options": [
+              "このかばんのほうが軽いです。",
+              "このかばんの重さはどうですか。"
+            ],
+            "answer": 0,
+            "explanation": "첫 문장은 이쪽이 더 가볍다는 비교 결론이에요. 두 번째 문장은 이 가방의 무게가 어떤지 물어요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘주스보다 물이 더 좋아요. 달지 않거든요’라고 답해 보세요.",
+            "explanation": "ジュース를 기준으로 水를 골랐어요. 甘くないですから의 대상은 앞에서 고른 물이에요."
+          },
+          "examples": [
+            {
+              "ja": "ジュースより水のほうが好きです。甘くないですから。",
+              "reading": "ジュースより みずの ほうが すきです。あまくないですから。",
+              "meaning": "주스보다 물이 더 좋아요. 달지 않거든요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-practice"
         }
       ]
     },
     {
       "id": "practice",
       "title": "이해 확인과 말하기",
-      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
-      "minutes": 3,
+      "goal": "여러 후보를 비교해 선택하고 이유까지 붙여 말해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "reflection",
@@ -429,6 +760,58 @@
           ],
           "provenance": "supplement",
           "id": "practice-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "この三つの店の中で、どの店がいちばん好きですか。",
+              "reading": "この みっつの みせの なかで、どの みせが いちばん すきですか。",
+              "meaning": "이 가게 세 곳 중 어느 가게를 가장 좋아해요?",
+              "role": "question"
+            },
+            {
+              "ja": "駅の近くの店がいちばん好きです。よく行きます。",
+              "reading": "えきの ちかくの みせが いちばん すきです。よく いきます。",
+              "meaning": "역 근처 가게를 가장 좋아해요. 자주 가요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "どの店에 답할 때는 어떤 가게인지부터 밝혀 주세요. 자주 간다는 말까지 덧붙이면 취향이 더 구체적으로 드러나요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘세 가방 중 이게 가장 좋아요. 가볍거든요’라고 답해 보세요.",
+            "explanation": "범위를 この三つの中では로 잡고, 고른 물건과 이유를 차례로 말했어요."
+          },
+          "examples": [
+            {
+              "ja": "この三つの中では、これがいちばん好きです。軽いですから。",
+              "reading": "この みっつの なかでは、これが いちばん すきです。かるいですから。",
+              "meaning": "이 셋 중에서는 이게 가장 좋아요. 가볍거든요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-practice"
         }
       ]
     }
@@ -477,6 +860,10 @@
     {
       "id": "S040",
       "label": "빈도 부사·접속사 p33"
+    },
+    {
+      "id": "applied-practice-20261204",
+      "label": "2026-12-04 학습용 보충 예문 및 연습"
     }
   ],
   "glossary": [
@@ -876,6 +1263,20 @@
         "lesson-05"
       ],
       "reason": "학습 설명·예문에서 사용"
+    },
+    {
+      "sourceId": "applied-practice-20261204",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "practice"
+      ],
+      "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
     }
   ]
 }

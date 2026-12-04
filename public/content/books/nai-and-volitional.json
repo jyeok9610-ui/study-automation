@@ -1,12 +1,12 @@
 {
   "id": "nai-and-volitional",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "subject": "japanese",
   "section": "일본어 10권",
   "title": "하려는 일과 계획을 말해요",
   "subtitle": "의지형·계획·とき",
   "level": "입문",
-  "minutes": 24,
+  "minutes": 74,
   "coverColor": "#466A5B",
   "summary": "지금 하려는 일, 생각 중인 계획, 어떤 일이 벌어진 때를 말해요.",
   "objectives": [
@@ -19,8 +19,8 @@
     {
       "id": "lesson-01",
       "title": "의지형은 무엇을 하겠다는 마음을 만든다",
-      "goal": "지금 하려는 일, 생각 중인 계획, 어떤 일이 벌어진 때를 말해요.",
-      "minutes": 3,
+      "goal": "동사 그룹에 맞게 의지형을 만들고 함께 하자고 말해요.",
+      "minutes": 8,
       "blocks": [
         {
           "title": "다음 주에 어디에 갈 생각이에요?",
@@ -97,14 +97,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-01-04"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "もう遅いから、帰ろう。",
+              "reading": "もう おそいから、かえろう。",
+              "meaning": "이제 늦었으니 돌아가자."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "1그룹 帰る의 끝 る를 ろ로 바꾼 뒤 う를 붙여요. 가까운 사람에게 함께 하자고 말하거나 혼자 결심할 때 써요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "2그룹 食べる를 바꿔 ‘같이 먹자’고 말해 보세요.",
+            "explanation": "食べる의 る 자리에 よう를 넣으면 돼요. 一緒に가 상대와 함께 한다는 단서예요."
+          },
+          "examples": [
+            {
+              "ja": "一緒に食べよう。",
+              "reading": "いっしょに たべよう。",
+              "meaning": "같이 먹자."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-01-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-02",
       "title": "とする와 と思う는 같은 계획이 아니다",
-      "goal": "とする와 と思う는 같은 계획이 아니다",
-      "minutes": 3,
+      "goal": "‘하려고 했다’에서 행동을 시도한 상황과 마음먹은 상황을 구별해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "example",
@@ -177,14 +222,59 @@
           ],
           "provenance": "supplement",
           "id": "lesson-02-06"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "電話をかけようとしたとき、友達が来ました。",
+              "reading": "でんわを かけようと した とき、ともだちが きました。",
+              "meaning": "전화를 걸려고 하던 때에 친구가 왔어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "かけようとした는 이미 걸었다는 뜻까지 포함하지 않아요. 친구가 온 순간 전화를 걸 행동에 막 들어가려던 상황이에요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘나가려고 했을 때 비가 오기 시작했어요’를 말해 보세요.",
+            "explanation": "出かけようとした로 막 하려던 행동을 잡고, 그때 실제로 일어난 일을 뒤에 놓아요."
+          },
+          "examples": [
+            {
+              "ja": "出かけようとしたとき、雨が降り始めました。",
+              "reading": "でかけようと した とき、あめが ふりはじめました。",
+              "meaning": "외출하려던 때에 비가 내리기 시작했어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-02-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-03",
       "title": "つもり·予定·의지형＋と思う를 구별하기",
-      "goal": "つもり·予定·의지형＋と思う를 구별하기",
-      "minutes": 3,
+      "goal": "정해진 일정과 개인의 결심에 맞춰 予定와 つもり를 골라요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "table",
@@ -228,14 +318,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-03-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "来週、会議に出る予定です。",
+              "reading": "らいしゅう、かいぎに でる よていです。",
+              "meaning": "다음 주에 회의에 참석할 예정이에요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "予定는 일정표에 잡힌 일처럼 계획되어 있는 내용을 말할 때 잘 맞아요. 出る는 앞으로 할 일이므로 사전형으로 넣어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘이번에는 참가하지 않을 생각이에요’에 알맞은 것은?",
+            "options": [
+              "今回は参加しないつもりです。",
+              "今回は参加するつもりです。"
+            ],
+            "answer": 0,
+            "explanation": "부정인 参加しない를 つもり 앞에 그대로 놓아요. 参加するつもり는 참가할 생각이라는 뜻이에요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘올해는 차를 사지 않을 생각이에요’를 결정한 마음으로 표현해 보세요.",
+            "explanation": "안 하겠다는 생각이므로 買わない를 그대로 つもり 앞에 두어요."
+          },
+          "examples": [
+            {
+              "ja": "今年は車を買わないつもりです。",
+              "reading": "ことしは くるまを かわない つもりです。",
+              "meaning": "올해는 차를 사지 않을 생각이에요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-03-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-04",
       "title": "발견한 사실을 こと로 묶는다",
-      "goal": "발견한 사실을 こと로 묶는다",
-      "minutes": 3,
+      "goal": "알게 된 사실을 こと로 묶고 무엇을 발견했는지 설명해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -254,14 +407,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-04-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "次の電車が遅れていることが分かりました。",
+              "reading": "つぎの でんしゃが おくれて いる ことが わかりました。",
+              "meaning": "다음 열차가 지연되고 있다는 걸 알았어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "次の電車が遅れている가 알게 된 사실 전부예요. 그 뒤에 こと를 붙이면 그 사실을 分かりました와 연결할 수 있어요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "電車が遅れていることが分かりました에서 알게 된 사실은?",
+            "options": [
+              "전철을 기다리고 있었다는 사실",
+              "전철이 늦고 있다는 사실"
+            ],
+            "answer": 1,
+            "explanation": "こと 앞 전체가 알게 된 사실이에요. 遅れている는 늦어진 상태를 뜻해요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘가게가 오늘 쉰다는 걸 알았어요’를 こと로 묶어 보세요.",
+            "explanation": "休みだ까지가 알게 된 내용이고、ということ가 그 내용을 한 덩어리로 받아 줘요."
+          },
+          "examples": [
+            {
+              "ja": "店が今日は休みだということが分かりました。",
+              "reading": "みせが きょうは やすみだと いう ことが わかりました。",
+              "meaning": "가게가 오늘 쉰다는 걸 알았어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-04-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-05",
       "title": "とき 앞의 형태는 사건의 관계를 보여 준다",
-      "goal": "とき 앞의 형태는 사건의 관계를 보여 준다",
-      "minutes": 3,
+      "goal": "とき 앞의 형태로 사건을 기준 행동의 앞뒤에 놓아요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "table",
@@ -311,14 +527,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-05-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "日本に行くとき、空港で両替しました。",
+              "reading": "にほんに いく とき、くうこうで りょうがえ しました。",
+              "meaning": "일본에 갈 때 공항에서 환전했어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "行くとき는 일본으로 가는 과정에서 출발 무렵을 말할 수 있어요. 行ったとき라고 하면 다녀온 그때를 떠올리며 말하게 돼요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "집에 도착한 뒤 쉬었다면 어느 시작이 잘 맞나요?",
+            "options": [
+              "家に帰ったとき",
+              "家に帰るとき"
+            ],
+            "answer": 0,
+            "explanation": "이미 집에 돌아온 때를 기준으로 잡았으므로 帰ったとき를 고를 수 있어요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "일본에 도착한 뒤 기념품을 샀다면 ‘일본에 갔을 때’를 어떻게 말할까요?",
+            "explanation": "이미 일본에 간 때가 기준이므로 行ったときを 골랐어요. 산 일은 買いました로 말해요."
+          },
+          "examples": [
+            {
+              "ja": "日本に行ったとき、お土産を買いました。",
+              "reading": "にほんに いった とき、おみやげを かいました。",
+              "meaning": "일본에 갔을 때 기념품을 샀어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-05-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-06",
       "title": "외식 답변에 이미 배운 개념을 적용하기",
-      "goal": "외식 답변에 이미 배운 개념을 적용하기",
-      "minutes": 3,
+      "goal": "외식할 계획을 말하고 식당을 선택한 이유를 붙여요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -337,14 +616,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-06-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "今日は外で食べようと思います。家に食べる物がないからです。",
+              "reading": "きょうは そとで たべようと おもいます。いえに たべる ものが ないからです。",
+              "meaning": "오늘은 밖에서 먹으려고 해요. 집에 먹을 것이 없기 때문이에요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "食べようと思います는 지금 하려는 생각을 알려 줘요. 다음 문장이 외식을 고른 이유예요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "‘먹으려고 해요’라는 지금의 의도를 말한 것은?",
+            "options": [
+              "食べようとしました。",
+              "食べようと思います。"
+            ],
+            "answer": 1,
+            "explanation": "食べようと思います는 내 의도예요. 食べようとしました는 이미 시도했거나 막 시작하려고 했던 일을 돌아봐요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘오늘은 집에서 먹으려고 해요. 비가 오기 때문이에요’를 말해 보세요.",
+            "explanation": "食べようと思います의 골격은 그대로 두고 장소를 家で로 바꿔요. 이유는 별도 문장으로 붙였어요."
+          },
+          "examples": [
+            {
+              "ja": "今日は家で食べようと思います。雨が降っているからです。",
+              "reading": "きょうは いえで たべようと おもいます。あめが ふって いる からです。",
+              "meaning": "오늘은 집에서 먹으려고 해요. 비가 오기 때문이에요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-06-applied-practice"
         }
       ]
     },
     {
       "id": "lesson-07",
       "title": "착각을 설명할 때 원래 사실과 인물 생각을 나눈다",
-      "goal": "착각을 설명할 때 원래 사실과 인물 생각을 나눈다",
-      "minutes": 3,
+      "goal": "사람이 처음에 생각한 것과 뒤에 알게 된 사실을 따로 말해요.",
+      "minutes": 10,
       "blocks": [
         {
           "type": "text",
@@ -363,14 +705,77 @@
           ],
           "provenance": "supplement",
           "id": "lesson-07-02"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "今日は火曜日だと思っていました。でも、月曜日でした。",
+              "reading": "きょうは かようびだと おもって いました。でも、げつようびでした。",
+              "meaning": "오늘이 화요일인 줄 알았어요. 그런데 월요일이었어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "火曜日だ라고 믿었던 사람은 말하는 사람이에요. 뒤 문장이 그 생각을 고쳐 주는 실제 요일이에요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-explain"
+        },
+        {
+          "type": "question",
+          "title": "두 표현 중 골라 봐요",
+          "question": {
+            "prompt": "開いていると思っていました。でも、閉まっていました에서 실제 상태는?",
+            "options": [
+              "가게가 닫혀 있었다.",
+              "가게가 열려 있었다."
+            ],
+            "answer": 0,
+            "explanation": "열려 있다는 것은 이전 생각에 포함돼요. でも 뒤에 관찰한 실제 상태가 나와요."
+          },
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-check"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘가게가 열려 있는 줄 알았어요. 그런데 닫혀 있었어요’를 말해 보세요.",
+            "explanation": "열려 있다는 이전 생각은 と思っていました에, 실제로 본 상태는 閉まっていました에 담겨요."
+          },
+          "examples": [
+            {
+              "ja": "店は開いていると思っていました。でも、閉まっていました。",
+              "reading": "みせは あいて いると おもって いました。でも、しまって いました。",
+              "meaning": "가게가 열려 있는 줄 알았어요. 그런데 닫혀 있었어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "lesson-07-applied-practice"
         }
       ]
     },
     {
       "id": "practice",
       "title": "이해 확인과 말하기",
-      "goal": "읽은 문형을 떠올려 보고 해설에서 문장 구조를 확인해요.",
-      "minutes": 3,
+      "goal": "하려던 일과 실제로 일어난 일을 시간순으로 설명해요.",
+      "minutes": 8,
       "blocks": [
         {
           "type": "reflection",
@@ -410,6 +815,51 @@
           ],
           "provenance": "supplement",
           "id": "practice-03"
+        },
+        {
+          "type": "example",
+          "title": "상황 속 예문",
+          "examples": [
+            {
+              "ja": "走ろうとしたとき、雨が降ってきました。",
+              "reading": "はしろうと した とき、あめが ふって きました。",
+              "meaning": "달리려던 때에 비가 내리기 시작했어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-example"
+        },
+        {
+          "type": "text",
+          "text": "走ろうとした는 달리겠다는 움직임, 雨が降ってきました는 실제 상황 변화예요. とき가 두 일이 만난 순간을 표시해요.",
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-explain"
+        },
+        {
+          "type": "reflection",
+          "title": "새 상황에서 말해 봐요",
+          "reflection": {
+            "prompt": "‘문을 열려고 했을 때 전화가 왔어요’를 말해 보세요.",
+            "explanation": "開けようとした에선 문을 실제로 열었는지 알 수 없어요. 뒤 절은 그때 벌어진 사실이에요."
+          },
+          "examples": [
+            {
+              "ja": "ドアを開けようとしたとき、電話がかかってきました。",
+              "reading": "ドアを あけようと した とき、でんわが かかって きました。",
+              "meaning": "문을 열려던 때에 전화가 왔어요."
+            }
+          ],
+          "sourceIds": [
+            "applied-practice-20261204"
+          ],
+          "provenance": "supplement",
+          "id": "practice-applied-practice"
         }
       ]
     }
@@ -458,6 +908,10 @@
     {
       "id": "S100",
       "label": "SJPT 7부 4컷 묘사 p59"
+    },
+    {
+      "id": "applied-practice-20261204",
+      "label": "2026-12-04 학습용 보충 예문 및 연습"
     }
   ],
   "glossary": [
@@ -864,6 +1318,21 @@
       "status": "reference",
       "pageIds": [],
       "reason": "기존 학습 노트가 연결하는 수업 자료"
+    },
+    {
+      "sourceId": "applied-practice-20261204",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
     }
   ]
 }

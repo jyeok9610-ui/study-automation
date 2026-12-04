@@ -1,5 +1,29 @@
 import { test, expect } from '@playwright/test';
 
+test('등록되지 않은 단어의 한자도 본문에서 뜻을 보여준다',async({page})=>{
+ await page.goto('/#/books/verbs-and-routines/pages/lesson-02');
+ const character=page.getByRole('button',{name:'死 한자 풀이',exact:true}).first();
+ await character.click();
+ const popup=page.getByRole('dialog',{name:'死',exact:true});
+ await expect(popup.locator('.word-meaning')).toHaveText('죽을 사');
+ await expect(popup.locator('.word-reading')).toHaveCount(0);
+ await page.keyboard.press('Escape');
+ await expect(character).toBeFocused();
+});
+
+test('보강 장에서 질문·답변과 모델 답안의 읽기·뜻을 따로 보여준다',async({page})=>{
+ await page.goto('/#/books/comparison-and-connectors/pages/lesson-02');
+ const example=page.locator('#lesson-02-applied-example');
+ await expect(example.locator('.example-role')).toHaveText(['질문 :','답변 :']);
+ const practice=page.locator('#lesson-02-applied-practice');
+ const reading=practice.locator('.reading');
+ await expect(reading).toBeHidden();
+ await practice.getByText('해설과 검토 기준 보기').click();
+ await expect(practice.locator('.japanese')).toHaveText('この三つのかばんの中で、どれがいちばん軽いですか。');
+ await expect(reading).toHaveText('この みっつの かばんの なかで、どれが いちばん かるいですか。');
+ await expect(practice.locator('.meaning')).toHaveText('이 가방 세 개 중 어느 것이 가장 가벼워요?');
+});
+
 test('단어 팝업은 단어 전체와 한자 풀이를 보여주며 답을 바꾸지 않는다',async({page})=>{
  await page.goto('/#/books/first-sentences/pages/nominal');await expect(page.locator('.page-header')).toBeVisible();
  const question=page.locator('.question').first();await question.locator('.question-options button').first().click();
