@@ -40,6 +40,21 @@
       "description": "당연한 생각을 살펴보고, 내 답의 이유를 찾아갑니다.",
       "color": "#6B6487",
       "motif": "思"
+    },
+    {
+      "id": "stocks",
+      "title": "주식",
+      "subtitle": "흔들림을 견딜 기준",
+      "description": "나스닥과 비트코인의 과거 사이클에서 매수 판단과 손실 한도를 배웁니다.",
+      "color": "#50419b",
+      "motif": "株",
+      "materials": [
+        {
+          "title": "시장 사이클 연구실",
+          "description": "주요 고점과 저점 11개를 비교하고, 내 보유 비중과 허용 손실에 맞춰 시나리오를 시험합니다.",
+          "path": "tools/market-cycle-lab.html"
+        }
+      ]
     }
   ],
   "books": [

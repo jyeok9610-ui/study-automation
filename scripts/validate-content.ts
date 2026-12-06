@@ -6,6 +6,11 @@ import kanjiMeanings from '../src/content/japanese-kanji.json';
 const folder=path.resolve('public/content');const library=LibrarySchema.parse(JSON.parse(fs.readFileSync(path.join(folder,'library.json'),'utf8')));
 const books=library.books.map(summary=>{const book=validateBook(JSON.parse(fs.readFileSync(path.join(folder,'books',summary.id+'.json'),'utf8')));if(summary.pageCount!==book.pages.length||summary.version!==book.version)throw new Error('manifest 판본 불일치: '+book.id);return book;});
 validateLibraryLinks(library,books);
+for (const subject of library.subjects) for (const material of subject.materials ?? []) {
+  if (!fs.existsSync(path.resolve('public',material.path))) {
+    throw new Error('공개 학습 자료가 없습니다. ' + subject.id + ' / ' + material.path);
+  }
+}
 const meanings:Record<string,string>=kanjiMeanings;
 const missingKanji:string[]=[];
 for(const book of books.filter(book=>book.subject==='japanese'))for(const page of book.pages){

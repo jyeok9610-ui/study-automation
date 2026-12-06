@@ -7,7 +7,7 @@ const pages=['what-is-philosophy','philosophical-inquiry','socrates','contempora
 test('철학 서재에서 답과 해설을 사용하고 메모·북마크만 보관한다',async({page},testInfo)=>{
  const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));
  await page.goto('/#/library');
- await expect(page.getByText('5개의 분야, 하나의 서재')).toBeVisible();
+ await expect(page.locator('.subject-shelf')).toBeVisible();
  await page.screenshot({path:testInfo.outputPath('library.png')});
  await page.locator('.subject-book').filter({has:page.getByRole('heading',{name:'철학',exact:true})}).click();
  await page.getByRole('link',{name:/철학개론: 생각을 살펴보는 첫걸음/}).click();

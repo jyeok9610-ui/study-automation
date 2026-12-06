@@ -39,7 +39,12 @@ export const SummarySchema = BookSchema.pick({id:true,version:true,subject:true,
 export type BookSummary = z.infer<typeof SummarySchema>;
 export const LibrarySchema = z.object({
   version:z.string(),
-  subjects:z.array(z.object({id:z.string(),title:z.string(),subtitle:z.string(),description:z.string(),color:z.string(),motif:z.string()})),
+  subjects:z.array(z.object({
+    id:z.string(),title:z.string(),subtitle:z.string(),description:z.string(),color:z.string(),motif:z.string(),
+    materials:z.array(z.object({
+      title:z.string().min(1),description:z.string().min(1),path:z.string().regex(/^tools\/[a-z0-9-]+\.html$/),
+    })).optional(),
+  })),
   books:z.array(SummarySchema),
   paths:z.array(z.object({id:z.string(),title:z.string(),question:z.string(),audience:z.string(),prerequisites:z.array(z.string()),task:z.string(),steps:z.array(z.object({bookId:z.string(),pageId:z.string(),reason:z.string(),record:z.string()}))})),
   concepts:z.array(z.object({id:z.string(),label:z.string(),description:z.string(),bookId:z.string(),pageId:z.string(),related:z.array(z.string())})),
