@@ -3,7 +3,7 @@ import { X } from 'lucide-react';
 import { SpeechButton, useDeviceSpeech } from './DeviceSpeech';
 import { standaloneReading } from '../lib/speech';
 import { getWordEntries } from '../lib/word-data';
-import { getReadingGuide, characterReadings } from '../lib/word-readings';
+import { getReadingGuide, getReadingKind, characterReadings } from '../lib/word-readings';
 import kanjiMeanings from '../content/japanese-kanji.json';
 import { createWordMatcher, type GlossaryEntry, type WordPart } from '../lib/words';
 
@@ -21,9 +21,11 @@ function withCharacterHelp(part:WordPart):WordPart[]{
 export function WordDefinition({entry}:{entry:GlossaryEntry}){
  if(!entry.reading)return <p className="word-meaning">{entry.meaning}</p>;
  const guide=getReadingGuide(entry);
+ const kind=getReadingKind(entry);
  const characters=[...new Set(entry.word.match(/\p{Script=Han}/gu)||[])];
  return <><p className="word-reading" lang="ja"><ReadingAudio reading={entry.reading} wordReading={entry.reading} label={'단어 '+entry.word}/></p><p className="word-meaning">{entry.meaning}</p>
   {characters.length>0&&<section className="word-kanji"><h3>이 단어에서의 읽기와 한자 뜻</h3>{guide?.note&&<p className="word-reading-note">{guide.note}</p>}<dl>{characters.map(character=><div key={character}><dt lang="ja">{character}</dt><dd>{characterReadings(guide,character)&&<span className="word-kanji-reading" lang="ja"><ReadingAudio reading={characterReadings(guide,character)} wordReading={entry.reading} label={'한자 '+character}/></span>}<span className="word-kanji-meaning">{meanings[character]||'풀이 준비 중'}</span></dd></div>)}</dl></section>}
+  {kind&&<p className="word-note">읽기 종류 · {kind}</p>}
   {entry.note&&<p className="word-note">{entry.note}</p>}
  </>;
 }

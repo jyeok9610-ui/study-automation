@@ -1,18 +1,41 @@
 import wordReadings from '../content/japanese-word-readings.json';
+import readingKinds from '../content/japanese-reading-kinds.json';
 import type { GlossaryEntry } from './words';
 export type ReadingPart={text:string;reading:string};
 export type ReadingGuide={parts:ReadingPart[];grouped?:boolean;note?:string};
 const authored:Record<string,string[][]>=wordReadings;
-const suffixes:Record<string,string[]>={階:['かい','がい'],月:['がつ'],日:['にち'],時:['じ'],分:['ふん','ぷん'],年:['ねん'],人:['にん'],冊:['さつ'],本:['ほん','ぼん','ぽん'],匹:['ひき','びき','ぴき'],杯:['はい','ばい','ぱい']};
+const kinds:Record<string,string>=readingKinds;
+const suffixes:Record<string,string[]>={階:['かい','がい'],月:['がつ'],日:['にち'],時:['じ'],分:['ふん','ぷん'],年:['ねん'],人:['にん'],冊:['さつ'],本:['ほん','ぼん','ぽん'],匹:['ひき','びき','ぴき'],杯:['はい','ばい','ぱい'],台:['だい'],回:['かい'],枚:['まい'],円:['えん']};
+
+export function getReadingKind(entry:GlossaryEntry){
+ return kinds[entry.word];
+}
 
 export function getReadingGuide(entry:GlossaryEntry):ReadingGuide|undefined{
  if(!/\p{Script=Han}/u.test(entry.word))return;
  const primary=entry.reading.split('／')[0];
  const group=(note:string):ReadingGuide=>({parts:[{text:entry.word,reading:primary}],grouped:true,note});
  if(entry.word==='時計')return group('時計는 글자별 소리로 나누기보다 とけい라는 단어 전체로 읽어주세요.');
- if(authored[entry.word])return {parts:authored[entry.word].map(([text,reading])=>({text,reading})),note:entry.reading.includes('／')?'아래 글자별 표시는 첫 번째 읽기를 기준으로 했어요.':undefined};
- if(/^\p{Script=Han}$/u.test(entry.word))return {parts:[{text:entry.word,reading:entry.reading}]};
- const number=entry.word.match(/^(\d+)([階月日時分年人冊本匹杯])$/u);
+ const explicit=authored[entry.word];
+ if(explicit){
+  if(explicit.length===1 && /\p{Script=Han}.*\p{Script=Han}/u.test(entry.word)){
+   return group('이 표현은 '+primary+'라고 단어 전체로 읽어요. 한자별 뜻은 아래에서 확인할 수 있어요.');
+  }
+  return {parts:explicit.map(([text,reading])=>({text,reading})),note:entry.reading.includes('／')?'아래 글자별 표시는 첫 번째 읽기를 기준으로 했어요.':undefined};
+ }
+ const single=entry.word.match(/^([\p{Script=Hiragana}\p{Script=Katakana}ー]*)(\p{Script=Han})([\p{Script=Hiragana}\p{Script=Katakana}ー]*)$/u);
+ if(single){
+  const [,prefix,character,suffix]=single;
+  // Kana already written in the word anchors the only kanji's pronunciation.
+  if(primary.startsWith(prefix)&&primary.endsWith(suffix)&&primary.length>prefix.length+suffix.length){
+   return {parts:[
+    {text:prefix,reading:prefix},
+    {text:character,reading:primary.slice(prefix.length,primary.length-suffix.length)},
+    {text:suffix,reading:suffix},
+   ].filter(part=>part.text),note:entry.reading.includes('／')?'아래 글자별 표시는 첫 번째 읽기를 기준으로 했어요.':undefined};
+  }
+ }
+ const number=entry.word.match(/^(\d+)([階月日時分年人冊本匹杯台回枚円])$/u);
  if(number){
   const [,digits,unit]=number;
   if((unit==='日'&&!primary.endsWith('にち'))||(unit==='人'&&Number(digits)<=2))return group('숫자와 한자를 묶어 읽는 표현이에요. 위에 적힌 단어 전체의 소리를 함께 익혀주세요.');

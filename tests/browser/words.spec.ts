@@ -1,5 +1,22 @@
 import { test, expect } from '@playwright/test';
 
+test('5권의 동사 분류표에 읽기·뜻·활용이 있고 출근 단어를 통째로 확인한다',async({page})=>{
+ await page.goto('/#/books/verbs-and-routines/pages/lesson-02');
+ const group=page.getByRole('region',{name:'1그룹 · 끝소리 바꾸기 · 원자료 활용표'});
+ await expect(group.locator('tbody tr')).toHaveCount(11);
+ await expect(group.getByRole('row').filter({hasText:'かえる 돌아가다'})).toContainText('かえりませんでした');
+ await expect(page.getByRole('region',{name:'2그룹 · る 빼기 · 원자료 활용표'}).locator('tbody tr')).toHaveCount(3);
+ await expect(page.getByRole('region',{name:'3그룹 · 불규칙 · 원자료 활용표'}).locator('tbody tr')).toHaveCount(2);
+ await page.goto('/#/books/verbs-and-routines/pages/lesson-04');
+ const morning=page.getByRole('region',{name:'아침 · 일어나서 회사에 도착하기'});
+ await morning.getByRole('button',{name:'地下鉄 단어 풀이',exact:true}).first().click();
+ const popup=page.getByRole('dialog',{name:'地下鉄',exact:true});
+ await expect(popup.locator('.word-reading')).toHaveText('ちかてつ');
+ await expect(popup.locator('.word-kanji-reading')).toHaveText(['ち','か','てつ']);
+ await expect(popup.locator('.word-kanji-meaning')).toHaveText(['땅 지','아래 하','쇠 철']);
+ await expect(popup).toContainText('읽기 종류 · 음독');
+});
+
 test('등록되지 않은 단어의 한자도 본문에서 뜻을 보여준다',async({page})=>{
  await page.goto('/#/books/verbs-and-routines/pages/lesson-02');
  const character=page.getByRole('button',{name:'死 한자 풀이',exact:true}).first();

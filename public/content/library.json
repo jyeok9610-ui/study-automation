@@ -1,5 +1,5 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "subjects": [
     {
       "id": "japanese",
@@ -146,13 +146,13 @@
     },
     {
       "id": "verbs-and-routines",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "subject": "japanese",
       "section": "일본어 5권",
       "title": "동사로 하루 일과를 말해요",
       "subtitle": "ます형과 조사",
       "level": "입문",
-      "minutes": 63,
+      "minutes": 121,
       "coverColor": "#72536F",
       "summary": "동사를 정중하게 바꾸고 장소·목적어·수단을 알맞은 조사로 연결해요.",
       "objectives": [
