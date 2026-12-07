@@ -1,6 +1,6 @@
 {
   "id": "comparison-and-connectors",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "subject": "japanese",
   "section": "일본어 4권",
   "title": "비교하고 이유를 이어 말해요",
@@ -459,7 +459,7 @@
           "id": "lesson-02-worked-b",
           "type": "example",
           "title": "비교 예문",
-          "text": "どちらも로 두 후보를 모두 답에 포함해요",
+          "text": "두 후보 모두 좋으면 どちらも好きです라고 답할 수 있어요. 아래에서는 두 후보의 이름을 다시 말하고, 각각에 も를 붙여 같은 뜻을 전해요.",
           "examples": [
             {
               "ja": "お茶もコーヒーも好きです。",

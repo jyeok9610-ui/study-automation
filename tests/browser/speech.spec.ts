@@ -9,6 +9,19 @@ async function mockSpeech(page:Page,voices:{name:string;lang:string;localService
  },voices);
 }
 const local={name:'device-ja',lang:'ja-JP',localService:true};
+test('새 교재 예문은 표시한 가나를 재생하고 다음 장에서 멈춘다',async({page})=>{
+ await mockSpeech(page,[local]);
+ await page.goto('/#/books/daily-questions/pages/lesson-03');
+ const example=page.locator('#lesson-03-worked-a .example').first();
+ await expect(example.locator('.meaning')).toHaveText('여기는 책을 읽는 곳이에요.');
+ await example.getByRole('button',{name:'일본어 예문 발음 듣기',exact:true}).click();
+ const kana=(await example.locator('.reading').textContent())!.trim();
+ await expect.poll(()=>page.evaluate(()=>(window as any).__speech.calls[0]?.text)).toBe(kana);
+ await expect(example.getByRole('button',{name:'일본어 예문 발음 중지',exact:true})).toBeVisible();
+ const before=await page.evaluate(()=>(window as any).__speech.cancelled);
+ await page.goto('/#/books/daily-questions/pages/lesson-04');
+ await expect.poll(()=>page.evaluate(()=>(window as any).__speech.cancelled)).toBeGreaterThan(before);
+});
 test('단어·한자·문장을 기기 일본어 음성으로 재생하고 중지·이동을 처리한다',async({page})=>{
  await mockSpeech(page,[{name:'remote-ja',lang:'ja-JP',localService:false,default:true},{name:'en',lang:'en-US',localService:true},local]);
  await page.goto('/#/books/first-sentences/pages/nominal');

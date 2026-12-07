@@ -19,6 +19,18 @@ test('일본어 4~20권은 매 장의 본문에 읽기와 뜻이 있는 예문�
    assert.ok(distinct.size>=10,book.id+'/'+page.id+' / '+distinct.size);
    const added=page.blocks.filter(block=>block.id.startsWith(page.id+'-worked-'));
    assert.ok(added.length&&added.every(block=>block.type==='example'&&block.text?.trim()),book.id+'/'+page.id);
+   for(const block of added){
+    const examples=block.examples??[];
+    for(const example of examples){
+     assert.match(example.reading,/^[\p{Script=Hiragana}\p{Script=Katakana}ー、。！？・0-9\s]+$/u,example.ja);
+     assert.doesNotMatch(example.ja+example.meaning,/[~@%]/u,example.ja);
+     assert.match(example.meaning,/\p{Script=Hangul}/u,example.ja);
+    }
+    if(block.id.endsWith('-dialogues')){
+     assert.equal(examples.length%2,0,block.id);
+     assert.deepEqual(examples.map(example=>example.role),examples.map((_,index)=>index%2?'answer':'question'),block.id);
+    }
+   }
   }
  }
 });

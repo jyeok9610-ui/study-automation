@@ -1,6 +1,6 @@
 {
   "id": "ability-and-change",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "subject": "japanese",
   "section": "일본어 19권",
   "title": "할 수 있는 일과 달라진 능력을 말해요",
@@ -1133,7 +1133,7 @@
           "id": "lesson-05-worked-a",
           "type": "example",
           "title": "기본 예문",
-          "text": "같은 원형이라도 다른 끝소리와 그룹을 표에서 확인해요",
+          "text": "표를 찾을 때에는 먼저 사전형과 끝소리를 봐요. 끝이 る라면 乗る는 1그룹, 見る・入れる는 2그룹이라는 점을 확인해요.",
           "examples": [
             {
               "ja": "靴を買う。",
