@@ -1,12 +1,12 @@
 {
   "id": "hearsay-and-appearance",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "subject": "japanese",
   "section": "일본어 15권",
   "title": "들은 소식과 눈에 보이는 모습을 말해요",
   "subtitle": "전언과 겉모습·そうです·らしい",
   "level": "기초",
-  "minutes": 93,
+  "minutes": 116,
   "coverColor": "#795544",
   "summary": "소식을 전하는 そうです와 겉모습을 말하는 そうです를 구분해요.",
   "objectives": [
@@ -20,7 +20,7 @@
       "id": "lesson-01",
       "title": "한 글자 차이를 먼저 들어 볼게요",
       "goal": "そうです 앞 한 음절을 듣고 전언과 겉모습을 구별해요.",
-      "minutes": 14,
+      "minutes": 18,
       "blocks": [
         {
           "title": "일기예보에서는 뭐라고 했어요?",
@@ -154,6 +154,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-01-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "예보 등에서 들은 말은 사전형을 そう 앞에 유지해요",
+          "examples": [
+            {
+              "ja": "雨が降るそうです。",
+              "reading": "あめが ふる そうです。",
+              "meaning": "비가 온대요."
+            },
+            {
+              "ja": "雪が降るそうです。",
+              "reading": "ゆきが ふる そうです。",
+              "meaning": "눈이 온대요."
+            },
+            {
+              "ja": "風が強くなるそうです。",
+              "reading": "かぜが つよく なる そうです。",
+              "meaning": "바람이 강해진대요."
+            },
+            {
+              "ja": "気温が下がるそうです。",
+              "reading": "きおんが さがる そうです。",
+              "meaning": "기온이 내려간대요."
+            },
+            {
+              "ja": "雨がやむそうです。",
+              "reading": "あめが やむ そうです。",
+              "meaning": "비가 그친대요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-01-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "지금 보이는 기미는 ます 앞부분에 そう를 붙여요",
+          "examples": [
+            {
+              "ja": "雨が降りそうです。",
+              "reading": "あめが ふりそうです。",
+              "meaning": "비가 올 것 같아요."
+            },
+            {
+              "ja": "雪が降りそうです。",
+              "reading": "ゆきが ふりそうです。",
+              "meaning": "눈이 올 것 같아요."
+            },
+            {
+              "ja": "風が強くなりそうです。",
+              "reading": "かぜが つよく なりそうです。",
+              "meaning": "바람이 강해질 것 같아요."
+            },
+            {
+              "ja": "気温が下がりそうです。",
+              "reading": "きおんが さがりそうです。",
+              "meaning": "기온이 내려갈 것 같아요."
+            },
+            {
+              "ja": "雨がやみそうです。",
+              "reading": "あめが やみそうです。",
+              "meaning": "비가 그칠 것 같아요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-01-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -197,7 +271,7 @@
       "id": "lesson-02",
       "title": "수업의 ‘…라고 해요’를 읽어 볼게요",
       "goal": "정보를 어디서 들었는지 밝히고 한 문장으로 전해요.",
-      "minutes": 16,
+      "minutes": 20,
       "blocks": [
         {
           "type": "example",
@@ -456,6 +530,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-02-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "명사인 정보도 だ까지 써서 전달해요",
+          "examples": [
+            {
+              "ja": "明日は休みだそうです。",
+              "reading": "あしたは やすみだ そうです。",
+              "meaning": "내일은 쉬는 날이래요."
+            },
+            {
+              "ja": "明日は試験だそうです。",
+              "reading": "あしたは しけんだ そうです。",
+              "meaning": "내일은 시험이래요."
+            },
+            {
+              "ja": "明日は会議だそうです。",
+              "reading": "あしたは かいぎだ そうです。",
+              "meaning": "내일은 회의래요."
+            },
+            {
+              "ja": "明日は当番だそうです。",
+              "reading": "あしたは とうばんだ そうです。",
+              "meaning": "내일은 당번이래요."
+            },
+            {
+              "ja": "明日は休講だそうです。",
+              "reading": "あしたは きゅうこうだ そうです。",
+              "meaning": "내일은 휴강이래요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-02-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "이미 끝난 일정이라면 だった까지 전해요",
+          "examples": [
+            {
+              "ja": "昨日は休みだったそうです。",
+              "reading": "きのうは やすみだった そうです。",
+              "meaning": "어제는 쉬는 날이었다고 해요."
+            },
+            {
+              "ja": "昨日は試験だったそうです。",
+              "reading": "きのうは しけんだった そうです。",
+              "meaning": "어제는 시험이었다고 해요."
+            },
+            {
+              "ja": "昨日は会議だったそうです。",
+              "reading": "きのうは かいぎだった そうです。",
+              "meaning": "어제는 회의였다고 해요."
+            },
+            {
+              "ja": "昨日は当番だったそうです。",
+              "reading": "きのうは とうばんだった そうです。",
+              "meaning": "어제는 당번이었다고 해요."
+            },
+            {
+              "ja": "昨日は休講だったそうです。",
+              "reading": "きのうは きゅうこうだった そうです。",
+              "meaning": "어제는 휴강이었다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-02-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -499,7 +647,7 @@
       "id": "lesson-03",
       "title": "수업의 ‘…해 보여요’를 읽어 볼게요",
       "goal": "직접 먹기 전 겉모습에서 받은 인상을 そう로 말해요.",
-      "minutes": 19,
+      "minutes": 22,
       "blocks": [
         {
           "type": "example",
@@ -937,6 +1085,75 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-03-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "본 사람이 받은 인상에는 い를 빼고 そう를 붙여요",
+          "examples": [
+            {
+              "ja": "このケーキはおいしそうです。",
+              "reading": "この ケーキは おいしそうです。",
+              "meaning": "이 케이크는 맛있어 보여요."
+            },
+            {
+              "ja": "このかばんは重そうです。",
+              "reading": "この かばんは おもそうです。",
+              "meaning": "이 가방은 무거워 보여요."
+            },
+            {
+              "ja": "今日の宿題は難しそうです。",
+              "reading": "きょうの しゅくだいは むずかしそうです。",
+              "meaning": "오늘 숙제는 어려워 보여요."
+            },
+            {
+              "ja": "あの子は眠そうです。",
+              "reading": "あの こは ねむそうです。",
+              "meaning": "저 아이는 졸려 보여요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-03-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "들은 평가에는 い를 남겨요",
+          "examples": [
+            {
+              "ja": "このケーキはおいしいそうです。",
+              "reading": "この ケーキは おいしい そうです。",
+              "meaning": "이 케이크는 맛있다고 해요."
+            },
+            {
+              "ja": "このスープは熱いそうです。",
+              "reading": "この スープは あつい そうです。",
+              "meaning": "이 수프는 뜨겁다고 해요."
+            },
+            {
+              "ja": "このかばんは重いそうです。",
+              "reading": "この かばんは おもい そうです。",
+              "meaning": "이 가방은 무겁다고 해요."
+            },
+            {
+              "ja": "今日の宿題は難しいそうです。",
+              "reading": "きょうの しゅくだいは むずかしい そうです。",
+              "meaning": "오늘 숙제는 어렵다고 해요."
+            },
+            {
+              "ja": "あの子は眠いそうです。",
+              "reading": "あの こは ねむい そうです。",
+              "meaning": "저 아이는 졸리다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-03-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -980,7 +1197,7 @@
       "id": "lesson-04",
       "title": "화재 소식을 전하는 대화를 이어 읽어요",
       "goal": "소식을 전한 뒤 새로 들은 내용을 확인하는 질문을 만들어요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "text",
@@ -1208,6 +1425,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-04-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "화재 등 이미 일어난 사건은 あった로 전해요",
+          "examples": [
+            {
+              "ja": "駅の近くで火事があったそうです。",
+              "reading": "えきの ちかくで かじが あった そうです。",
+              "meaning": "역 근처에서 화재가 났대요."
+            },
+            {
+              "ja": "学校の近くで火事があったそうです。",
+              "reading": "がっこうの ちかくで かじが あった そうです。",
+              "meaning": "학교 근처에서 화재가 났대요."
+            },
+            {
+              "ja": "川の向こうで火事があったそうです。",
+              "reading": "かわの むこうで かじが あった そうです。",
+              "meaning": "강 건너편에서 화재가 났대요."
+            },
+            {
+              "ja": "町の北で火事があったそうです。",
+              "reading": "まちの きたで かじが あった そうです。",
+              "meaning": "동네 북쪽에서 화재가 났대요."
+            },
+            {
+              "ja": "あの公園のそばで火事があったそうです。",
+              "reading": "あの こうえんの そばで かじが あった そうです。",
+              "meaning": "저 공원 옆에서 화재가 났대요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-04-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "직접 관찰한 사실은 見えます로 말할 수 있어요",
+          "examples": [
+            {
+              "ja": "駅の近くに煙が見えます。",
+              "reading": "えきの ちかくに けむりが みえます。",
+              "meaning": "역 근처에서 연기가 보여요."
+            },
+            {
+              "ja": "学校の近くに煙が見えます。",
+              "reading": "がっこうの ちかくに けむりが みえます。",
+              "meaning": "학교 근처에서 연기가 보여요."
+            },
+            {
+              "ja": "川の向こうに煙が見えます。",
+              "reading": "かわの むこうに けむりが みえます。",
+              "meaning": "강 건너편에서 연기가 보여요."
+            },
+            {
+              "ja": "町の北に煙が見えます。",
+              "reading": "まちの きたに けむりが みえます。",
+              "meaning": "동네 북쪽에서 연기가 보여요."
+            },
+            {
+              "ja": "あの公園のそばに煙が見えます。",
+              "reading": "あの こうえんの そばに けむりが みえます。",
+              "meaning": "저 공원 옆에서 연기가 보여요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-04-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1251,7 +1542,7 @@
       "id": "lesson-05",
       "title": "らしい도 만났어요 — 두 가지 장면을 나누어요",
       "goal": "らしい가 들은 정보인지 어떤 사람다운 특징인지 판단해요.",
-      "minutes": 16,
+      "minutes": 20,
       "blocks": [
         {
           "type": "example",
@@ -1501,6 +1792,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-05-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "전해 들은 정보나 정황에 바탕을 둔 추측이에요",
+          "examples": [
+            {
+              "ja": "明日は雪らしいです。",
+              "reading": "あしたは ゆきらしいです。",
+              "meaning": "내일은 눈인 모양이에요."
+            },
+            {
+              "ja": "明日は雨らしいです。",
+              "reading": "あしたは あめらしいです。",
+              "meaning": "내일은 비인 모양이에요."
+            },
+            {
+              "ja": "明日は晴れらしいです。",
+              "reading": "あしたは はれらしいです。",
+              "meaning": "내일은 맑음인 모양이에요."
+            },
+            {
+              "ja": "明日は曇りらしいです。",
+              "reading": "あしたは くもりらしいです。",
+              "meaning": "내일은 흐림인 모양이에요."
+            },
+            {
+              "ja": "明日は猛暑らしいです。",
+              "reading": "あしたは もうしょらしいです。",
+              "meaning": "내일은 무더위인 모양이에요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-05-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "어떤 날씨가 ⟪계절⟫답다고 명사를 꾸며요",
+          "examples": [
+            {
+              "ja": "今日は冬らしい天気です。",
+              "reading": "きょうは ふゆらしい てんきです。",
+              "meaning": "오늘은 겨울다운 날씨예요."
+            },
+            {
+              "ja": "今日は梅雨らしい天気です。",
+              "reading": "きょうは つゆらしい てんきです。",
+              "meaning": "오늘은 장마철다운 날씨예요."
+            },
+            {
+              "ja": "今日は春らしい天気です。",
+              "reading": "きょうは はるらしい てんきです。",
+              "meaning": "오늘은 봄다운 날씨예요."
+            },
+            {
+              "ja": "今日は秋らしい天気です。",
+              "reading": "きょうは あきらしい てんきです。",
+              "meaning": "오늘은 가을다운 날씨예요."
+            },
+            {
+              "ja": "今日は夏らしい天気です。",
+              "reading": "きょうは なつらしい てんきです。",
+              "meaning": "오늘은 여름다운 날씨예요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-05-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1544,7 +1909,7 @@
       "id": "practice",
       "title": "이해 확인과 말하기",
       "goal": "한 문장에서는 남의 말을 전하고 다음 문장에서는 관찰을 표현해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "reflection",
@@ -1663,6 +2028,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "practice-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "정보를 전할 때 출처부터 말할 수 있어요",
+          "examples": [
+            {
+              "ja": "店の人によると、おいしいそうです。",
+              "reading": "みせの ひとに よると、おいしい そうです。",
+              "meaning": "가게 직원 말로는 맛있다고 해요."
+            },
+            {
+              "ja": "店の人によると、安いそうです。",
+              "reading": "みせの ひとに よると、やすい そうです。",
+              "meaning": "가게 직원 말로는 저렴하다고 해요."
+            },
+            {
+              "ja": "店の人によると、重いそうです。",
+              "reading": "みせの ひとに よると、おもい そうです。",
+              "meaning": "가게 직원 말로는 무겁다고 해요."
+            },
+            {
+              "ja": "店の人によると、熱いそうです。",
+              "reading": "みせの ひとに よると、あつい そうです。",
+              "meaning": "가게 직원 말로는 뜨겁다고 해요."
+            },
+            {
+              "ja": "店の人によると、甘いそうです。",
+              "reading": "みせの ひとに よると、あまい そうです。",
+              "meaning": "가게 직원 말로는 달다고 해요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "같은 상황에 내가 받은 인상은 い를 빼요",
+          "examples": [
+            {
+              "ja": "本当においしそうですね。",
+              "reading": "ほんとうに おいしそうですね。",
+              "meaning": "정말 맛있어 보이네요."
+            },
+            {
+              "ja": "本当に安そうですね。",
+              "reading": "ほんとうに やすそうですね。",
+              "meaning": "정말 저렴해 보이네요."
+            },
+            {
+              "ja": "本当に重そうですね。",
+              "reading": "ほんとうに おもそうですね。",
+              "meaning": "정말 무거워 보이네요."
+            },
+            {
+              "ja": "本当に熱そうですね。",
+              "reading": "ほんとうに あつそうですね。",
+              "meaning": "정말 뜨거워 보이네요."
+            },
+            {
+              "ja": "本当に甘そうですね。",
+              "reading": "ほんとうに あまそうですね。",
+              "meaning": "정말 달아 보이네요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "practice-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1747,6 +2186,10 @@
     {
       "id": "chapter-practice-20261207",
       "label": "2026-12-07 장별 비교 예문과 해설"
+    },
+    {
+      "id": "worked-examples-20261207",
+      "label": "2026-12-07 학습용 기본·비교 예문"
     }
   ],
   "glossary": [
@@ -2245,6 +2688,19 @@
         "practice"
       ],
       "reason": "각 장의 대조표와 장면 판단 문제입니다."
+    },
+    {
+      "sourceId": "worked-examples-20261207",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "practice"
+      ],
+      "reason": "장별 문법을 두 가지 맥락이나 말끝으로 바꿔 보고 일본어·가나·뜻을 함께 익혀요."
     }
   ]
 }

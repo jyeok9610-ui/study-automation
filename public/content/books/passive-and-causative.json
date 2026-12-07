@@ -1,12 +1,12 @@
 {
   "id": "passive-and-causative",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "subject": "japanese",
   "section": "일본어 20권",
   "title": "누가 했고 누가 영향을 받았는지 말해요",
   "subtitle": "수동·사역·사역수동",
   "level": "기초",
-  "minutes": 84,
+  "minutes": 105,
   "coverColor": "#446582",
   "summary": "수동·사역·사역수동 문장에서 행동한 사람과 행동을 받거나 해야 했던 사람을 찾아요.",
   "objectives": [
@@ -20,7 +20,7 @@
       "id": "lesson-01",
       "title": "수동 — 내가 행동을 받는 쪽이에요",
       "goal": "칭찬받는 사람을 주어로 놓고 누가 칭찬했는지 밝혀요.",
-      "minutes": 13,
+      "minutes": 16,
       "blocks": [
         {
           "title": "선생님에게 칭찬받았어요?",
@@ -145,6 +145,70 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-01-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "능동에서는 행동한 사람이 が로 나와요",
+          "examples": [
+            {
+              "ja": "先生が私を呼びました。",
+              "reading": "せんせいが わたしを よびました。",
+              "meaning": "선생님이 저를 불렀어요."
+            },
+            {
+              "ja": "先生が私を助けました。",
+              "reading": "せんせいが わたしを たすけました。",
+              "meaning": "선생님이 저를 도왔어요."
+            },
+            {
+              "ja": "先生が私を選びました。",
+              "reading": "せんせいが わたしを えらびました。",
+              "meaning": "선생님이 저를 뽑았어요."
+            },
+            {
+              "ja": "先生が私を叱りました。",
+              "reading": "せんせいが わたしを しかりました。",
+              "meaning": "선생님이 저를 꾸짖었어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-01-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "수동에서는 행동을 받은 내가 앞에 와요",
+          "examples": [
+            {
+              "ja": "私は先生に呼ばれました。",
+              "reading": "わたしは せんせいに よばれました。",
+              "meaning": "저는 선생님에게 불려 갔어요."
+            },
+            {
+              "ja": "私は先生に助けられました。",
+              "reading": "わたしは せんせいに たすけられました。",
+              "meaning": "저는 선생님에게 도움받았어요."
+            },
+            {
+              "ja": "私は先生に選ばれました。",
+              "reading": "わたしは せんせいに えらばれました。",
+              "meaning": "저는 선생님에게 뽑혔어요."
+            },
+            {
+              "ja": "私は先生に叱られました。",
+              "reading": "わたしは せんせいに しかられました。",
+              "meaning": "저는 선생님에게 꾸중을 들었어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-01-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -188,7 +252,7 @@
       "id": "lesson-02",
       "title": "사역 — 다른 사람이 어떤 행동을 하게 해요",
       "goal": "누가 행동하게 하는지와 그 행동을 할 사람이 누군지 구별해요.",
-      "minutes": 15,
+      "minutes": 18,
       "blocks": [
         {
           "type": "example",
@@ -284,6 +348,75 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-02-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "선생님이 직접 한 일은 보통 동사를 써요",
+          "examples": [
+            {
+              "ja": "先生は本を読みました。",
+              "reading": "せんせいは ほんを よみました。",
+              "meaning": "선생님이 책을 읽었어요."
+            },
+            {
+              "ja": "先生は名前を書きました。",
+              "reading": "せんせいは なまえを かきました。",
+              "meaning": "선생님이 이름을 썼어요."
+            },
+            {
+              "ja": "先生は水を飲みました。",
+              "reading": "せんせいは みずを のみました。",
+              "meaning": "선생님이 물을 마셨어요."
+            },
+            {
+              "ja": "先生は英語を話しました。",
+              "reading": "せんせいは えいごを はなしました。",
+              "meaning": "선생님이 영어로 말했어요."
+            },
+            {
+              "ja": "先生は席を片づけました。",
+              "reading": "せんせいは せきを かたづけました。",
+              "meaning": "선생님이 자리를 정리했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-02-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "학생이 하게 했다면 사역형으로 말해요",
+          "examples": [
+            {
+              "ja": "先生は学生に名前を書かせました。",
+              "reading": "せんせいは がくせいに なまえを かかせました。",
+              "meaning": "선생님이 학생에게 이름을 쓰게 했어요."
+            },
+            {
+              "ja": "先生は学生に水を飲ませました。",
+              "reading": "せんせいは がくせいに みずを のませました。",
+              "meaning": "선생님이 학생에게 물을 마시게 했어요."
+            },
+            {
+              "ja": "先生は学生に英語を話させました。",
+              "reading": "せんせいは がくせいに えいごを はなさせました。",
+              "meaning": "선생님이 학생에게 영어로 말하게 했어요."
+            },
+            {
+              "ja": "先生は学生に席を片づけさせました。",
+              "reading": "せんせいは がくせいに せきを かたづけさせました。",
+              "meaning": "선생님이 학생에게 자리를 정리하게 했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-02-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -327,7 +460,7 @@
       "id": "lesson-03",
       "title": "사역수동 — 남이 시켜서 내가 해야 했어요",
       "goal": "시키는 사람의 지시로 내가 한 일을 사역수동으로 말해요.",
-      "minutes": 13,
+      "minutes": 16,
       "blocks": [
         {
           "type": "example",
@@ -454,6 +587,75 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-03-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "행동시키는 사람이 문장의 중심이면 사역이에요",
+          "examples": [
+            {
+              "ja": "先生は私に文を書かせました。",
+              "reading": "せんせいは わたしに ぶんを かかせました。",
+              "meaning": "선생님은 제게 문장을 쓰게 했어요."
+            },
+            {
+              "ja": "先生は私に本を読ませました。",
+              "reading": "せんせいは わたしに ほんを よませました。",
+              "meaning": "선생님은 제게 책을 읽게 했어요."
+            },
+            {
+              "ja": "先生は私に立たせました。",
+              "reading": "せんせいは わたしに たたせました。",
+              "meaning": "선생님은 제게 일어서게 했어요."
+            },
+            {
+              "ja": "先生は私に走らせました。",
+              "reading": "せんせいは わたしに はしらせました。",
+              "meaning": "선생님은 제게 달리게 했어요."
+            },
+            {
+              "ja": "先生は私に話させました。",
+              "reading": "せんせいは わたしに はなさせました。",
+              "meaning": "선생님은 제게 말하게 했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-03-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "그 일을 해야 했던 내가 중심이면 사역수동이에요",
+          "examples": [
+            {
+              "ja": "私は先生に文を書かされました。",
+              "reading": "わたしは せんせいに ぶんを かかされました。",
+              "meaning": "저는 선생님이 시켜서 문장을 써야 했어요."
+            },
+            {
+              "ja": "私は先生に立たされました。",
+              "reading": "わたしは せんせいに たたされました。",
+              "meaning": "저는 선생님이 시켜서 일어서야 했어요."
+            },
+            {
+              "ja": "私は先生に走らされました。",
+              "reading": "わたしは せんせいに はしらされました。",
+              "meaning": "저는 선생님이 시켜서 달려야 했어요."
+            },
+            {
+              "ja": "私は先生に話させられました。",
+              "reading": "わたしは せんせいに はなさせられました。",
+              "meaning": "저는 선생님이 시켜서 말해야 했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-03-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -497,7 +699,7 @@
       "id": "lesson-04",
       "title": "S173의 전체 규칙표를 찾아볼 수 있게 옮겼어요",
       "goal": "활용표에서 す로 끝나는 동사의 사역과 사역수동을 찾아요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "table",
@@ -668,6 +870,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-04-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "수동 형태에서 행동을 받는 사람을 확인해요",
+          "examples": [
+            {
+              "ja": "私は呼ばれました。",
+              "reading": "わたしは よばれました。",
+              "meaning": "저는 불려 갔어요"
+            },
+            {
+              "ja": "私は話を聞かれました。",
+              "reading": "わたしは はなしを きかれました。",
+              "meaning": "누군가 제 이야기를 들었어요"
+            },
+            {
+              "ja": "私は写真を撮られました。",
+              "reading": "わたしは しゃしんを とられました。",
+              "meaning": "누군가 제 사진을 찍었어요"
+            },
+            {
+              "ja": "私は作文を読まれました。",
+              "reading": "わたしは さくぶんを よまれました。",
+              "meaning": "누군가 제 작문을 읽었어요"
+            },
+            {
+              "ja": "私は名前を書かれました。",
+              "reading": "わたしは なまえを かかれました。",
+              "meaning": "누군가 제 이름을 적었어요"
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-04-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "사역수동은 내가 행동하도록 시킴을 받았다는 뜻이에요",
+          "examples": [
+            {
+              "ja": "私は友達を呼ばされました。",
+              "reading": "わたしは ともだちを よばされました。",
+              "meaning": "저는 시켜서 친구를 불러야 했어요."
+            },
+            {
+              "ja": "私は話を聞かされました。",
+              "reading": "わたしは はなしを きかされました。",
+              "meaning": "저는 시켜서 이야기를 들어야 했어요."
+            },
+            {
+              "ja": "私は写真を撮らされました。",
+              "reading": "わたしは しゃしんを とらされました。",
+              "meaning": "저는 시켜서 사진을 찍어야 했어요."
+            },
+            {
+              "ja": "私は作文を読まされました。",
+              "reading": "わたしは さくぶんを よまされました。",
+              "meaning": "저는 시켜서 작문을 읽어야 했어요."
+            },
+            {
+              "ja": "私は名前を書かされました。",
+              "reading": "わたしは なまえを かかされました。",
+              "meaning": "저는 시켜서 이름을 적어야 했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-04-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -711,7 +987,7 @@
       "id": "lesson-05",
       "title": "られる만 보고 뜻을 단정하면 헷갈려요",
       "goal": "られる가 가능인지 수동인지 문장의 사람과 대상에서 판단해요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "text",
@@ -801,6 +1077,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-05-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "が＋見られる는 이 상황에서 이용·관람 가능을 말해요",
+          "examples": [
+            {
+              "ja": "ここで映画が見られます。",
+              "reading": "ここで えいがが みられます。",
+              "meaning": "여기서 영화를 볼 수 있어요."
+            },
+            {
+              "ja": "ここで絵が見られます。",
+              "reading": "ここで えが みられます。",
+              "meaning": "여기서 그림을 볼 수 있어요."
+            },
+            {
+              "ja": "ここで動画が見られます。",
+              "reading": "ここで どうがが みられます。",
+              "meaning": "여기서 동영상을 볼 수 있어요."
+            },
+            {
+              "ja": "ここで星が見られます。",
+              "reading": "ここで ほしが みられます。",
+              "meaning": "여기서 별을 볼 수 있어요."
+            },
+            {
+              "ja": "ここで昔の写真が見られます。",
+              "reading": "ここで むかしの しゃしんが みられます。",
+              "meaning": "여기서 옛 사진을 볼 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-05-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "다른 사람에게 내 것이 보인 경우 に와 を가 해석의 단서예요",
+          "examples": [
+            {
+              "ja": "弟に日記を見られました。",
+              "reading": "おとうとに にっきを みられました。",
+              "meaning": "남동생이 제 일기를 봐 버렸어요."
+            },
+            {
+              "ja": "弟に写真を見られました。",
+              "reading": "おとうとに しゃしんを みられました。",
+              "meaning": "남동생이 제 사진을 봐 버렸어요."
+            },
+            {
+              "ja": "弟にメモを見られました。",
+              "reading": "おとうとに メモを みられました。",
+              "meaning": "남동생이 제 메모를 봐 버렸어요."
+            },
+            {
+              "ja": "弟に手紙を見られました。",
+              "reading": "おとうとに てがみを みられました。",
+              "meaning": "남동생이 제 편지를 봐 버렸어요."
+            },
+            {
+              "ja": "弟に画面を見られました。",
+              "reading": "おとうとに がめんを みられました。",
+              "meaning": "남동생이 제 화면을 봐 버렸어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-05-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -844,7 +1194,7 @@
       "id": "practice",
       "title": "이해 확인과 말하기",
       "goal": "같은 일을 시킨 사람과 해야 했던 사람의 관점으로 바꿔 말해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "reflection",
@@ -950,6 +1300,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "practice-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "사역에서는 시킨 사람과 실제 행동한 사람이 나뉘어요",
+          "examples": [
+            {
+              "ja": "店長は私に床を掃除させました。",
+              "reading": "てんちょうは わたしに ゆかを そうじ させました。",
+              "meaning": "점장은 제게 바닥을 청소하게 했어요."
+            },
+            {
+              "ja": "店長は私に水を運ばせました。",
+              "reading": "てんちょうは わたしに みずを はこばせました。",
+              "meaning": "점장은 제게 물을 나르게 했어요."
+            },
+            {
+              "ja": "店長は私にメモを書かせました。",
+              "reading": "てんちょうは わたしに メモを かかせました。",
+              "meaning": "점장은 제게 메모를 쓰게 했어요."
+            },
+            {
+              "ja": "店長は私にかばんを持たせました。",
+              "reading": "てんちょうは わたしに かばんを もたせました。",
+              "meaning": "점장은 제게 가방을 들게 했어요."
+            },
+            {
+              "ja": "店長は私に商品を並べさせました。",
+              "reading": "てんちょうは わたしに しょうひんを ならべさせました。",
+              "meaning": "점장은 제게 상품을 진열하게 했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "사역수동에서는 지시받고 행동한 사람이 앞에 와요",
+          "examples": [
+            {
+              "ja": "私は店長に床を掃除させられました。",
+              "reading": "わたしは てんちょうに ゆかを そうじ させられました。",
+              "meaning": "저는 점장이 시켜서 바닥을 청소해야 했어요."
+            },
+            {
+              "ja": "私は店長に水を運ばされました。",
+              "reading": "わたしは てんちょうに みずを はこばされました。",
+              "meaning": "저는 점장이 시켜서 물을 날라야 했어요."
+            },
+            {
+              "ja": "私は店長にメモを書かされました。",
+              "reading": "わたしは てんちょうに メモを かかされました。",
+              "meaning": "저는 점장이 시켜서 메모를 써야 했어요."
+            },
+            {
+              "ja": "私は店長にかばんを持たされました。",
+              "reading": "わたしは てんちょうに かばんを もたされました。",
+              "meaning": "저는 점장이 시켜서 가방을 들어야 했어요."
+            },
+            {
+              "ja": "私は店長に商品を並べさせられました。",
+              "reading": "わたしは てんちょうに しょうひんを ならべさせられました。",
+              "meaning": "저는 점장이 시켜서 상품을 진열해야 했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "practice-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1006,6 +1430,10 @@
     {
       "id": "chapter-practice-20261207",
       "label": "2026-12-07 장별 비교 예문과 해설"
+    },
+    {
+      "id": "worked-examples-20261207",
+      "label": "2026-12-07 학습용 기본·비교 예문"
     }
   ],
   "glossary": [
@@ -1220,6 +1648,19 @@
         "practice"
       ],
       "reason": "각 장의 대조표와 장면 판단 문제입니다."
+    },
+    {
+      "sourceId": "worked-examples-20261207",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "practice"
+      ],
+      "reason": "장별 문법을 두 가지 맥락이나 말끝으로 바꿔 보고 일본어·가나·뜻을 함께 익혀요."
     }
   ]
 }

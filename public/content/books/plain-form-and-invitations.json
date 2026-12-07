@@ -1,12 +1,12 @@
 {
   "id": "plain-form-and-invitations",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "subject": "japanese",
   "section": "일본어 12권",
   "title": "함께하자고 권하고 사정을 설명해요",
   "subtitle": "초대·수락·거절·んです",
   "level": "입문",
-  "minutes": 168,
+  "minutes": 212,
   "coverColor": "#446582",
   "summary": "자연스럽게 초대에 답하고 이유나 배경을 말한 뒤 경험과 준비 표현을 연습해요.",
   "objectives": [
@@ -20,7 +20,7 @@
       "id": "lesson-01",
       "title": "초대·함께 결정·도움 제안을 구별한다",
       "goal": "함께 할 일을 제안할지 내가 도울지 구별해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "title": "주말에 같이 영화를 볼래요?",
@@ -153,6 +153,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-01-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "一緒に와 ませんか는 함께 하자는 제안이에요",
+          "examples": [
+            {
+              "ja": "一緒に荷物を運びませんか。",
+              "reading": "いっしょに にもつを はこびませんか。",
+              "meaning": "같이 짐을 나르지 않을래요?"
+            },
+            {
+              "ja": "一緒に窓を開けませんか。",
+              "reading": "いっしょに まどを あけませんか。",
+              "meaning": "같이 창문을 열지 않을래요?"
+            },
+            {
+              "ja": "一緒に本を探しませんか。",
+              "reading": "いっしょに ほんを さがしませんか。",
+              "meaning": "같이 책을 찾지 않을래요?"
+            },
+            {
+              "ja": "一緒に部屋を片づけませんか。",
+              "reading": "いっしょに へやを かたづけませんか。",
+              "meaning": "같이 방을 치우지 않을래요?"
+            },
+            {
+              "ja": "一緒に切符を買いませんか。",
+              "reading": "いっしょに きっぷを かいませんか。",
+              "meaning": "같이 표를 사지 않을래요?"
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-01-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "ましょうか는 상황에 따라 내가 도울지 물어요",
+          "examples": [
+            {
+              "ja": "私が荷物を運びましょうか。",
+              "reading": "わたしが にもつを はこびましょうか。",
+              "meaning": "제가 짐을 나를까요?"
+            },
+            {
+              "ja": "私が窓を開けましょうか。",
+              "reading": "わたしが まどを あけましょうか。",
+              "meaning": "제가 창문을 열까요?"
+            },
+            {
+              "ja": "私が本を探しましょうか。",
+              "reading": "わたしが ほんを さがしましょうか。",
+              "meaning": "제가 책을 찾아 드릴까요?"
+            },
+            {
+              "ja": "私が部屋を片づけましょうか。",
+              "reading": "わたしが へやを かたづけましょうか。",
+              "meaning": "제가 방을 치울까요?"
+            },
+            {
+              "ja": "私が切符を買いましょうか。",
+              "reading": "わたしが きっぷを かいましょうか。",
+              "meaning": "제가 표를 살까요?"
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-01-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -196,7 +270,7 @@
       "id": "lesson-02",
       "title": "수락은 기쁨·선택·배려로 이어진다",
       "goal": "초대를 받아들이고 가능한 시간을 구체적으로 알려 줘요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "text",
@@ -327,6 +401,78 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-02-worked-dialogues",
+          "type": "example",
+          "title": "질문과 답변을 상황별로 읽어요",
+          "text": "가능한 요일을 되물어 제안을 받아요 동의하고 만나자는 말까지 이어요",
+          "examples": [
+            {
+              "ja": "月曜日でどうですか。",
+              "reading": "げつようびで どうですか。",
+              "meaning": "월요일은 어때요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。月曜日に会いましょう。",
+              "reading": "いいですね。げつようびに あいましょう。",
+              "meaning": "좋아요. 월요일에 만나요.",
+              "role": "answer"
+            },
+            {
+              "ja": "水曜日でどうですか。",
+              "reading": "すいようびで どうですか。",
+              "meaning": "수요일은 어때요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。水曜日に会いましょう。",
+              "reading": "いいですね。すいようびに あいましょう。",
+              "meaning": "좋아요. 수요일에 만나요.",
+              "role": "answer"
+            },
+            {
+              "ja": "金曜日でどうですか。",
+              "reading": "きんようびで どうですか。",
+              "meaning": "금요일은 어때요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。金曜日に会いましょう。",
+              "reading": "いいですね。きんようびに あいましょう。",
+              "meaning": "좋아요. 금요일에 만나요.",
+              "role": "answer"
+            },
+            {
+              "ja": "土曜日でどうですか。",
+              "reading": "どようびで どうですか。",
+              "meaning": "토요일은 어때요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。土曜日に会いましょう。",
+              "reading": "いいですね。どようびに あいましょう。",
+              "meaning": "좋아요. 토요일에 만나요.",
+              "role": "answer"
+            },
+            {
+              "ja": "日曜日でどうですか。",
+              "reading": "にちようびで どうですか。",
+              "meaning": "일요일은 어때요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。日曜日に会いましょう。",
+              "reading": "いいですね。にちようびに あいましょう。",
+              "meaning": "좋아요. 일요일에 만나요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-02-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -370,7 +516,7 @@
       "id": "lesson-03",
       "title": "거절할 때는 무엇을 거절하는지 분명히 한다",
       "goal": "오늘은 어렵다고 말한 뒤 가능한 다른 날을 제안해요.",
-      "minutes": 16,
+      "minutes": 20,
       "blocks": [
         {
           "type": "example",
@@ -547,6 +693,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-03-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "어렵다고 말할 날짜를 구체적으로 알려 줘요",
+          "examples": [
+            {
+              "ja": "今日はちょっと難しいです。",
+              "reading": "きょうは ちょっと むずかしいです。",
+              "meaning": "오늘은 조금 어려워요."
+            },
+            {
+              "ja": "午前はちょっと難しいです。",
+              "reading": "ごぜんは ちょっと むずかしいです。",
+              "meaning": "오전은 조금 어려워요."
+            },
+            {
+              "ja": "月曜日はちょっと難しいです。",
+              "reading": "げつようびは ちょっと むずかしいです。",
+              "meaning": "월요일은 조금 어려워요."
+            },
+            {
+              "ja": "土曜日はちょっと難しいです。",
+              "reading": "どようびは ちょっと むずかしいです。",
+              "meaning": "토요일은 조금 어려워요."
+            },
+            {
+              "ja": "今週はちょっと難しいです。",
+              "reading": "こんしゅうは ちょっと むずかしいです。",
+              "meaning": "이번 주는 조금 어려워요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-03-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "대안을 말할 때 가능한 조건에 なら를 붙여요",
+          "examples": [
+            {
+              "ja": "明日なら行けます。",
+              "reading": "あしたなら いけます。",
+              "meaning": "내일이라면 갈 수 있어요."
+            },
+            {
+              "ja": "午後なら行けます。",
+              "reading": "ごごなら いけます。",
+              "meaning": "오후라면 갈 수 있어요."
+            },
+            {
+              "ja": "火曜日なら行けます。",
+              "reading": "かようびなら いけます。",
+              "meaning": "화요일이라면 갈 수 있어요."
+            },
+            {
+              "ja": "日曜日なら行けます。",
+              "reading": "にちようびなら いけます。",
+              "meaning": "일요일이라면 갈 수 있어요."
+            },
+            {
+              "ja": "来週なら行けます。",
+              "reading": "らいしゅうなら いけます。",
+              "meaning": "다음 주라면 갈 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-03-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -590,7 +810,7 @@
       "id": "lesson-04",
       "title": "んです는 상황의 배경을 설명한다",
       "goal": "지금 상황을 설명할 때 동사와 명사에 んです를 붙여요.",
-      "minutes": 17,
+      "minutes": 21,
       "blocks": [
         {
           "type": "text",
@@ -831,6 +1051,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-04-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "동사 뒤에는 바로 んです를 붙여 배경을 말해요",
+          "examples": [
+            {
+              "ja": "今日は早く寝るんです。",
+              "reading": "きょうは はやく ねるんです。",
+              "meaning": "오늘은 일찍 자야 하거든요."
+            },
+            {
+              "ja": "今日は早く起きるんです。",
+              "reading": "きょうは はやく おきるんです。",
+              "meaning": "오늘은 일찍 일어나야 하거든요."
+            },
+            {
+              "ja": "今日は早く学校に行くんです。",
+              "reading": "きょうは はやく がっこうに いくんです。",
+              "meaning": "오늘은 일찍 학교에 가야 하거든요."
+            },
+            {
+              "ja": "今日は早く帰るんです。",
+              "reading": "きょうは はやく かえるんです。",
+              "meaning": "오늘은 일찍 돌아가야 하거든요."
+            },
+            {
+              "ja": "今日は早く家を出るんです。",
+              "reading": "きょうは はやく いえを でるんです。",
+              "meaning": "오늘은 일찍 집을 나서야 하거든요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-04-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "명사의 배경 설명은 가운데 な가 들어가요",
+          "examples": [
+            {
+              "ja": "明日は試験なんです。",
+              "reading": "あしたは しけんなんです。",
+              "meaning": "내일은 시험이거든요."
+            },
+            {
+              "ja": "明日は仕事なんです。",
+              "reading": "あしたは しごとなんです。",
+              "meaning": "내일은 일하는 날이거든요."
+            },
+            {
+              "ja": "明日は休みなんです。",
+              "reading": "あしたは やすみなんです。",
+              "meaning": "내일은 쉬는 날이거든요."
+            },
+            {
+              "ja": "明日は当番なんです。",
+              "reading": "あしたは とうばんなんです。",
+              "meaning": "내일은 당번이거든요."
+            },
+            {
+              "ja": "明日は旅行なんです。",
+              "reading": "あしたは りょこうなんです。",
+              "meaning": "내일은 여행이거든요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-04-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -874,7 +1168,7 @@
       "id": "lesson-05",
       "title": "활용표를 읽는 법 — 재료 형태와 뒤 문법",
       "goal": "て형과 た형 중 뒤 표현에 필요한 모양을 골라요.",
-      "minutes": 25,
+      "minutes": 29,
       "blocks": [
         {
           "type": "text",
@@ -1427,6 +1721,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-05-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "부탁 앞에는 활용표에서 て형을 골라요",
+          "examples": [
+            {
+              "ja": "ここに来てください。",
+              "reading": "ここに きて ください。",
+              "meaning": "여기로 와 주세요."
+            },
+            {
+              "ja": "この本を読んでください。",
+              "reading": "この ほんを よんで ください。",
+              "meaning": "이 책을 읽어 주세요."
+            },
+            {
+              "ja": "これを使ってください。",
+              "reading": "これを つかって ください。",
+              "meaning": "이걸 써 주세요."
+            },
+            {
+              "ja": "この駅で降りてください。",
+              "reading": "この えきで おりて ください。",
+              "meaning": "이 역에서 내려 주세요."
+            },
+            {
+              "ja": "この薬を飲んでください。",
+              "reading": "この くすりを のんで ください。",
+              "meaning": "이 약을 먹어 주세요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-05-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "경험 표현 앞에는 た형을 골라요",
+          "examples": [
+            {
+              "ja": "ここに来たことがあります。",
+              "reading": "ここに きた ことが あります。",
+              "meaning": "여기에 와 본 적이 있어요."
+            },
+            {
+              "ja": "この本を読んだことがあります。",
+              "reading": "この ほんを よんだ ことが あります。",
+              "meaning": "이 책을 읽어 본 적이 있어요."
+            },
+            {
+              "ja": "これを使ったことがあります。",
+              "reading": "これを つかった ことが あります。",
+              "meaning": "이걸 써 본 적이 있어요."
+            },
+            {
+              "ja": "この駅で降りたことがあります。",
+              "reading": "この えきで おりた ことが あります。",
+              "meaning": "이 역에서 내려 본 적이 있어요."
+            },
+            {
+              "ja": "この薬を飲んだことがあります。",
+              "reading": "この くすりを のんだ ことが あります。",
+              "meaning": "이 약을 먹어 본 적이 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-05-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1470,7 +1838,7 @@
       "id": "lesson-06",
       "title": "하지 않아도 되는가, 꼭 해야 하는가",
       "goal": "안 해도 되는 일과 꼭 해야 하는 일을 부정형에서 만들어요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "table",
@@ -1586,6 +1954,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-06-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "하지 않아도 된다는 허용은 なくてもいい예요",
+          "examples": [
+            {
+              "ja": "今日は早く起きなくてもいいです。",
+              "reading": "きょうは はやく おきなくても いいです。",
+              "meaning": "오늘은 일찍 일어나지 않아도 돼요."
+            },
+            {
+              "ja": "今日は電話しなくてもいいです。",
+              "reading": "きょうは でんわ しなくても いいです。",
+              "meaning": "오늘은 전화하지 않아도 돼요."
+            },
+            {
+              "ja": "今日は書かなくてもいいです。",
+              "reading": "きょうは かかなくても いいです。",
+              "meaning": "오늘은 쓰지 않아도 돼요."
+            },
+            {
+              "ja": "今日は出かけなくてもいいです。",
+              "reading": "きょうは でかけなくても いいです。",
+              "meaning": "오늘은 외출하지 않아도 돼요."
+            },
+            {
+              "ja": "今日は学校に行かなくてもいいです。",
+              "reading": "きょうは がっこうに いかなくても いいです。",
+              "meaning": "오늘은 학교에 가지 않아도 돼요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-06-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "해야 한다는 의무는 なければなりません이에요",
+          "examples": [
+            {
+              "ja": "今日は早く起きなければなりません。",
+              "reading": "きょうは はやく おきなければ なりません。",
+              "meaning": "오늘은 일찍 일어나야 해요."
+            },
+            {
+              "ja": "今日は電話しなければなりません。",
+              "reading": "きょうは でんわ しなければ なりません。",
+              "meaning": "오늘은 전화해야 해요."
+            },
+            {
+              "ja": "今日は書かなければなりません。",
+              "reading": "きょうは かかなければ なりません。",
+              "meaning": "오늘은 써야 해요."
+            },
+            {
+              "ja": "今日は出かけなければなりません。",
+              "reading": "きょうは でかけなければ なりません。",
+              "meaning": "오늘은 외출해야 해요."
+            },
+            {
+              "ja": "今日は学校に行かなければなりません。",
+              "reading": "きょうは がっこうに いかなければ なりません。",
+              "meaning": "오늘은 학교에 가야 해요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-06-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1629,7 +2071,7 @@
       "id": "lesson-07",
       "title": "てみる·ておく·てある — 시도·준비·준비된 결과",
       "goal": "처음 해 보는 행동과 미리 준비하는 행동을 골라 표현해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "example",
@@ -1755,6 +2197,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-07-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "지금 하면서 어떤지 알아보는 것은 てみる예요",
+          "examples": [
+            {
+              "ja": "資料を読んでみます。",
+              "reading": "しりょうを よんで みます。",
+              "meaning": "자료를 읽어 볼게요."
+            },
+            {
+              "ja": "道を調べてみます。",
+              "reading": "みちを しらべて みます。",
+              "meaning": "길을 알아봐 볼게요."
+            },
+            {
+              "ja": "切符を買ってみます。",
+              "reading": "きっぷを かって みます。",
+              "meaning": "표를 사 볼게요."
+            },
+            {
+              "ja": "メモを書いてみます。",
+              "reading": "メモを かいて みます。",
+              "meaning": "메모를 써 볼게요."
+            },
+            {
+              "ja": "服を選んでみます。",
+              "reading": "ふくを えらんで みます。",
+              "meaning": "옷을 골라 볼게요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-07-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "나중을 위해 미리 하는 행동은 ておく예요",
+          "examples": [
+            {
+              "ja": "資料を読んでおきます。",
+              "reading": "しりょうを よんで おきます。",
+              "meaning": "미리 자료를 읽어 둘게요."
+            },
+            {
+              "ja": "道を調べておきます。",
+              "reading": "みちを しらべて おきます。",
+              "meaning": "미리 길을 알아봐 둘게요."
+            },
+            {
+              "ja": "切符を買っておきます。",
+              "reading": "きっぷを かって おきます。",
+              "meaning": "미리 표를 사 둘게요."
+            },
+            {
+              "ja": "メモを書いておきます。",
+              "reading": "メモを かいて おきます。",
+              "meaning": "미리 메모를 써 둘게요."
+            },
+            {
+              "ja": "服を選んでおきます。",
+              "reading": "ふくを えらんで おきます。",
+              "meaning": "미리 옷을 골라 둘게요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-07-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1798,7 +2314,7 @@
       "id": "lesson-08",
       "title": "た형으로 만드는 경험·조언·최근 완료",
       "goal": "같은 た형도 경험·조언·막 끝난 일에 맞는 표현을 붙여요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "text",
@@ -1888,6 +2404,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-08-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "경험은 た형＋ことがあります로 말해요",
+          "examples": [
+            {
+              "ja": "読み終わったことがあります。",
+              "reading": "よみおわった ことが あります。",
+              "meaning": "다 읽어 본 적이 있어요."
+            },
+            {
+              "ja": "コーヒーを飲んだことがあります。",
+              "reading": "コーヒーを のんだ ことが あります。",
+              "meaning": "커피를 마셔 본 적이 있어요."
+            },
+            {
+              "ja": "部屋を片づけたことがあります。",
+              "reading": "へやを かたづけた ことが あります。",
+              "meaning": "방을 치워 본 적이 있어요."
+            },
+            {
+              "ja": "この駅に着いたことがあります。",
+              "reading": "この えきに ついた ことが あります。",
+              "meaning": "이 역에 도착해 본 적이 있어요."
+            },
+            {
+              "ja": "パソコンを使ったことがあります。",
+              "reading": "パソコンを つかった ことが あります。",
+              "meaning": "컴퓨터를 써 본 적이 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-08-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "최근에 막 끝낸 일은 た형＋ばかり로 말해요",
+          "examples": [
+            {
+              "ja": "読み終わったばかりです。",
+              "reading": "よみおわった ばかりです。",
+              "meaning": "막 다 읽었어요."
+            },
+            {
+              "ja": "コーヒーを飲んだばかりです。",
+              "reading": "コーヒーを のんだ ばかりです。",
+              "meaning": "막 커피를 마셨어요."
+            },
+            {
+              "ja": "部屋を片づけたばかりです。",
+              "reading": "へやを かたづけた ばかりです。",
+              "meaning": "막 방을 치웠어요."
+            },
+            {
+              "ja": "この駅に着いたばかりです。",
+              "reading": "この えきに ついた ばかりです。",
+              "meaning": "막 이 역에 도착했어요."
+            },
+            {
+              "ja": "パソコンを使ったばかりです。",
+              "reading": "パソコンを つかった ばかりです。",
+              "meaning": "막 컴퓨터를 썼어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-08-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1931,7 +2521,7 @@
       "id": "lesson-09",
       "title": "たら — 조건 또는 앞 일이 끝난 뒤",
       "goal": "たら를 써서 앞 일이 끝난 뒤 할 행동을 말해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "text",
@@ -2018,6 +2608,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-09-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "앞의 일이 끝나는 시점을 たら로 잡아요",
+          "examples": [
+            {
+              "ja": "家に帰ったら、知らせてください。",
+              "reading": "いえに かえったら、しらせて ください。",
+              "meaning": "집에 돌아오면 알려 주세요."
+            },
+            {
+              "ja": "駅に着いたら、知らせてください。",
+              "reading": "えきに ついたら、しらせて ください。",
+              "meaning": "역에 도착하면 알려 주세요."
+            },
+            {
+              "ja": "仕事が終わったら、知らせてください。",
+              "reading": "しごとが おわったら、しらせて ください。",
+              "meaning": "일이 끝나면 알려 주세요."
+            },
+            {
+              "ja": "雨がやんだら、知らせてください。",
+              "reading": "あめが やんだら、しらせて ください。",
+              "meaning": "비가 그치면 알려 주세요."
+            },
+            {
+              "ja": "宿題ができたら、知らせてください。",
+              "reading": "しゅくだいが できたら、しらせて ください。",
+              "meaning": "숙제를 다 하면 알려 주세요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-09-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "앞 절이 끝난 다음 내가 할 일을 이을 수 있어요",
+          "examples": [
+            {
+              "ja": "家に帰ったら、電話します。",
+              "reading": "いえに かえったら、でんわ します。",
+              "meaning": "집에 돌아오면 전화할게요."
+            },
+            {
+              "ja": "駅に着いたら、電話します。",
+              "reading": "えきに ついたら、でんわ します。",
+              "meaning": "역에 도착하면 전화할게요."
+            },
+            {
+              "ja": "仕事が終わったら、電話します。",
+              "reading": "しごとが おわったら、でんわ します。",
+              "meaning": "일이 끝나면 전화할게요."
+            },
+            {
+              "ja": "雨がやんだら、電話します。",
+              "reading": "あめが やんだら、でんわ します。",
+              "meaning": "비가 그치면 전화할게요."
+            },
+            {
+              "ja": "宿題ができたら、電話します。",
+              "reading": "しゅくだいが できたら、でんわ します。",
+              "meaning": "숙제를 다 하면 전화할게요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-09-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -2061,7 +2725,7 @@
       "id": "lesson-10",
       "title": "수혜 표현은 다음 단원에서 시점을 잡는다",
       "goal": "도움을 누가 주고 누가 받는지 문장에서 찾아요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "text",
@@ -2151,6 +2815,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-10-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "친구가 도와줬다고 말하면 友達が와 くれる를 써요",
+          "examples": [
+            {
+              "ja": "友達が説明してくれました。",
+              "reading": "ともだちが せつめい して くれました。",
+              "meaning": "친구가 설명해 줬어요."
+            },
+            {
+              "ja": "友達が手伝ってくれました。",
+              "reading": "ともだちが てつだって くれました。",
+              "meaning": "친구가 도와 줬어요."
+            },
+            {
+              "ja": "友達が教えてくれました。",
+              "reading": "ともだちが おしえて くれました。",
+              "meaning": "친구가 알려 줬어요."
+            },
+            {
+              "ja": "友達が道を調べてくれました。",
+              "reading": "ともだちが みちを しらべて くれました。",
+              "meaning": "친구가 길을 알아봐 줬어요."
+            },
+            {
+              "ja": "友達が荷物を持ってくれました。",
+              "reading": "ともだちが にもつを もって くれました。",
+              "meaning": "친구가 짐을 들어 줬어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-10-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "도움을 받은 나의 쪽에서는 友達に와 もらう를 써요",
+          "examples": [
+            {
+              "ja": "友達に説明してもらいました。",
+              "reading": "ともだちに せつめい して もらいました。",
+              "meaning": "친구가 설명해 주는 도움을 받았어요."
+            },
+            {
+              "ja": "友達に手伝ってもらいました。",
+              "reading": "ともだちに てつだって もらいました。",
+              "meaning": "친구가 도와 주는 도움을 받았어요."
+            },
+            {
+              "ja": "友達に教えてもらいました。",
+              "reading": "ともだちに おしえて もらいました。",
+              "meaning": "친구가 알려 주는 도움을 받았어요."
+            },
+            {
+              "ja": "友達に道を調べてもらいました。",
+              "reading": "ともだちに みちを しらべて もらいました。",
+              "meaning": "친구가 길을 알아봐 주는 도움을 받았어요."
+            },
+            {
+              "ja": "友達に荷物を持ってもらいました。",
+              "reading": "ともだちに にもつを もって もらいました。",
+              "meaning": "친구가 짐을 들어 주는 도움을 받았어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-10-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -2194,7 +2932,7 @@
       "id": "practice",
       "title": "이해 확인과 말하기",
       "goal": "초대에 답하면서 사정과 다음 제안을 덧붙여요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "reflection",
@@ -2307,6 +3045,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "practice-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "먼저 사정을 말하면 거절의 이유가 보여요",
+          "examples": [
+            {
+              "ja": "仕事なんです。",
+              "reading": "しごとなんです。",
+              "meaning": "일이라서요."
+            },
+            {
+              "ja": "試験なんです。",
+              "reading": "しけんなんです。",
+              "meaning": "시험이라서요."
+            },
+            {
+              "ja": "授業なんです。",
+              "reading": "じゅぎょうなんです。",
+              "meaning": "수업이라서요."
+            },
+            {
+              "ja": "当番なんです。",
+              "reading": "とうばんなんです。",
+              "meaning": "당번이라서요."
+            },
+            {
+              "ja": "会議なんです。",
+              "reading": "かいぎなんです。",
+              "meaning": "회의이라서요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "다른 시간으로 약속을 잡을 수 있게 なら로 대안을 열어요",
+          "examples": [
+            {
+              "ja": "夜なら行けます。",
+              "reading": "よるなら いけます。",
+              "meaning": "저녁이라면 갈 수 있어요."
+            },
+            {
+              "ja": "明日なら行けます。",
+              "reading": "あしたなら いけます。",
+              "meaning": "내일이라면 갈 수 있어요."
+            },
+            {
+              "ja": "午後なら行けます。",
+              "reading": "ごごなら いけます。",
+              "meaning": "오후라면 갈 수 있어요."
+            },
+            {
+              "ja": "日曜日なら行けます。",
+              "reading": "にちようびなら いけます。",
+              "meaning": "일요일이라면 갈 수 있어요."
+            },
+            {
+              "ja": "そのあとなら行けます。",
+              "reading": "その あとなら いけます。",
+              "meaning": "그 뒤라면 갈 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "practice-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -2391,6 +3203,10 @@
     {
       "id": "chapter-practice-20261207",
       "label": "2026-12-07 장별 비교 예문과 해설"
+    },
+    {
+      "id": "worked-examples-20261207",
+      "label": "2026-12-07 학습용 기본·비교 예문"
     }
   ],
   "glossary": [
@@ -3096,6 +3912,24 @@
         "practice"
       ],
       "reason": "각 장의 대조표와 장면 판단 문제입니다."
+    },
+    {
+      "sourceId": "worked-examples-20261207",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "lesson-08",
+        "lesson-09",
+        "lesson-10",
+        "practice"
+      ],
+      "reason": "장별 문법을 두 가지 맥락이나 말끝으로 바꿔 보고 일본어·가나·뜻을 함께 익혀요."
     }
   ]
 }

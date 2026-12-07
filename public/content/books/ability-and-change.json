@@ -1,12 +1,12 @@
 {
   "id": "ability-and-change",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "subject": "japanese",
   "section": "일본어 19권",
   "title": "할 수 있는 일과 달라진 능력을 말해요",
   "subtitle": "가능형·ことができる·ようになる",
   "level": "기초",
-  "minutes": 97,
+  "minutes": 125,
   "coverColor": "#795544",
   "summary": "동사를 가능형으로 바꾸고 전에는 못 했지만 지금은 할 수 있게 된 일을 설명해요.",
   "objectives": [
@@ -20,7 +20,7 @@
       "id": "lesson-01",
       "title": "‘가요’와 ‘갈 수 있어요’는 달라요",
       "goal": "실제 행동과 행동이 가능한 상태를 다른 형태로 말해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "title": "일본어로 메뉴를 읽을 수 있어요?",
@@ -145,6 +145,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-01-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "무엇을 할지 정해서 말하면 보통 동사예요",
+          "examples": [
+            {
+              "ja": "明日は駅に行きます。",
+              "reading": "あしたは えきに いきます。",
+              "meaning": "내일은 역에 가요."
+            },
+            {
+              "ja": "明日は早く帰ります。",
+              "reading": "あしたは はやく かえります。",
+              "meaning": "내일은 일찍 돌아가요."
+            },
+            {
+              "ja": "明日は友達に会います。",
+              "reading": "あしたは ともだちに あいます。",
+              "meaning": "내일은 친구를 만나요."
+            },
+            {
+              "ja": "明日は車を使います。",
+              "reading": "あしたは くるまを つかいます。",
+              "meaning": "내일은 차를 써요."
+            },
+            {
+              "ja": "明日は写真を撮ります。",
+              "reading": "あしたは しゃしんを とります。",
+              "meaning": "내일은 사진을 찍어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-01-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "그날이라면 가능하다는 뜻이면 동사를 가능형으로 바꿔요",
+          "examples": [
+            {
+              "ja": "明日なら駅に行けます。",
+              "reading": "あしたなら えきに いけます。",
+              "meaning": "내일이라면 역에 갈 수 있어요."
+            },
+            {
+              "ja": "明日なら早く帰れます。",
+              "reading": "あしたなら はやく かえれます。",
+              "meaning": "내일이라면 일찍 돌아갈 수 있어요."
+            },
+            {
+              "ja": "明日なら友達に会えます。",
+              "reading": "あしたなら ともだちに あえます。",
+              "meaning": "내일이라면 친구를 만날 수 있어요."
+            },
+            {
+              "ja": "明日なら車を使えます。",
+              "reading": "あしたなら くるまを つかえます。",
+              "meaning": "내일이라면 차를 쓸 수 있어요."
+            },
+            {
+              "ja": "明日なら写真を撮れます。",
+              "reading": "あしたなら しゃしんを とれます。",
+              "meaning": "내일이라면 사진을 찍을 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-01-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -188,7 +262,7 @@
       "id": "lesson-02",
       "title": "명사＋できる, 행동＋ことができる도 있어요",
       "goal": "명사 뒤 できる와 행동 뒤 ことができる를 나눠 써요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "text",
@@ -299,6 +373,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-02-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "활동 이름은 바로 ができます에 이어요",
+          "examples": [
+            {
+              "ja": "ここでは水泳ができます。",
+              "reading": "ここでは すいえいが できます。",
+              "meaning": "여기서는 수영을 할 수 있어요."
+            },
+            {
+              "ja": "ここでは勉強ができます。",
+              "reading": "ここでは べんきょうが できます。",
+              "meaning": "여기서는 공부를 할 수 있어요."
+            },
+            {
+              "ja": "ここでは料理ができます。",
+              "reading": "ここでは りょうりが できます。",
+              "meaning": "여기서는 요리를 할 수 있어요."
+            },
+            {
+              "ja": "ここでは買い物ができます。",
+              "reading": "ここでは かいものが できます。",
+              "meaning": "여기서는 쇼핑을 할 수 있어요."
+            },
+            {
+              "ja": "ここでは運動ができます。",
+              "reading": "ここでは うんどうが できます。",
+              "meaning": "여기서는 운동을 할 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-02-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "동작을 묶을 때에는 こと를 붙여요",
+          "examples": [
+            {
+              "ja": "ここでは泳ぐことができます。",
+              "reading": "ここでは およぐ ことが できます。",
+              "meaning": "여기서는 헤엄칠 수 있어요."
+            },
+            {
+              "ja": "ここでは勉強することができます。",
+              "reading": "ここでは べんきょう する ことが できます。",
+              "meaning": "여기서는 공부할 수 있어요."
+            },
+            {
+              "ja": "ここでは料理することができます。",
+              "reading": "ここでは りょうり する ことが できます。",
+              "meaning": "여기서는 요리할 수 있어요."
+            },
+            {
+              "ja": "ここでは買い物をすることができます。",
+              "reading": "ここでは かいものを する ことが できます。",
+              "meaning": "여기서는 장 볼 수 있어요."
+            },
+            {
+              "ja": "ここでは運動することができます。",
+              "reading": "ここでは うんどう する ことが できます。",
+              "meaning": "여기서는 운동할 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-02-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -342,7 +490,7 @@
       "id": "lesson-03",
       "title": "1그룹은 마지막 소리를 え단으로 바꿔요",
       "goal": "1그룹 어미를 え단으로 바꿔 가능형을 만들어요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "text",
@@ -464,6 +612,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-03-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "1그룹 원형에서 마지막 소리를 확인해요",
+          "examples": [
+            {
+              "ja": "日本語を話す。",
+              "reading": "にほんごを はなす。",
+              "meaning": "일본어로 말한다."
+            },
+            {
+              "ja": "本を読む。",
+              "reading": "ほんを よむ。",
+              "meaning": "책을 읽는다."
+            },
+            {
+              "ja": "手紙を書く。",
+              "reading": "てがみを かく。",
+              "meaning": "편지를 쓴다."
+            },
+            {
+              "ja": "荷物を持つ。",
+              "reading": "にもつを もつ。",
+              "meaning": "짐을 든다."
+            },
+            {
+              "ja": "山に登る。",
+              "reading": "やまに のぼる。",
+              "meaning": "산에 오른다."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-03-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "끝을 え단으로 바꾸고 る를 붙이면 가능형이에요",
+          "examples": [
+            {
+              "ja": "日本語が話せる。",
+              "reading": "にほんごが はなせる。",
+              "meaning": "일본어로 말할 수 있다."
+            },
+            {
+              "ja": "本が読める。",
+              "reading": "ほんが よめる。",
+              "meaning": "책을 읽을 수 있다."
+            },
+            {
+              "ja": "手紙が書ける。",
+              "reading": "てがみが かける。",
+              "meaning": "편지를 쓸 수 있다."
+            },
+            {
+              "ja": "荷物が持てる。",
+              "reading": "にもつが もてる。",
+              "meaning": "짐을 들 수 있다."
+            },
+            {
+              "ja": "山に登れる。",
+              "reading": "やまに のぼれる。",
+              "meaning": "산에 오를 수 있다."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-03-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -507,7 +729,7 @@
       "id": "lesson-04",
       "title": "2그룹과 불규칙 동사는 따로 봐요",
       "goal": "2그룹과 する·来る의 가능형을 따로 익혀요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "text",
@@ -597,6 +819,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-04-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "사전형과 가능형의 달라진 부분을 소리 내어 읽어요",
+          "examples": [
+            {
+              "ja": "映画を見る。",
+              "reading": "えいがを みる。",
+              "meaning": "영화를 본다."
+            },
+            {
+              "ja": "魚を食べる。",
+              "reading": "さかなを たべる。",
+              "meaning": "생선을 먹는다."
+            },
+            {
+              "ja": "六時に起きる。",
+              "reading": "ろくじに おきる。",
+              "meaning": "여섯 시에 일어난다."
+            },
+            {
+              "ja": "明日来る。",
+              "reading": "あした くる。",
+              "meaning": "내일 온다."
+            },
+            {
+              "ja": "料理する。",
+              "reading": "りょうり する。",
+              "meaning": "요리한다."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-04-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "2그룹은 られる, 불규칙 동사는 こられる·できる예요",
+          "examples": [
+            {
+              "ja": "映画が見られる。",
+              "reading": "えいがが みられる。",
+              "meaning": "영화를 볼 수 있다."
+            },
+            {
+              "ja": "魚が食べられる。",
+              "reading": "さかなが たべられる。",
+              "meaning": "생선을 먹을 수 있다."
+            },
+            {
+              "ja": "六時に起きられる。",
+              "reading": "ろくじに おきられる。",
+              "meaning": "여섯 시에 일어날 수 있다."
+            },
+            {
+              "ja": "明日来られる。",
+              "reading": "あした こられる。",
+              "meaning": "내일 올 수 있다."
+            },
+            {
+              "ja": "料理できる。",
+              "reading": "りょうり できる。",
+              "meaning": "요리할 수 있다."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-04-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -640,7 +936,7 @@
       "id": "lesson-05",
       "title": "이번 표의 모든 동사를 읽어 봐요",
       "goal": "가능형 표에서 원형과 바뀐 소리를 짝지어 읽어요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "table",
@@ -834,6 +1130,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-05-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "같은 원형이라도 다른 끝소리와 그룹을 표에서 확인해요",
+          "examples": [
+            {
+              "ja": "靴を買う。",
+              "reading": "くつを かう。",
+              "meaning": "신발을 산다."
+            },
+            {
+              "ja": "電車に乗る。",
+              "reading": "でんしゃに のる。",
+              "meaning": "전철을 탄다."
+            },
+            {
+              "ja": "映画を見る。",
+              "reading": "えいがを みる。",
+              "meaning": "영화를 본다."
+            },
+            {
+              "ja": "薬を飲む。",
+              "reading": "くすりを のむ。",
+              "meaning": "약을 먹는다."
+            },
+            {
+              "ja": "荷物を入れる。",
+              "reading": "にもつを いれる。",
+              "meaning": "짐을 넣는다."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-05-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "예문으로 1그룹의 れる와 2그룹의 られる를 대조해요",
+          "examples": [
+            {
+              "ja": "靴が買える。",
+              "reading": "くつが かえる。",
+              "meaning": "신발을 살 수 있다."
+            },
+            {
+              "ja": "電車に乗れる。",
+              "reading": "でんしゃに のれる。",
+              "meaning": "전철을 탈 수 있다."
+            },
+            {
+              "ja": "映画が見られる。",
+              "reading": "えいがが みられる。",
+              "meaning": "영화를 볼 수 있다."
+            },
+            {
+              "ja": "薬が飲める。",
+              "reading": "くすりが のめる。",
+              "meaning": "약을 먹을 수 있다."
+            },
+            {
+              "ja": "荷物が入れられる。",
+              "reading": "にもつが いれられる。",
+              "meaning": "짐을 넣을 수 있다."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-05-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -877,7 +1247,7 @@
       "id": "lesson-06",
       "title": "‘할 수 있어요’에 ‘이제는’을 더해 볼게요",
       "goal": "가능형에 ようになりました를 붙여 새로 생긴 능력을 말해요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "example",
@@ -973,6 +1343,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-06-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "가능형을 ます로 쓰면 지금 할 수 있다는 뜻이에요",
+          "examples": [
+            {
+              "ja": "今は少し泳げます。",
+              "reading": "いまは すこし およげます。",
+              "meaning": "이제 조금 헤엄칠 수 있어요."
+            },
+            {
+              "ja": "今は漢字が読めます。",
+              "reading": "いまは かんじが よめます。",
+              "meaning": "이제 한자를 읽을 수 있어요."
+            },
+            {
+              "ja": "今は早く起きられます。",
+              "reading": "いまは はやく おきられます。",
+              "meaning": "이제 일찍 일어날 수 있어요."
+            },
+            {
+              "ja": "今は自転車に乗れます。",
+              "reading": "いまは じてんしゃに のれます。",
+              "meaning": "이제 자전거를 탈 수 있어요."
+            },
+            {
+              "ja": "今は日本語が話せます。",
+              "reading": "いまは にほんごが はなせます。",
+              "meaning": "이제 일본어로 말할 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-06-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "사전형에 ようになりました를 붙이면 달라진 능력이 보여요",
+          "examples": [
+            {
+              "ja": "少し泳げるようになりました。",
+              "reading": "すこし およげる ように なりました。",
+              "meaning": "조금 헤엄칠 수 있게 됐어요."
+            },
+            {
+              "ja": "漢字が読めるようになりました。",
+              "reading": "かんじが よめる ように なりました。",
+              "meaning": "한자를 읽을 수 있게 됐어요."
+            },
+            {
+              "ja": "早く起きられるようになりました。",
+              "reading": "はやく おきられる ように なりました。",
+              "meaning": "일찍 일어날 수 있게 됐어요."
+            },
+            {
+              "ja": "自転車に乗れるようになりました。",
+              "reading": "じてんしゃに のれる ように なりました。",
+              "meaning": "자전거를 탈 수 있게 됐어요."
+            },
+            {
+              "ja": "日本語が話せるようになりました。",
+              "reading": "にほんごが はなせる ように なりました。",
+              "meaning": "일본어로 말할 수 있게 됐어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-06-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1016,7 +1460,7 @@
       "id": "practice",
       "title": "이해 확인과 말하기",
       "goal": "가능한 일과 가능해진 일을 말하고 새 상황에 적용해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "reflection",
@@ -1135,6 +1579,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "practice-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "가능한 조건을 고를 때 なら를 써요",
+          "examples": [
+            {
+              "ja": "明日なら、会えます。",
+              "reading": "あしたなら、あえます。",
+              "meaning": "내일이라면 만날 수 있어요."
+            },
+            {
+              "ja": "午後なら、電話できます。",
+              "reading": "ごごなら、でんわ できます。",
+              "meaning": "오후라면 전화할 수 있어요."
+            },
+            {
+              "ja": "この道なら、歩いて行けます。",
+              "reading": "この みちなら、あるいて いけます。",
+              "meaning": "이 길이라면 걸어서 갈 수 있어요."
+            },
+            {
+              "ja": "この機械なら、印刷できます。",
+              "reading": "この きかいなら、いんさつ できます。",
+              "meaning": "이 기계라면 인쇄할 수 있어요."
+            },
+            {
+              "ja": "土曜日なら、手伝えます。",
+              "reading": "どようびなら、てつだえます。",
+              "meaning": "토요일이라면 도울 수 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "같은 조건에서 어렵다는 답은 가능형을 부정으로 끝내요",
+          "examples": [
+            {
+              "ja": "明日なら、会えません。",
+              "reading": "あしたなら、あえません。",
+              "meaning": "내일이라면 만날 수 없어요."
+            },
+            {
+              "ja": "午後なら、電話できません。",
+              "reading": "ごごなら、でんわ できません。",
+              "meaning": "오후라면 전화할 수 없어요."
+            },
+            {
+              "ja": "この道なら、歩いて行けません。",
+              "reading": "この みちなら、あるいて いけません。",
+              "meaning": "이 길이라면 걸어서 갈 수 없어요."
+            },
+            {
+              "ja": "この機械なら、印刷できません。",
+              "reading": "この きかいなら、いんさつ できません。",
+              "meaning": "이 기계라면 인쇄할 수 없어요."
+            },
+            {
+              "ja": "土曜日なら、手伝えません。",
+              "reading": "どようびなら、てつだえません。",
+              "meaning": "토요일이라면 도울 수 없어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "practice-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1203,6 +1721,10 @@
     {
       "id": "chapter-practice-20261207",
       "label": "2026-12-07 장별 비교 예문과 해설"
+    },
+    {
+      "id": "worked-examples-20261207",
+      "label": "2026-12-07 학습용 기본·비교 예문"
     }
   ],
   "glossary": [
@@ -1500,6 +2022,20 @@
         "practice"
       ],
       "reason": "각 장의 대조표와 장면 판단 문제입니다."
+    },
+    {
+      "sourceId": "worked-examples-20261207",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "practice"
+      ],
+      "reason": "장별 문법을 두 가지 맥락이나 말끝으로 바꿔 보고 일본어·가나·뜻을 함께 익혀요."
     }
   ]
 }

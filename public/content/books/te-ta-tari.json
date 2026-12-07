@@ -1,12 +1,12 @@
 {
   "id": "te-ta-tari",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "subject": "japanese",
   "section": "일본어 7권",
   "title": "행동을 이어 말하고 예를 들어요",
   "subtitle": "て형·た형·たり·ながら",
   "level": "입문",
-  "minutes": 131,
+  "minutes": 162,
   "coverColor": "#795544",
   "summary": "행동의 순서와 동시 진행을 말하고 하루에 하는 일의 예를 들어요.",
   "objectives": [
@@ -20,7 +20,7 @@
       "id": "lesson-01",
       "title": "て형은 뒤 문법을 연결하는 발판이다",
       "goal": "동사의 て형으로 부탁을 만들어 봐요.",
-      "minutes": 20,
+      "minutes": 24,
       "blocks": [
         {
           "title": "쉬는 날에는 뭘 해요?",
@@ -375,6 +375,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-01-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "끝소리가 다른 동사의 사전형을 확인해요",
+          "examples": [
+            {
+              "ja": "名前を書く。",
+              "reading": "なまえを かく。",
+              "meaning": "이름을 쓰다."
+            },
+            {
+              "ja": "ここで待つ。",
+              "reading": "ここで まつ。",
+              "meaning": "여기서 기다리다."
+            },
+            {
+              "ja": "本を読む。",
+              "reading": "ほんを よむ。",
+              "meaning": "책을 읽다."
+            },
+            {
+              "ja": "それを見る。",
+              "reading": "それを みる。",
+              "meaning": "그것을 보다."
+            },
+            {
+              "ja": "ここに来る。",
+              "reading": "ここに くる。",
+              "meaning": "여기로 오다."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-01-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "て형 뒤에 ください가 와요",
+          "examples": [
+            {
+              "ja": "名前を書いてください。",
+              "reading": "なまえを かいて ください。",
+              "meaning": "이름을 써 주세요."
+            },
+            {
+              "ja": "ここで待ってください。",
+              "reading": "ここで まって ください。",
+              "meaning": "여기서 기다려 주세요."
+            },
+            {
+              "ja": "本を読んでください。",
+              "reading": "ほんを よんで ください。",
+              "meaning": "책을 읽어 주세요."
+            },
+            {
+              "ja": "それを見てください。",
+              "reading": "それを みて ください。",
+              "meaning": "그것을 봐 주세요."
+            },
+            {
+              "ja": "ここに来てください。",
+              "reading": "ここに きて ください。",
+              "meaning": "여기로 와 주세요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-01-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -418,7 +492,7 @@
       "id": "lesson-02",
       "title": "て형으로 행동을 연결하면 마지막이 시간을 정한다",
       "goal": "여러 행동을 て형으로 묶고 끝에서 과거를 표시해요.",
-      "minutes": 16,
+      "minutes": 20,
       "blocks": [
         {
           "type": "example",
@@ -579,6 +653,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-02-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "첫 행동은 て형, 끝 행동이 시간과 정중함을 말해요",
+          "examples": [
+            {
+              "ja": "家に帰って、晩ご飯を食べます。",
+              "reading": "いえに かえって、ばんごはんを たべます。",
+              "meaning": "집에 돌아가서 저녁을 먹어요."
+            },
+            {
+              "ja": "駅に行って、切符を買います。",
+              "reading": "えきに いって、きっぷを かいます。",
+              "meaning": "역에 가서 표를 사요."
+            },
+            {
+              "ja": "窓を開けて、外を見ます。",
+              "reading": "まどを あけて、そとを みます。",
+              "meaning": "창문을 열고 밖을 봐요."
+            },
+            {
+              "ja": "本を開いて、名前を書きます。",
+              "reading": "ほんを ひらいて、なまえを かきます。",
+              "meaning": "책을 펴서 이름을 적어요."
+            },
+            {
+              "ja": "公園へ行って、写真を撮ります。",
+              "reading": "こうえんへ いって、しゃしんを とります。",
+              "meaning": "공원에 가서 사진을 찍어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-02-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "앞말이 그대로여도 마지막이 ました면 지난 일이에요",
+          "examples": [
+            {
+              "ja": "家に帰って、晩ご飯を食べました。",
+              "reading": "いえに かえって、ばんごはんを たべました。",
+              "meaning": "집에 돌아가서 저녁을 먹었어요."
+            },
+            {
+              "ja": "駅に行って、切符を買いました。",
+              "reading": "えきに いって、きっぷを かいました。",
+              "meaning": "역에 가서 표를 샀어요."
+            },
+            {
+              "ja": "窓を開けて、外を見ました。",
+              "reading": "まどを あけて、そとを みました。",
+              "meaning": "창문을 열고 밖을 봤어요."
+            },
+            {
+              "ja": "本を開いて、名前を書きました。",
+              "reading": "ほんを ひらいて、なまえを かきました。",
+              "meaning": "책을 펴서 이름을 적었어요."
+            },
+            {
+              "ja": "公園へ行って、写真を撮りました。",
+              "reading": "こうえんへ いって、しゃしんを とりました。",
+              "meaning": "공원에 가서 사진을 찍었어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-02-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -622,7 +770,7 @@
       "id": "lesson-03",
       "title": "ている — 지금 하는 중인가, 상태가 이어지는가",
       "goal": "동사와 상황을 보고 ている가 진행인지 결과 상태인지 구별해요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "example",
@@ -718,6 +866,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-03-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "사람이 하는 동작을 보고 진행을 전해요",
+          "examples": [
+            {
+              "ja": "ドアを開けています。",
+              "reading": "ドアを あけて います。",
+              "meaning": "문을 여는 중이에요."
+            },
+            {
+              "ja": "窓を閉めています。",
+              "reading": "まどを しめて います。",
+              "meaning": "창문을 닫는 중이에요."
+            },
+            {
+              "ja": "電気をつけています。",
+              "reading": "でんきを つけて います。",
+              "meaning": "전등을 켜는 중이에요."
+            },
+            {
+              "ja": "車を止めています。",
+              "reading": "くるまを とめて います。",
+              "meaning": "차를 세우는 중이에요."
+            },
+            {
+              "ja": "野菜を切っています。",
+              "reading": "やさいを きって います。",
+              "meaning": "채소를 써는 중이에요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-03-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "뒤 예문은 지금 보이는 결과를 전해요",
+          "examples": [
+            {
+              "ja": "ドアが開いています。",
+              "reading": "ドアが あいて います。",
+              "meaning": "문이 열려 있어요."
+            },
+            {
+              "ja": "窓が閉まっています。",
+              "reading": "まどが しまって います。",
+              "meaning": "창문이 닫혀 있어요."
+            },
+            {
+              "ja": "電気がついています。",
+              "reading": "でんきが ついて います。",
+              "meaning": "전등이 켜져 있어요."
+            },
+            {
+              "ja": "車が止まっています。",
+              "reading": "くるまが とまって います。",
+              "meaning": "차가 서 있어요."
+            },
+            {
+              "ja": "野菜が切ってあります。",
+              "reading": "やさいが きって あります。",
+              "meaning": "채소가 썰어져 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-03-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -761,7 +983,7 @@
       "id": "lesson-04",
       "title": "ながら — 같은 사람이 두 행동을 동시에 한다",
       "goal": "같은 사람의 두 행동을 ながら로 한 문장에 담아요.",
-      "minutes": 13,
+      "minutes": 16,
       "blocks": [
         {
           "type": "text",
@@ -848,6 +1070,75 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-04-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "ながら 뒤에 중심 행동을 둬요",
+          "examples": [
+            {
+              "ja": "音楽を聞きながら歩きます。",
+              "reading": "おんがくを ききながら あるきます。",
+              "meaning": "음악을 들으면서 걸어요."
+            },
+            {
+              "ja": "ニュースを見ながら朝ご飯を食べます。",
+              "reading": "ニュースを みながら あさごはんを たべます。",
+              "meaning": "뉴스를 보면서 아침을 먹어요."
+            },
+            {
+              "ja": "テレビを見ながらお茶を飲みます。",
+              "reading": "テレビを みながら おちゃを のみます。",
+              "meaning": "텔레비전을 보면서 차를 마셔요."
+            },
+            {
+              "ja": "地図を見ながら歩きます。",
+              "reading": "ちずを みながら あるきます。",
+              "meaning": "지도를 보면서 걸어요."
+            },
+            {
+              "ja": "ラジオを聞きながら料理します。",
+              "reading": "ラジオを ききながら りょうり します。",
+              "meaning": "라디오를 들으면서 요리를 해요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-04-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "주된 목적이 바뀌면 순서도 바꿀 수 있어요",
+          "examples": [
+            {
+              "ja": "歩きながら音楽を聞きます。",
+              "reading": "あるきながら おんがくを ききます。",
+              "meaning": "걸으면서 음악을 들어요."
+            },
+            {
+              "ja": "お茶を飲みながらテレビを見ます。",
+              "reading": "おちゃを のみながら テレビを みます。",
+              "meaning": "차를 마시면서 텔레비전을 봐요."
+            },
+            {
+              "ja": "歩きながら地図を見ます。",
+              "reading": "あるきながら ちずを みます。",
+              "meaning": "걸으면서 지도를 봐요."
+            },
+            {
+              "ja": "料理しながらラジオを聞きます。",
+              "reading": "りょうり しながら ラジオを ききます。",
+              "meaning": "요리를 하면서 라디오를 들어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-04-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -891,7 +1182,7 @@
       "id": "lesson-05",
       "title": "たり — 실제 행동을 전부 나열하는 것이 아니다",
       "goal": "하루에 한 일 중 대표적인 행동을 たり로 골라 말해요.",
-      "minutes": 16,
+      "minutes": 20,
       "blocks": [
         {
           "type": "text",
@@ -1037,6 +1328,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-05-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "たり로 한 행동은 여러 일 중 한 가지예요",
+          "examples": [
+            {
+              "ja": "休みの日は本を読んだりします。",
+              "reading": "やすみの ひは ほんを よんだり します。",
+              "meaning": "쉬는 날에는 책을 읽기도 해요."
+            },
+            {
+              "ja": "休みの日は映画を見たりします。",
+              "reading": "やすみの ひは えいがを みたり します。",
+              "meaning": "쉬는 날에는 영화를 보기도 해요."
+            },
+            {
+              "ja": "休みの日は料理をしたりします。",
+              "reading": "やすみの ひは りょうりを したり します。",
+              "meaning": "쉬는 날에는 요리를 하기도 해요."
+            },
+            {
+              "ja": "休みの日は公園に行ったりします。",
+              "reading": "やすみの ひは こうえんに いったり します。",
+              "meaning": "쉬는 날에는 공원에 가기도 해요."
+            },
+            {
+              "ja": "休みの日は写真を撮ったりします。",
+              "reading": "やすみの ひは しゃしんを とったり します。",
+              "meaning": "쉬는 날에는 사진을 찍기도 해요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-05-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "지난 휴일이면 끝의 しました로 시점을 전해요",
+          "examples": [
+            {
+              "ja": "昨日は本を読んだりしました。",
+              "reading": "きのうは ほんを よんだり しました。",
+              "meaning": "어제는 책을 읽기도 했어요."
+            },
+            {
+              "ja": "昨日は映画を見たりしました。",
+              "reading": "きのうは えいがを みたり しました。",
+              "meaning": "어제는 영화를 보기도 했어요."
+            },
+            {
+              "ja": "昨日は料理をしたりしました。",
+              "reading": "きのうは りょうりを したり しました。",
+              "meaning": "어제는 요리를 하기도 했어요."
+            },
+            {
+              "ja": "昨日は公園に行ったりしました。",
+              "reading": "きのうは こうえんに いったり しました。",
+              "meaning": "어제는 공원에 가기도 했어요."
+            },
+            {
+              "ja": "昨日は写真を撮ったりしました。",
+              "reading": "きのうは しゃしんを とったり しました。",
+              "meaning": "어제는 사진을 찍기도 했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-05-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1080,7 +1445,7 @@
       "id": "lesson-06",
       "title": "착용 동사는 부위와 물건에 맞춘다",
       "goal": "몸의 부위에 맞춰 입는 동사와 신는 동사를 골라요.",
-      "minutes": 23,
+      "minutes": 27,
       "blocks": [
         {
           "type": "table",
@@ -1380,6 +1745,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-06-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "무엇을 입고 쓰는지 물건과 동사를 짝지어 읽어요",
+          "examples": [
+            {
+              "ja": "出かける前に帽子をかぶります。",
+              "reading": "でかける まえに ぼうしを かぶります。",
+              "meaning": "외출 전에 모자를 써요."
+            },
+            {
+              "ja": "出かける前に眼鏡をかけます。",
+              "reading": "でかける まえに めがねを かけます。",
+              "meaning": "외출 전에 안경을 써요."
+            },
+            {
+              "ja": "出かける前に靴を履きます。",
+              "reading": "でかける まえに くつを はきます。",
+              "meaning": "외출 전에 신발을 신어요."
+            },
+            {
+              "ja": "出かける前にコートを着ます。",
+              "reading": "でかける まえに コートを きます。",
+              "meaning": "외출 전에 코트를 입어요."
+            },
+            {
+              "ja": "出かける前にネクタイをします。",
+              "reading": "でかける まえに ネクタイを します。",
+              "meaning": "외출 전에 넥타이를 매요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-06-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "ています가 행동 이후의 착용 상태를 보여 줘요",
+          "examples": [
+            {
+              "ja": "外では帽子をかぶっています。",
+              "reading": "そとでは ぼうしを かぶって います。",
+              "meaning": "밖에서는 모자를 쓰고 있어요."
+            },
+            {
+              "ja": "外では眼鏡をかけています。",
+              "reading": "そとでは めがねを かけて います。",
+              "meaning": "밖에서는 안경을 쓰고 있어요."
+            },
+            {
+              "ja": "外では靴を履いています。",
+              "reading": "そとでは くつを はいて います。",
+              "meaning": "밖에서는 신발을 신고 있어요."
+            },
+            {
+              "ja": "外ではコートを着ています。",
+              "reading": "そとでは コートを きて います。",
+              "meaning": "밖에서는 코트를 입고 있어요."
+            },
+            {
+              "ja": "外ではネクタイをしています。",
+              "reading": "そとでは ネクタイを して います。",
+              "meaning": "밖에서는 넥타이를 매고 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-06-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1423,7 +1862,7 @@
       "id": "lesson-07",
       "title": "원문 긴 답변에서 시제 확인하기",
       "goal": "긴 답변을 나눠 읽으며 각 문장의 시간과 습관을 확인해요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "text",
@@ -1513,6 +1952,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-07-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "긴 답변에서 昨日와 ました가 지난 일을 표시해요",
+          "examples": [
+            {
+              "ja": "昨日は家で本を読みました。",
+              "reading": "きのうは いえで ほんを よみました。",
+              "meaning": "어제는 집에서 책을 읽었어요."
+            },
+            {
+              "ja": "昨日は家で映画を見ました。",
+              "reading": "きのうは いえで えいがを みました。",
+              "meaning": "어제는 집에서 영화를 봤어요."
+            },
+            {
+              "ja": "昨日は家で料理をしました。",
+              "reading": "きのうは いえで りょうりを しました。",
+              "meaning": "어제는 집에서 요리했어요."
+            },
+            {
+              "ja": "昨日は家で音楽を聞きました。",
+              "reading": "きのうは いえで おんがくを ききました。",
+              "meaning": "어제는 집에서 음악을 들었어요."
+            },
+            {
+              "ja": "昨日は家でゲームをしました。",
+              "reading": "きのうは いえで ゲームを しました。",
+              "meaning": "어제는 집에서 게임했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-07-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "普段は와 ます를 쓰면 평소 생활로 바뀌어요",
+          "examples": [
+            {
+              "ja": "普段は家で本を読みます。",
+              "reading": "ふだんは いえで ほんを よみます。",
+              "meaning": "평소에는 집에서 책을 읽어요."
+            },
+            {
+              "ja": "普段は家で映画を見ます。",
+              "reading": "ふだんは いえで えいがを みます。",
+              "meaning": "평소에는 집에서 영화를 봐요."
+            },
+            {
+              "ja": "普段は家で料理をします。",
+              "reading": "ふだんは いえで りょうりを します。",
+              "meaning": "평소에는 집에서 요리해요."
+            },
+            {
+              "ja": "普段は家で音楽を聞きます。",
+              "reading": "ふだんは いえで おんがくを ききます。",
+              "meaning": "평소에는 집에서 음악을 들어요."
+            },
+            {
+              "ja": "普段は家でゲームをします。",
+              "reading": "ふだんは いえで ゲームを します。",
+              "meaning": "평소에는 집에서 게임해요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-07-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1556,7 +2069,7 @@
       "id": "practice",
       "title": "이해 확인과 말하기",
       "goal": "순서는 て, 몇 가지 활동의 예는 たり로 골라 말해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "reflection",
@@ -1645,6 +2158,80 @@
           ],
           "sourceIds": [
             "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "앞에 한 일을 て형으로 붙여 순서를 보여 줘요",
+          "examples": [
+            {
+              "ja": "朝ご飯を食べて、出かけました。",
+              "reading": "あさごはんを たべて、でかけました。",
+              "meaning": "아침을 먹고 외출했어요."
+            },
+            {
+              "ja": "窓を閉めて、出かけました。",
+              "reading": "まどを しめて、でかけました。",
+              "meaning": "창문을 닫고 외출했어요."
+            },
+            {
+              "ja": "靴を履いて、出かけました。",
+              "reading": "くつを はいて、でかけました。",
+              "meaning": "신발을 신고 외출했어요."
+            },
+            {
+              "ja": "本をかばんに入れて、出かけました。",
+              "reading": "ほんを かばんに いれて、でかけました。",
+              "meaning": "책을 가방에 넣고 외출했어요."
+            },
+            {
+              "ja": "友達に電話して、出かけました。",
+              "reading": "ともだちに でんわ して、でかけました。",
+              "meaning": "친구에게 전화하고 외출했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "여러 일 중 예라면 たり를 붙여 골라 말해요",
+          "examples": [
+            {
+              "ja": "朝ご飯を食べたりしました。",
+              "reading": "あさごはんを たべたり しました。",
+              "meaning": "아침을 먹기도 했어요."
+            },
+            {
+              "ja": "窓を閉めたりしました。",
+              "reading": "まどを しめたり しました。",
+              "meaning": "창문을 닫기도 했어요."
+            },
+            {
+              "ja": "靴を履いたりしました。",
+              "reading": "くつを はいたり しました。",
+              "meaning": "신발을 신기도 했어요."
+            },
+            {
+              "ja": "本をかばんに入れたりしました。",
+              "reading": "ほんを かばんに いれたり しました。",
+              "meaning": "책을 가방에 넣기도 했어요."
+            },
+            {
+              "ja": "友達に電話したりしました。",
+              "reading": "ともだちに でんわ したり しました。",
+              "meaning": "친구에게 전화하기도 했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
           ],
           "provenance": "supplement"
         },
@@ -1741,6 +2328,10 @@
     {
       "id": "chapter-practice-20261207",
       "label": "2026-12-07 장별 비교 예문과 해설"
+    },
+    {
+      "id": "worked-examples-20261207",
+      "label": "2026-12-07 학습용 기본·비교 예문"
     }
   ],
   "glossary": [
@@ -2349,6 +2940,21 @@
         "practice"
       ],
       "reason": "각 장의 대조표와 장면 판단 문제입니다."
+    },
+    {
+      "sourceId": "worked-examples-20261207",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "장별 문법을 두 가지 맥락이나 말끝으로 바꿔 보고 일본어·가나·뜻을 함께 익혀요."
     }
   ]
 }

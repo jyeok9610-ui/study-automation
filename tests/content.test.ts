@@ -8,6 +8,21 @@ import { parseReading } from '../src/lib/storage.ts';
 const book=JSON.parse(fs.readFileSync(path.resolve('public/content/books/first-sentences.json'),'utf8'));
 const library=LibrarySchema.parse(JSON.parse(fs.readFileSync(path.resolve('public/content/library.json'),'utf8')));
 
+test('일본어 4~20권은 매 장의 본문에 읽기와 뜻이 있는 예문을 10개 이상 제공한다',()=>{
+ const japanese=library.books.filter(summary=>summary.subject==='japanese');
+ for(const summary of japanese.slice(3)){
+  const book=validateBook(JSON.parse(fs.readFileSync(path.join('public/content/books',summary.id+'.json'),'utf8')));
+  for(const page of book.pages){
+   const examples=page.blocks.filter(block=>block.type!=='reflection').flatMap(block=>block.examples??[]);
+   const complete=examples.filter(example=>example.ja.trim()&&example.reading.trim()&&/\p{Script=Hangul}/u.test(example.meaning));
+   const distinct=new Set(complete.map(example=>example.ja.normalize('NFKC').replace(/[\s。、！？.,?!]/gu,'')));
+   assert.ok(distinct.size>=10,book.id+'/'+page.id+' / '+distinct.size);
+   const added=page.blocks.filter(block=>block.id.startsWith(page.id+'-worked-'));
+   assert.ok(added.length&&added.every(block=>block.type==='example'&&block.text?.trim()),book.id+'/'+page.id);
+  }
+ }
+});
+
 test('재편집된 모든 일본어 장에 가나·뜻 대조표와 판단 해설이 있다',()=>{
  const reviewed=library.books.filter(summary=>summary.subject==='japanese').slice(3).filter(summary=>summary.id!=='verbs-and-routines');
  for(const summary of reviewed){

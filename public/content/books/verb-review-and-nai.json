@@ -1,12 +1,12 @@
 {
   "id": "verb-review-and-nai",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "subject": "japanese",
   "section": "일본어 9권",
   "title": "하지 않는 행동과 부탁을 말해요",
   "subtitle": "ない형·ないで·なくて",
   "level": "입문",
-  "minutes": 117,
+  "minutes": 148,
   "coverColor": "#72536F",
   "summary": "동사를 부정형으로 바꾸고 부탁, 동반 상황, 이유를 구별해요.",
   "objectives": [
@@ -20,7 +20,7 @@
       "id": "lesson-01",
       "title": "ない형은 부정 문장과 다음 문법의 출발점",
       "goal": "1그룹과 2그룹을 구별해 ない형을 만들어요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "title": "설탕 없이 마셔요?",
@@ -149,6 +149,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-01-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "사전형의 마지막 소리와 그룹을 찾아요",
+          "examples": [
+            {
+              "ja": "手紙を書く。",
+              "reading": "てがみを かく。",
+              "meaning": "편지를 쓰다."
+            },
+            {
+              "ja": "本を読む。",
+              "reading": "ほんを よむ。",
+              "meaning": "책을 읽다."
+            },
+            {
+              "ja": "外で遊ぶ。",
+              "reading": "そとで あそぶ。",
+              "meaning": "밖에서 놀다."
+            },
+            {
+              "ja": "朝ご飯を食べる。",
+              "reading": "あさごはんを たべる。",
+              "meaning": "아침을 먹다."
+            },
+            {
+              "ja": "夜に起きる。",
+              "reading": "よるに おきる。",
+              "meaning": "밤에 일어나다."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-01-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "1그룹은 끝소리를 바꾸고 2그룹은 る를 빼요",
+          "examples": [
+            {
+              "ja": "手紙を書かない。",
+              "reading": "てがみを かかない。",
+              "meaning": "편지를 쓰지 않는다."
+            },
+            {
+              "ja": "本を読まない。",
+              "reading": "ほんを よまない。",
+              "meaning": "책을 읽지 않는다."
+            },
+            {
+              "ja": "外で遊ばない。",
+              "reading": "そとで あそばない。",
+              "meaning": "밖에서 놀지 않는다."
+            },
+            {
+              "ja": "朝ご飯を食べない。",
+              "reading": "あさごはんを たべない。",
+              "meaning": "아침을 먹지 않는다."
+            },
+            {
+              "ja": "夜に起きない。",
+              "reading": "よるに おきない。",
+              "meaning": "밤에 일어나지 않는다."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-01-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -192,7 +266,7 @@
       "id": "lesson-02",
       "title": "현재 부정·과거 부정·연결을 따로 본다",
       "goal": "‘안 해요’와 ‘안 했어요’의 부정 끝을 바꿔 봐요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "table",
@@ -308,6 +382,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-02-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "ないです는 현재나 예정의 부정을 말해요",
+          "examples": [
+            {
+              "ja": "今日はテレビを見ないです。",
+              "reading": "きょうは テレビを みないです。",
+              "meaning": "오늘은 텔레비전을 보지 않아요."
+            },
+            {
+              "ja": "今日は朝ご飯を食べないです。",
+              "reading": "きょうは あさごはんを たべないです。",
+              "meaning": "오늘은 아침을 먹지 않아요."
+            },
+            {
+              "ja": "今日は会社に行かないです。",
+              "reading": "きょうは かいしゃに いかないです。",
+              "meaning": "오늘은 회사에 가지 않아요."
+            },
+            {
+              "ja": "今日は外で遊ばないです。",
+              "reading": "きょうは そとで あそばないです。",
+              "meaning": "오늘은 밖에서 놀지 않아요."
+            },
+            {
+              "ja": "今日はパンを買わないです。",
+              "reading": "きょうは パンを かわないです。",
+              "meaning": "오늘은 빵을 사지 않아요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-02-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "なかったです는 지나간 일의 부정이에요",
+          "examples": [
+            {
+              "ja": "昨日はテレビを見なかったです。",
+              "reading": "きのうは テレビを みなかったです。",
+              "meaning": "어제는 텔레비전을 보지 않았어요."
+            },
+            {
+              "ja": "昨日は朝ご飯を食べなかったです。",
+              "reading": "きのうは あさごはんを たべなかったです。",
+              "meaning": "어제는 아침을 먹지 않았어요."
+            },
+            {
+              "ja": "昨日は会社に行かなかったです。",
+              "reading": "きのうは かいしゃに いかなかったです。",
+              "meaning": "어제는 회사에 가지 않았어요."
+            },
+            {
+              "ja": "昨日は外で遊ばなかったです。",
+              "reading": "きのうは そとで あそばなかったです。",
+              "meaning": "어제는 밖에서 놀지 않았어요."
+            },
+            {
+              "ja": "昨日はパンを買わなかったです。",
+              "reading": "きのうは パンを かわなかったです。",
+              "meaning": "어제는 빵을 사지 않았어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-02-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -351,7 +499,7 @@
       "id": "lesson-03",
       "title": "ないで와 なくて는 바꿔 끼우기만 하는 꼬리가 아니다",
       "goal": "‘하지 않고’와 ‘하지 못해’를 문장 관계에 맞춰 골라요.",
-      "minutes": 13,
+      "minutes": 16,
       "blocks": [
         {
           "type": "example",
@@ -477,6 +625,75 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-03-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "ないで는 앞 행동을 하지 않은 채 움직였음을 말해요",
+          "examples": [
+            {
+              "ja": "何も食べないで出かけました。",
+              "reading": "なにも たべないで でかけました。",
+              "meaning": "아무것도 먹지 않고 외출했어요."
+            },
+            {
+              "ja": "地図を持たないで出かけました。",
+              "reading": "ちずを もたないで でかけました。",
+              "meaning": "지도를 챙기지 않고 외출했어요."
+            },
+            {
+              "ja": "スマホを持たないで出かけました。",
+              "reading": "スマホを もたないで でかけました。",
+              "meaning": "휴대전화를 챙기지 않고 외출했어요."
+            },
+            {
+              "ja": "鍵を掛けないで出かけました。",
+              "reading": "かぎを かけないで でかけました。",
+              "meaning": "문을 잠그지 않고 외출했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-03-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "なくて가 앞의 사정과 뒤의 곤란함을 이어요",
+          "examples": [
+            {
+              "ja": "傘を持たなくて困りました。",
+              "reading": "かさを もたなくて こまりました。",
+              "meaning": "우산을 챙기지 않아서 곤란했어요."
+            },
+            {
+              "ja": "何も食べなくて困りました。",
+              "reading": "なにも たべなくて こまりました。",
+              "meaning": "아무것도 먹지 않아서 곤란했어요."
+            },
+            {
+              "ja": "地図を持たなくて困りました。",
+              "reading": "ちずを もたなくて こまりました。",
+              "meaning": "지도를 챙기지 않아서 곤란했어요."
+            },
+            {
+              "ja": "スマホを持たなくて困りました。",
+              "reading": "スマホを もたなくて こまりました。",
+              "meaning": "휴대전화를 챙기지 않아서 곤란했어요."
+            },
+            {
+              "ja": "鍵を掛けなくて困りました。",
+              "reading": "かぎを かけなくて こまりました。",
+              "meaning": "문을 잠그지 않아서 곤란했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-03-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -520,7 +737,7 @@
       "id": "lesson-04",
       "title": "하지 말라는 부탁과 규칙상 금지",
       "goal": "부탁할 때의 ないでください와 규칙을 알리는 금지를 구별해요.",
-      "minutes": 18,
+      "minutes": 22,
       "blocks": [
         {
           "type": "example",
@@ -691,6 +908,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-04-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "직접 하지 말아 달라면 ないでください를 써요",
+          "examples": [
+            {
+              "ja": "ここでは走らないでください。",
+              "reading": "ここでは はしらないで ください。",
+              "meaning": "여기서는 뛰지 말아 주세요."
+            },
+            {
+              "ja": "ここでは写真を撮らないでください。",
+              "reading": "ここでは しゃしんを とらないで ください。",
+              "meaning": "여기서는 사진을 찍지 말아 주세요."
+            },
+            {
+              "ja": "ここでは食べないでください。",
+              "reading": "ここでは たべないで ください。",
+              "meaning": "여기서는 먹지 말아 주세요."
+            },
+            {
+              "ja": "ここでは電話をかけないでください。",
+              "reading": "ここでは でんわを かけないで ください。",
+              "meaning": "여기서는 전화를 걸지 말아 주세요."
+            },
+            {
+              "ja": "ここでは荷物を置かないでください。",
+              "reading": "ここでは にもつを おかないで ください。",
+              "meaning": "여기서는 짐을 놓지 말아 주세요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-04-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "안 된다는 규칙은 てはいけません으로 알려요",
+          "examples": [
+            {
+              "ja": "ここでは走ってはいけません。",
+              "reading": "ここでは はしっては いけません。",
+              "meaning": "여기서는 뛰면 안 돼요."
+            },
+            {
+              "ja": "ここでは写真を撮ってはいけません。",
+              "reading": "ここでは しゃしんを とっては いけません。",
+              "meaning": "여기서는 사진을 찍으면 안 돼요."
+            },
+            {
+              "ja": "ここでは食べてはいけません。",
+              "reading": "ここでは たべては いけません。",
+              "meaning": "여기서는 먹으면 안 돼요."
+            },
+            {
+              "ja": "ここでは電話をかけてはいけません。",
+              "reading": "ここでは でんわを かけては いけません。",
+              "meaning": "여기서는 전화를 걸면 안 돼요."
+            },
+            {
+              "ja": "ここでは荷物を置いてはいけません。",
+              "reading": "ここでは にもつを おいては いけません。",
+              "meaning": "여기서는 짐을 놓으면 안 돼요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-04-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -734,7 +1025,7 @@
       "id": "lesson-05",
       "title": "의문사＋も＋부정",
       "goal": "의문사에 も와 부정을 붙여 ‘아무것도’와 ‘아무도’를 표현해요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "example",
@@ -830,6 +1121,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-05-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "사람이 아무도 없을 때는 誰も와 いない를 써요",
+          "examples": [
+            {
+              "ja": "教室には誰もいません。",
+              "reading": "きょうしつには だれも いません。",
+              "meaning": "교실에는 아무도 없어요."
+            },
+            {
+              "ja": "部屋には誰もいません。",
+              "reading": "へやには だれも いません。",
+              "meaning": "방에는 아무도 없어요."
+            },
+            {
+              "ja": "店には誰もいません。",
+              "reading": "みせには だれも いません。",
+              "meaning": "가게에는 아무도 없어요."
+            },
+            {
+              "ja": "家の中には誰もいません。",
+              "reading": "いえの なかには だれも いません。",
+              "meaning": "집 안에는 아무도 없어요."
+            },
+            {
+              "ja": "事務所には誰もいません。",
+              "reading": "じむしょには だれも いません。",
+              "meaning": "사무실에는 아무도 없어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-05-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "물건이 아무것도 없으면 何も와 ない를 써요",
+          "examples": [
+            {
+              "ja": "教室には何もありません。",
+              "reading": "きょうしつには なにも ありません。",
+              "meaning": "교실에는 아무것도 없어요."
+            },
+            {
+              "ja": "部屋には何もありません。",
+              "reading": "へやには なにも ありません。",
+              "meaning": "방에는 아무것도 없어요."
+            },
+            {
+              "ja": "店には何もありません。",
+              "reading": "みせには なにも ありません。",
+              "meaning": "가게에는 아무것도 없어요."
+            },
+            {
+              "ja": "家の中には何もありません。",
+              "reading": "いえの なかには なにも ありません。",
+              "meaning": "집 안에는 아무것도 없어요."
+            },
+            {
+              "ja": "事務所には何もありません。",
+              "reading": "じむしょには なにも ありません。",
+              "meaning": "사무실에는 아무것도 없어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-05-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -873,7 +1238,7 @@
       "id": "lesson-06",
       "title": "비슷한 동사도 주체·대상·그룹이 다르다",
       "goal": "뜻이 비슷한 동사도 상대와 목적어에 붙는 조사를 함께 익혀요.",
-      "minutes": 17,
+      "minutes": 21,
       "blocks": [
         {
           "type": "text",
@@ -1168,6 +1533,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-06-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "사람이 바꾸는 대상을 を로 표시해요",
+          "examples": [
+            {
+              "ja": "私が窓を開けました。",
+              "reading": "わたしが まどを あけました。",
+              "meaning": "제가 창문을 열었어요."
+            },
+            {
+              "ja": "私がドアを閉めました。",
+              "reading": "わたしが ドアを しめました。",
+              "meaning": "제가 문을 닫았어요."
+            },
+            {
+              "ja": "私が電気を消しました。",
+              "reading": "わたしが でんきを けしました。",
+              "meaning": "제가 불을 껐어요."
+            },
+            {
+              "ja": "私が車を止めました。",
+              "reading": "わたしが くるまを とめました。",
+              "meaning": "제가 차를 멈췄어요."
+            },
+            {
+              "ja": "私が仕事を始めました。",
+              "reading": "わたしが しごとを はじめました。",
+              "meaning": "제가 일을 시작했어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-06-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "물건이나 일이 변하면 그 대상을 が로 세워요",
+          "examples": [
+            {
+              "ja": "窓が開きました。",
+              "reading": "まどが あきました。",
+              "meaning": "창문이 열렸어요."
+            },
+            {
+              "ja": "ドアが閉まりました。",
+              "reading": "ドアが しまりました。",
+              "meaning": "문이 닫혔어요."
+            },
+            {
+              "ja": "電気が消えました。",
+              "reading": "でんきが きえました。",
+              "meaning": "불이 꺼졌어요."
+            },
+            {
+              "ja": "車が止まりました。",
+              "reading": "くるまが とまりました。",
+              "meaning": "차가 멈췄어요."
+            },
+            {
+              "ja": "仕事が始まりました。",
+              "reading": "しごとが はじまりました。",
+              "meaning": "일이 시작됐어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-06-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1211,7 +1650,7 @@
       "id": "lesson-07",
       "title": "동사 부정도 명사를 꾸밀 수 있다",
       "goal": "부정형을 명사 앞에 놓아 어떤 사람인지 설명해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "text",
@@ -1298,6 +1737,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-07-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "ない형이 뒤의 사람을 꾸며요",
+          "examples": [
+            {
+              "ja": "肉を食べない人がいます。",
+              "reading": "にくを たべない ひとが います。",
+              "meaning": "고기를 먹지 않는 사람이 있어요."
+            },
+            {
+              "ja": "お茶を飲まない人がいます。",
+              "reading": "おちゃを のまない ひとが います。",
+              "meaning": "차를 마시지 않는 사람이 있어요."
+            },
+            {
+              "ja": "朝早く起きない人がいます。",
+              "reading": "あさ はやく おきない ひとが います。",
+              "meaning": "아침 일찍 일어나지 않는 사람이 있어요."
+            },
+            {
+              "ja": "車を使わない人がいます。",
+              "reading": "くるまを つかわない ひとが います。",
+              "meaning": "차를 쓰지 않는 사람이 있어요."
+            },
+            {
+              "ja": "魚を買わない人がいます。",
+              "reading": "さかなを かわない ひとが います。",
+              "meaning": "생선을 사지 않는 사람이 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-07-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "긍정형도 사람을 꾸밀 수 있어요",
+          "examples": [
+            {
+              "ja": "肉を食べる人がいます。",
+              "reading": "にくを たべる ひとが います。",
+              "meaning": "고기를 먹은 사람이 있어요."
+            },
+            {
+              "ja": "お茶を飲む人がいます。",
+              "reading": "おちゃを のむ ひとが います。",
+              "meaning": "차를 마시는 사람이 있어요."
+            },
+            {
+              "ja": "朝早く起きる人がいます。",
+              "reading": "あさ はやく おきる ひとが います。",
+              "meaning": "아침 일찍 일어나는 사람이 있어요."
+            },
+            {
+              "ja": "車を使う人がいます。",
+              "reading": "くるまを つかう ひとが います。",
+              "meaning": "차를 쓰는 사람이 있어요."
+            },
+            {
+              "ja": "魚を買う人がいます。",
+              "reading": "さかなを かう ひとが います。",
+              "meaning": "생선을 사는 사람이 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-07-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1341,7 +1854,7 @@
       "id": "practice",
       "title": "이해 확인과 말하기",
       "goal": "부정형을 사람 묘사와 부탁에 각각 써 봐요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "reflection",
@@ -1430,6 +1943,80 @@
           ],
           "sourceIds": [
             "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "하지 않는 활동을 ない人으로 설명해요",
+          "examples": [
+            {
+              "ja": "お酒を飲まない人もいます。",
+              "reading": "おさけを のまない ひとも います。",
+              "meaning": "술을 마시지 않는 사람도 있어요."
+            },
+            {
+              "ja": "肉を食べない人もいます。",
+              "reading": "にくを たべない ひとも います。",
+              "meaning": "고기를 먹지 않는 사람도 있어요."
+            },
+            {
+              "ja": "写真を撮らない人もいます。",
+              "reading": "しゃしんを とらない ひとも います。",
+              "meaning": "사진을 찍지 않는 사람도 있어요."
+            },
+            {
+              "ja": "大きな声で話さない人もいます。",
+              "reading": "おおきな こえで はなさない ひとも います。",
+              "meaning": "큰 소리로 말하지 않는 사람도 있어요."
+            },
+            {
+              "ja": "電話をかけない人もいます。",
+              "reading": "でんわを かけない ひとも います。",
+              "meaning": "전화를 걸지 않는 사람도 있어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "하지 말아 달라는 요청은 같은 ない형에 でください를 더해요",
+          "examples": [
+            {
+              "ja": "お酒を飲まないでください。",
+              "reading": "おさけを のまないで ください。",
+              "meaning": "술을 마시지 말아 주세요."
+            },
+            {
+              "ja": "肉を食べないでください。",
+              "reading": "にくを たべないで ください。",
+              "meaning": "고기를 먹지 말아 주세요."
+            },
+            {
+              "ja": "写真を撮らないでください。",
+              "reading": "しゃしんを とらないで ください。",
+              "meaning": "사진을 찍지 말아 주세요."
+            },
+            {
+              "ja": "大きな声で話さないでください。",
+              "reading": "おおきな こえで はなさないで ください。",
+              "meaning": "큰 소리로 말하지 말아 주세요."
+            },
+            {
+              "ja": "電話をかけないでください。",
+              "reading": "でんわを かけないで ください。",
+              "meaning": "전화를 걸지 말아 주세요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
           ],
           "provenance": "supplement"
         },
@@ -1526,6 +2113,10 @@
     {
       "id": "chapter-practice-20261207",
       "label": "2026-12-07 장별 비교 예문과 해설"
+    },
+    {
+      "id": "worked-examples-20261207",
+      "label": "2026-12-07 학습용 기본·비교 예문"
     }
   ],
   "glossary": [
@@ -2007,6 +2598,21 @@
         "practice"
       ],
       "reason": "각 장의 대조표와 장면 판단 문제입니다."
+    },
+    {
+      "sourceId": "worked-examples-20261207",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "장별 문법을 두 가지 맥락이나 말끝으로 바꿔 보고 일본어·가나·뜻을 함께 익혀요."
     }
   ]
 }

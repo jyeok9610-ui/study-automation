@@ -1,12 +1,12 @@
 {
   "id": "weather-and-invitations",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "subject": "japanese",
   "section": "일본어 16권",
   "title": "날씨 변화를 말하고 자연스럽게 초대해요",
   "subtitle": "なる·맞장구·よかったら",
   "level": "기초",
-  "minutes": 114,
+  "minutes": 146,
   "coverColor": "#446582",
   "summary": "상태가 달라졌다고 말하고 맞장구에서 초대로 대화를 이어 가요.",
   "objectives": [
@@ -20,7 +20,7 @@
       "id": "lesson-01",
       "title": "‘추워요’에 변화를 넣으면 ‘추워졌어요’예요",
       "goal": "날씨가 어떤 상태인지와 어떻게 바뀌었는지 구별해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "title": "따뜻한 커피라도 마실래요?",
@@ -136,6 +136,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-01-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "い형용사 그대로는 지금 상태예요",
+          "examples": [
+            {
+              "ja": "今は寒いです。",
+              "reading": "いまは さむいです。",
+              "meaning": "지금은 추워요."
+            },
+            {
+              "ja": "今は暑いです。",
+              "reading": "いまは あついです。",
+              "meaning": "지금은 더워요."
+            },
+            {
+              "ja": "今は暖かいです。",
+              "reading": "いまは あたたかいです。",
+              "meaning": "지금은 따뜻해요."
+            },
+            {
+              "ja": "今は明るいです。",
+              "reading": "いまは あかるいです。",
+              "meaning": "지금은 밝아요."
+            },
+            {
+              "ja": "今は暗いです。",
+              "reading": "いまは くらいです。",
+              "meaning": "지금은 어두워요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-01-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "い를 く로 바꿔 변화와 함께 말해요",
+          "examples": [
+            {
+              "ja": "急に寒くなりました。",
+              "reading": "きゅうに さむく なりました。",
+              "meaning": "갑자기 추워졌어요."
+            },
+            {
+              "ja": "急に暑くなりました。",
+              "reading": "きゅうに あつく なりました。",
+              "meaning": "갑자기 더워졌어요."
+            },
+            {
+              "ja": "急に暖かくなりました。",
+              "reading": "きゅうに あたたかく なりました。",
+              "meaning": "갑자기 따뜻해졌어요."
+            },
+            {
+              "ja": "急に明るくなりました。",
+              "reading": "きゅうに あかるく なりました。",
+              "meaning": "갑자기 밝아졌어요."
+            },
+            {
+              "ja": "急に暗くなりました。",
+              "reading": "きゅうに くらく なりました。",
+              "meaning": "갑자기 어두워졌어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-01-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -179,7 +253,7 @@
       "id": "lesson-02",
       "title": "무엇이 바뀌었는지에 따라 앞말이 달라져요",
       "goal": "형용사와 명사에 맞춰 くなる와 になる를 골라요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "example",
@@ -350,6 +424,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-02-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "형용사가 변할 때에는 く, 명사가 바뀔 때는 に예요",
+          "examples": [
+            {
+              "ja": "空が明るくなりました。",
+              "reading": "そらが あかるく なりました。",
+              "meaning": "하늘이 밝아졌어요."
+            },
+            {
+              "ja": "空が暗くなりました。",
+              "reading": "そらが くらく なりました。",
+              "meaning": "하늘이 어두워졌어요."
+            },
+            {
+              "ja": "空が白くなりました。",
+              "reading": "そらが しろく なりました。",
+              "meaning": "하늘이 하얘졌어요."
+            },
+            {
+              "ja": "空が赤くなりました。",
+              "reading": "そらが あかく なりました。",
+              "meaning": "하늘이 붉어졌어요."
+            },
+            {
+              "ja": "空が青くなりました。",
+              "reading": "そらが あおく なりました。",
+              "meaning": "하늘이 파래졌어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-02-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "명사에 に를 붙여 시간이나 계절의 변화를 말해요",
+          "examples": [
+            {
+              "ja": "朝になりました。",
+              "reading": "あさに なりました。",
+              "meaning": "아침이 됐어요."
+            },
+            {
+              "ja": "夜になりました。",
+              "reading": "よるに なりました。",
+              "meaning": "밤이 됐어요."
+            },
+            {
+              "ja": "冬になりました。",
+              "reading": "ふゆに なりました。",
+              "meaning": "겨울이 됐어요."
+            },
+            {
+              "ja": "夕方になりました。",
+              "reading": "ゆうがたに なりました。",
+              "meaning": "저녁 무렵이 됐어요."
+            },
+            {
+              "ja": "昼になりました。",
+              "reading": "ひるに なりました。",
+              "meaning": "낮이 됐어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-02-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -393,7 +541,7 @@
       "id": "lesson-03",
       "title": "상대가 질문을 하지 않아도 대답할 수 있어요",
       "goal": "상대의 날씨 이야기에 맞장구치고 관찰을 덧붙여요.",
-      "minutes": 14,
+      "minutes": 18,
       "blocks": [
         {
           "type": "text",
@@ -560,6 +708,78 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-03-worked-dialogues",
+          "type": "example",
+          "title": "질문과 답변을 상황별로 읽어요",
+          "text": "상대와 함께 겪는 일을 ね로 나눠요 そうですね로 받고 한 가지 관찰을 더해요",
+          "examples": [
+            {
+              "ja": "今日は寒いですね。",
+              "reading": "きょうは さむいですね。",
+              "meaning": "오늘은 춥네요.",
+              "role": "question"
+            },
+            {
+              "ja": "そうですね。風も強いですね。",
+              "reading": "そうですね。かぜも つよいですね。",
+              "meaning": "그러게요. 바람도 세네요.",
+              "role": "answer"
+            },
+            {
+              "ja": "今日は暑いですね。",
+              "reading": "きょうは あついですね。",
+              "meaning": "오늘은 덥네요.",
+              "role": "question"
+            },
+            {
+              "ja": "そうですね。日差しも強いですね。",
+              "reading": "そうですね。ひざしも つよいですね。",
+              "meaning": "그러게요. 햇볕도 강하네요.",
+              "role": "answer"
+            },
+            {
+              "ja": "今日は暖かいですね。",
+              "reading": "きょうは あたたかいですね。",
+              "meaning": "오늘은 따뜻하네요.",
+              "role": "question"
+            },
+            {
+              "ja": "そうですね。空がきれいですね。",
+              "reading": "そうですね。そらが きれいですね。",
+              "meaning": "그러게요. 하늘이 깨끗하네요.",
+              "role": "answer"
+            },
+            {
+              "ja": "今日は涼しいですね。",
+              "reading": "きょうは すずしいですね。",
+              "meaning": "오늘은 선선하네요.",
+              "role": "question"
+            },
+            {
+              "ja": "そうですね。風も気持ちがいいですね。",
+              "reading": "そうですね。かぜも きもちが いいですね。",
+              "meaning": "그러게요. 바람도 기분 좋네요.",
+              "role": "answer"
+            },
+            {
+              "ja": "今日は蒸し暑いですね。",
+              "reading": "きょうは むしあついですね。",
+              "meaning": "오늘은 후텁지근하네요.",
+              "role": "question"
+            },
+            {
+              "ja": "そうですね。空気が湿っていますですね。",
+              "reading": "そうですね。くうきが しめって いますですね。",
+              "meaning": "그러게요. 공기도 습하네요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-03-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -603,7 +823,7 @@
       "id": "lesson-04",
       "title": "날씨를 말할 때 쓸 표현을 모아 볼게요",
       "goal": "현재 하늘의 상태와 지금 내리는 비를 일본어로 설명해요.",
-      "minutes": 16,
+      "minutes": 20,
       "blocks": [
         {
           "type": "table",
@@ -761,6 +981,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-04-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "지금 관찰되는 하늘이나 날씨를 ています로 말해요",
+          "examples": [
+            {
+              "ja": "今は晴れています。",
+              "reading": "いまは はれて います。",
+              "meaning": "지금은 맑아요."
+            },
+            {
+              "ja": "今は曇っています。",
+              "reading": "いまは くもって います。",
+              "meaning": "지금은 흐려요."
+            },
+            {
+              "ja": "今は雨が降っています。",
+              "reading": "いまは あめが ふって います。",
+              "meaning": "지금은 비가 내려요."
+            },
+            {
+              "ja": "今は雪が降っています。",
+              "reading": "いまは ゆきが ふって います。",
+              "meaning": "지금은 눈이 내려요."
+            },
+            {
+              "ja": "今は風が吹いています。",
+              "reading": "いまは かぜが ふいて います。",
+              "meaning": "지금은 바람이 불어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-04-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "아침에 어땠는지는 ていました로 바꿔요",
+          "examples": [
+            {
+              "ja": "朝は晴れていました。",
+              "reading": "あさは はれて いました。",
+              "meaning": "아침에는 맑았어요."
+            },
+            {
+              "ja": "朝は曇っていました。",
+              "reading": "あさは くもって いました。",
+              "meaning": "아침에는 흐렸어요."
+            },
+            {
+              "ja": "朝は雨が降っていました。",
+              "reading": "あさは あめが ふって いました。",
+              "meaning": "아침에는 비가 내리고 있었어요."
+            },
+            {
+              "ja": "朝は雪が降っていました。",
+              "reading": "あさは ゆきが ふって いました。",
+              "meaning": "아침에는 눈이 내리고 있었어요."
+            },
+            {
+              "ja": "朝は風が吹いていました。",
+              "reading": "あさは かぜが ふいて いました。",
+              "meaning": "아침에는 바람이 불고 있었어요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-04-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -804,7 +1098,7 @@
       "id": "lesson-05",
       "title": "비 오는 날, 따뜻한 것을 먹자고 해요",
       "goal": "비 오는 날의 이유를 말하고 따뜻한 음식을 먹자고 권해요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "example",
@@ -999,6 +1293,78 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-05-worked-dialogues",
+          "type": "example",
+          "title": "질문과 답변을 상황별로 읽어요",
+          "text": "음식의 따뜻함은 温かい를 써요 초대를 받고 구체적인 선택을 にしましょう로 정해요",
+          "examples": [
+            {
+              "ja": "温かいうどんを食べに行きませんか。",
+              "reading": "あたたかい うどんを たべに いきませんか。",
+              "meaning": "따뜻한 우동을 먹으러 가지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。うどんにしましょう。",
+              "reading": "いいですね。うどんに しましょう。",
+              "meaning": "좋아요. 우동으로 해요.",
+              "role": "answer"
+            },
+            {
+              "ja": "温かいラーメンを食べに行きませんか。",
+              "reading": "あたたかい ラーメンを たべに いきませんか。",
+              "meaning": "따뜻한 라면을 먹으러 가지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。ラーメンにしましょう。",
+              "reading": "いいですね。ラーメンに しましょう。",
+              "meaning": "좋아요. 라면으로 해요.",
+              "role": "answer"
+            },
+            {
+              "ja": "温かいそばを食べに行きませんか。",
+              "reading": "あたたかい そばを たべに いきませんか。",
+              "meaning": "따뜻한 소바를 먹으러 가지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。そばにしましょう。",
+              "reading": "いいですね。そばに しましょう。",
+              "meaning": "좋아요. 소바로 해요.",
+              "role": "answer"
+            },
+            {
+              "ja": "温かいおでんを食べに行きませんか。",
+              "reading": "あたたかい おでんを たべに いきませんか。",
+              "meaning": "따뜻한 어묵탕을 먹으러 가지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。おでんにしましょう。",
+              "reading": "いいですね。おでんに しましょう。",
+              "meaning": "좋아요. 어묵탕으로 해요.",
+              "role": "answer"
+            },
+            {
+              "ja": "温かい鍋を食べに行きませんか。",
+              "reading": "あたたかい なべを たべに いきませんか。",
+              "meaning": "따뜻한 전골을 먹으러 가지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。鍋にしましょう。",
+              "reading": "いいですね。なべに しましょう。",
+              "meaning": "좋아요. 전골로 해요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-05-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1042,7 +1408,7 @@
       "id": "lesson-06",
       "title": "더운 날, 시원한 것을 마시자고 해요",
       "goal": "더운 날의 초대에 마실 것을 골라 답해요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "example",
@@ -1244,6 +1610,78 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-06-worked-dialogues",
+          "type": "example",
+          "title": "질문과 답변을 상황별로 읽어요",
+          "text": "차가운 음료를 하나 골라 제안해요 수락과 함께 어디에서 마실지도 말해요",
+          "examples": [
+            {
+              "ja": "冷たいお茶を飲みませんか。",
+              "reading": "つめたい おちゃを のみませんか。",
+              "meaning": "차가운 차를 마시지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。カフェで飲みましょう。",
+              "reading": "いいですね。カフェで のみましょう。",
+              "meaning": "좋아요. 카페에서 마셔요.",
+              "role": "answer"
+            },
+            {
+              "ja": "冷たい水を飲みませんか。",
+              "reading": "つめたい みずを のみませんか。",
+              "meaning": "차가운 물을 마시지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。中で飲みましょう。",
+              "reading": "いいですね。なかで のみましょう。",
+              "meaning": "좋아요. 안에서 마셔요.",
+              "role": "answer"
+            },
+            {
+              "ja": "冷たいジュースを飲みませんか。",
+              "reading": "つめたい ジュースを のみませんか。",
+              "meaning": "차가운 주스를 마시지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。店で飲みましょう。",
+              "reading": "いいですね。みせで のみましょう。",
+              "meaning": "좋아요. 가게에서 마셔요.",
+              "role": "answer"
+            },
+            {
+              "ja": "冷たいコーヒーを飲みませんか。",
+              "reading": "つめたい コーヒーを のみませんか。",
+              "meaning": "차가운 커피를 마시지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。駅の近くで飲みましょう。",
+              "reading": "いいですね。えきの ちかくで のみましょう。",
+              "meaning": "좋아요. 역 근처에서 마셔요.",
+              "role": "answer"
+            },
+            {
+              "ja": "冷たい麦茶を飲みませんか。",
+              "reading": "つめたい むぎちゃを のみませんか。",
+              "meaning": "차가운 보리차를 마시지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。家で飲みましょう。",
+              "reading": "いいですね。いえで のみましょう。",
+              "meaning": "좋아요. 집에서 마셔요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-06-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1287,7 +1725,7 @@
       "id": "lesson-07",
       "title": "세일 소식에서 쇼핑 초대로 이어 가요",
       "goal": "할인 소식으로 대화를 열고 쇼핑 약속을 잡아요.",
-      "minutes": 15,
+      "minutes": 19,
       "blocks": [
         {
           "type": "example",
@@ -1483,6 +1921,80 @@
           "provenance": "supplement"
         },
         {
+          "id": "lesson-07-worked-a",
+          "type": "example",
+          "title": "기본 예문",
+          "text": "세일 이야기를 들었다면 そうです로 알려요",
+          "examples": [
+            {
+              "ja": "シャツが安いそうですよ。",
+              "reading": "シャツが やすい そうですよ。",
+              "meaning": "셔츠가 싸대요."
+            },
+            {
+              "ja": "靴が安いそうですよ。",
+              "reading": "くつが やすい そうですよ。",
+              "meaning": "신발이 싸대요."
+            },
+            {
+              "ja": "かばんが安いそうですよ。",
+              "reading": "かばんが やすい そうですよ。",
+              "meaning": "가방이 싸대요."
+            },
+            {
+              "ja": "時計が安いそうですよ。",
+              "reading": "とけいが やすい そうですよ。",
+              "meaning": "시계가 싸대요."
+            },
+            {
+              "ja": "コートが安いそうですよ。",
+              "reading": "コートが やすい そうですよ。",
+              "meaning": "코트가 싸대요."
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-07-worked-b",
+          "type": "example",
+          "title": "비교 예문",
+          "text": "뒤이어 같이 하자는 말을 건네요",
+          "examples": [
+            {
+              "ja": "一緒にシャツを見に行きませんか。",
+              "reading": "いっしょに シャツを みに いきませんか。",
+              "meaning": "같이 셔츠를 보러 가지 않을래요?"
+            },
+            {
+              "ja": "一緒に靴を見に行きませんか。",
+              "reading": "いっしょに くつを みに いきませんか。",
+              "meaning": "같이 신발을 보러 가지 않을래요?"
+            },
+            {
+              "ja": "一緒にかばんを見に行きませんか。",
+              "reading": "いっしょに かばんを みに いきませんか。",
+              "meaning": "같이 가방을 보러 가지 않을래요?"
+            },
+            {
+              "ja": "一緒に時計を見に行きませんか。",
+              "reading": "いっしょに とけいを みに いきませんか。",
+              "meaning": "같이 시계를 보러 가지 않을래요?"
+            },
+            {
+              "ja": "一緒にコートを見に行きませんか。",
+              "reading": "いっしょに コートを みに いきませんか。",
+              "meaning": "같이 코트를 보러 가지 않을래요?"
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "lesson-07-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1526,7 +2038,7 @@
       "id": "practice",
       "title": "이해 확인과 말하기",
       "goal": "날씨에 적절한 행동을 제안하고 구체적으로 답해요.",
-      "minutes": 13,
+      "minutes": 17,
       "blocks": [
         {
           "type": "reflection",
@@ -1652,6 +2164,78 @@
           "provenance": "supplement"
         },
         {
+          "id": "practice-worked-dialogues",
+          "type": "example",
+          "title": "질문과 답변을 상황별로 읽어요",
+          "text": "먼저 날씨 이야기에 어울리는 활동을 제안해요 가능한 때를 말해 약속을 구체화해요",
+          "examples": [
+            {
+              "ja": "暑いし、冷たい物を飲みませんか。",
+              "reading": "あついし、つめたい ものを のみませんか。",
+              "meaning": "더우니 차가운 걸 마시지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。午後なら時間があります。",
+              "reading": "いいですね。ごごなら じかんが あります。",
+              "meaning": "좋아요. 오후라면 시간이 있어요.",
+              "role": "answer"
+            },
+            {
+              "ja": "寒いし、温かい物を食べませんか。",
+              "reading": "さむいし、あたたかい ものを たべませんか。",
+              "meaning": "추우니 따뜻한 걸 먹지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。お昼なら時間があります。",
+              "reading": "いいですね。おひるなら じかんが あります。",
+              "meaning": "좋아요. 점심때라면 시간이 있어요.",
+              "role": "answer"
+            },
+            {
+              "ja": "晴れたし、散歩しませんか。",
+              "reading": "はれたし、さんぽ しませんか。",
+              "meaning": "날이 갰으니 산책하지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。今なら時間があります。",
+              "reading": "いいですね。いまなら じかんが あります。",
+              "meaning": "좋아요. 지금이라면 시간이 있어요.",
+              "role": "answer"
+            },
+            {
+              "ja": "涼しいし、外を歩きませんか。",
+              "reading": "すずしいし、そとを あるきませんか。",
+              "meaning": "선선하니 밖을 걷지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。夕方なら時間があります。",
+              "reading": "いいですね。ゆうがたなら じかんが あります。",
+              "meaning": "좋아요. 해 질 무렵이라면 시간이 있어요.",
+              "role": "answer"
+            },
+            {
+              "ja": "雨だし、家で映画を見ませんか。",
+              "reading": "あめだし、いえで えいがを みませんか。",
+              "meaning": "비가 오니 집에서 영화를 보지 않을래요?",
+              "role": "question"
+            },
+            {
+              "ja": "いいですね。週末なら時間があります。",
+              "reading": "いいですね。しゅうまつなら じかんが あります。",
+              "meaning": "좋아요. 주말이라면 시간이 있어요.",
+              "role": "answer"
+            }
+          ],
+          "sourceIds": [
+            "worked-examples-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "id": "practice-compare-check",
           "type": "question",
           "title": "상황에 맞는 표현을 골라요",
@@ -1720,6 +2304,10 @@
     {
       "id": "chapter-practice-20261207",
       "label": "2026-12-07 장별 비교 예문과 해설"
+    },
+    {
+      "id": "worked-examples-20261207",
+      "label": "2026-12-07 학습용 기본·비교 예문"
     }
   ],
   "glossary": [
@@ -2156,6 +2744,21 @@
         "practice"
       ],
       "reason": "각 장의 대조표와 장면 판단 문제입니다."
+    },
+    {
+      "sourceId": "worked-examples-20261207",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "lesson-07",
+        "practice"
+      ],
+      "reason": "장별 문법을 두 가지 맥락이나 말끝으로 바꿔 보고 일본어·가나·뜻을 함께 익혀요."
     }
   ]
 }

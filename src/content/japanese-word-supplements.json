@@ -866,5 +866,145 @@
     "reading": "にせんねん",
     "meaning": "2000년",
     "note": "연도를 말하는 표현이에요. 생일의 월일을 묻는 질문과 연도를 말하는 표현은 구분해주세요."
+  },
+  {
+    "id": "example-5e02-5f79-6240",
+    "word": "市役所",
+    "reading": "しやくしょ",
+    "meaning": "시청",
+    "note": ""
+  },
+  {
+    "id": "example-679c-7269",
+    "word": "果物",
+    "reading": "くだもの",
+    "meaning": "과일",
+    "note": ""
+  },
+  {
+    "id": "example-672c-5c4b",
+    "word": "本屋",
+    "reading": "ほんや",
+    "meaning": "서점",
+    "note": ""
+  },
+  {
+    "id": "example-65e5-5dee-3057",
+    "word": "日差し",
+    "reading": "ひざし",
+    "meaning": "햇볕",
+    "note": ""
+  },
+  {
+    "id": "example-7a7a-6c17",
+    "word": "空気",
+    "reading": "くうき",
+    "meaning": "공기",
+    "note": ""
+  },
+  {
+    "id": "example-6885-96e8",
+    "word": "梅雨",
+    "reading": "つゆ",
+    "meaning": "장마",
+    "note": ""
+  },
+  {
+    "id": "example-9ea6-8336",
+    "word": "麦茶",
+    "reading": "むぎちゃ",
+    "meaning": "보리차",
+    "note": ""
+  },
+  {
+    "id": "example-8c46-4e73",
+    "word": "豆乳",
+    "reading": "とうにゅう",
+    "meaning": "두유",
+    "note": ""
+  },
+  {
+    "id": "example-591c-66f4-304b-3057",
+    "word": "夜更かし",
+    "reading": "よふかし",
+    "meaning": "밤늦게까지 깨어 있기",
+    "note": ""
+  },
+  {
+    "id": "example-4f11-8b1b",
+    "word": "休講",
+    "reading": "きゅうこう",
+    "meaning": "휴강",
+    "note": ""
+  },
+  {
+    "id": "example-904b-4f11",
+    "word": "運休",
+    "reading": "うんきゅう",
+    "meaning": "운행 중단",
+    "note": ""
+  },
+  {
+    "id": "example-5f15-304d-51fa-3057",
+    "word": "引き出し",
+    "reading": "ひきだし",
+    "meaning": "서랍",
+    "note": ""
+  },
+  {
+    "id": "example-6a2a-65ad-6b69-9053",
+    "word": "横断歩道",
+    "reading": "おうだんほどう",
+    "meaning": "횡단보도",
+    "note": ""
+  },
+  {
+    "id": "example-5915-65b9",
+    "word": "夕方",
+    "reading": "ゆうがた",
+    "meaning": "해 질 무렵",
+    "note": ""
+  },
+  {
+    "id": "example-624b-888b",
+    "word": "手袋",
+    "reading": "てぶくろ",
+    "meaning": "장갑",
+    "note": ""
+  },
+  {
+    "id": "example-82f1-8a9e",
+    "word": "英語",
+    "reading": "えいご",
+    "meaning": "영어",
+    "note": ""
+  },
+  {
+    "id": "example-5546-54c1",
+    "word": "商品",
+    "reading": "しょうひん",
+    "meaning": "상품",
+    "note": ""
+  },
+  {
+    "id": "example-5f53-756a",
+    "word": "当番",
+    "reading": "とうばん",
+    "meaning": "당번",
+    "note": ""
+  },
+  {
+    "id": "example-753b-9762",
+    "word": "画面",
+    "reading": "がめん",
+    "meaning": "화면",
+    "note": ""
+  },
+  {
+    "id": "example-4e00-65e5-5238",
+    "word": "一日券",
+    "reading": "いちにちけん",
+    "meaning": "하루 이용권",
+    "note": ""
   }
 ]
