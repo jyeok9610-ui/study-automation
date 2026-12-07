@@ -16,7 +16,7 @@ test('발행한 모든 일본어책에서 등록 단어의 표기와 문맥 읽�
   assert.equal(guide.parts.map(part=>part.text).join(''),item.word,item.word);
   const reading=guide.parts.map(part=>part.reading).join('');assert.ok(reading===item.reading||reading===item.reading.split('／')[0],item.word+': '+reading);
   for(const character of item.word.match(/\p{Script=Han}/gu)||[])assert.ok(guide.grouped||characterReadings(guide,character),item.word+': '+character);
-  if(book.id==='verbs-and-routines'&&book.glossary.includes(item))assert.ok(getReadingKind(item),item.word);
+  assert.ok(getReadingKind(item),book.id+' / '+item.word);
  }
 });
 test('같은 한자라도 단어의 소리를 쓰고 불규칙 표현은 묶어서 안내한다',()=>{

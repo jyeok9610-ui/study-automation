@@ -1,12 +1,12 @@
 {
   "id": "noni-and-expectations",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "subject": "japanese",
   "section": "일본어 18권",
   "title": "기대와 다른 결과를 설명해요",
   "subtitle": "のに·ので",
   "level": "기초",
-  "minutes": 54,
+  "minutes": 85,
   "coverColor": "#466A5B",
   "summary": "예상과 달랐던 일의 앞뒤를 のに로 연결해요.",
   "objectives": [
@@ -20,7 +20,7 @@
       "id": "lesson-01",
       "title": "기대했던 일과 실제 일을 나누어 봐요",
       "goal": "のに 앞에서 기대를 만들고 뒤에서 실제 결과를 확인해요.",
-      "minutes": 8,
+      "minutes": 13,
       "blocks": [
         {
           "title": "예약했는데 왜 못 들어갔어요?",
@@ -95,6 +95,50 @@
           "id": "lesson-01-applied-explain"
         },
         {
+          "id": "lesson-01-compare-reading",
+          "type": "table",
+          "title": "앞에서 기대한 일과 실제로 된 일을 찾으세요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "早く出たので、間に合いました。",
+              "はやく でたので、まにあいました。",
+              "일찍 나왔기 때문에 제시간에 도착했어요."
+            ],
+            [
+              "早く出たのに、間に合いませんでした。",
+              "はやく でたのに、まにあいませんでした。",
+              "일찍 나왔는데도 제시간에 못 갔어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-01-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "일찍 나오면 늦지 않을 거라고 생각했는데 지각했다면 어느 말이 맞나요?",
+            "options": [
+              "早く出たので、間に合いました。",
+              "早く出たのに、間に合いませんでした。"
+            ],
+            "answer": 1,
+            "explanation": "早く出た가 기대를 만들고 のに 뒤의 부정이 기대에 어긋난 결과를 알려 줘요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -120,7 +164,7 @@
       "id": "lesson-02",
       "title": "수업 예문을 다른 상황에서도 읽어요",
       "goal": "수업의 のに 형태를 가격과 맛이 다른 새 상황에 적용해요.",
-      "minutes": 10,
+      "minutes": 16,
       "blocks": [
         {
           "type": "example",
@@ -293,6 +337,91 @@
           "id": "lesson-02-applied-explain"
         },
         {
+          "id": "lesson-02-source-table-s171-132",
+          "type": "table",
+          "title": "기대한 결과와 실제 일이 다른 수업 문장",
+          "headers": [
+            "인쇄 원문",
+            "가나 읽기〔보충〕",
+            "한국어 뜻〔보충〕"
+          ],
+          "rows": [
+            [
+              "薬を飲んだのに、全然良くなりません。",
+              "くすりを のんだのに、ぜんぜん よく なりません。",
+              "약을 먹었는데도 전혀 나아지지 않아요."
+            ],
+            [
+              "昨日、早くたくさん寝たのに、まだ眠いです。",
+              "きのう、はやく たくさん ねたのに、まだ ねむいです。",
+              "어제 일찍 많이 잤는데도 아직 졸려요."
+            ],
+            [
+              "このステーキは高いのに、おいしくないです。",
+              "この ステーキは たかいのに、おいしくないです。",
+              "이 스테이크는 비싼데도 맛있지 않아요."
+            ],
+            [
+              "この会社は（　）のに、仕事がたくさんあって大変です。",
+              "この かいしゃは（　）のに、しごとが たくさん あって たいへんです。",
+              "이 회사는 …인데도 일이 많아서 힘들어요."
+            ],
+            [
+              "覚えたばかりなのに（　）てしまいました。",
+              "おぼえた ばかりなのに（　）て しまいました。",
+              "막 외웠는데도 …해 버렸어요."
+            ]
+          ],
+          "sourceIds": [
+            "S171"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-02-compare-reading",
+          "type": "table",
+          "title": "수업 예의 가격과 좋은 점을 바꾸어 말해요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "この家は広いのに、安いです。",
+              "この いえは ひろいのに、やすいです。",
+              "이 집은 넓은데도 저렴해요."
+            ],
+            [
+              "この家は広いので、高いです。",
+              "この いえは ひろいので、たかいです。",
+              "이 집은 넓어서 비싸요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-02-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "넓으면 비쌀 것이라는 예상과 다른 결과는 어느 쪽인가요?",
+            "options": [
+              "この家は広いのに、安いです。",
+              "この家は広いので、高いです。"
+            ],
+            "answer": 0,
+            "explanation": "넓은데 값이 낮다는 조합을 のに가 이어요. ので는 가격을 설명하는 이유를 말해요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -318,7 +447,7 @@
       "id": "lesson-03",
       "title": "ので와 모양이 비슷해서 헷갈릴 수 있어요",
       "goal": "ので의 이유와 のに의 기대에 어긋나는 결과를 비교해요.",
-      "minutes": 8,
+      "minutes": 13,
       "blocks": [
         {
           "type": "text",
@@ -394,6 +523,50 @@
           "id": "lesson-03-applied-explain"
         },
         {
+          "id": "lesson-03-compare-reading",
+          "type": "table",
+          "title": "같은 시작에서 ので와 のに 뒤 결과를 비교해요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "雨が降っているので、試合は中止です。",
+              "あめが ふって いるので、しあいは ちゅうしです。",
+              "비가 와서 경기는 취소예요."
+            ],
+            [
+              "雨が降っているのに、試合があります。",
+              "あめが ふって いるのに、しあいが あります。",
+              "비가 오는데도 경기가 있어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-03-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "경기가 취소된 이유를 알려 주는 것은 어느 쪽인가요?",
+            "options": [
+              "雨が降っているので、試合は中止です。",
+              "雨が降っているのに、試合があります。"
+            ],
+            "answer": 0,
+            "explanation": "비가 취소의 이유이므로 ので예요. のに 뒤에 경기가 열린다고 하면 기대에서 벗어난 사실이에요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -419,7 +592,7 @@
       "id": "lesson-04",
       "title": "앞에 붙는 모양은 이렇게 달라져요",
       "goal": "동사·い형용사와 달리 명사·な형용사에는 なのに를 붙여요.",
-      "minutes": 10,
+      "minutes": 15,
       "blocks": [
         {
           "type": "table",
@@ -509,6 +682,50 @@
           "id": "lesson-04-applied-check"
         },
         {
+          "id": "lesson-04-compare-reading",
+          "type": "table",
+          "title": "앞말의 종류를 확인한 다음 のに와 이어요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "休みなのに、学校へ行きました。",
+              "やすみなのに、がっこうへ いきました。",
+              "쉬는 날인데도 학교에 갔어요."
+            ],
+            [
+              "忙しいのに、会いに来てくれました。",
+              "いそがしいのに、あいに きて くれました。",
+              "바쁜데도 만나러 와 줬어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-04-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "명사여서 な를 넣은 예는 어느 쪽인가요?",
+            "options": [
+              "休みなのに、学校へ行きました。",
+              "忙しいのに、会いに来てくれました。"
+            ],
+            "answer": 0,
+            "explanation": "休み는 명사라 休みなのに예요. 忙しい는 い형용사라 그대로 のに에 붙여요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -534,7 +751,7 @@
       "id": "lesson-05",
       "title": "のに의 뒤가 꼭 나쁜 결과인 것은 아니에요",
       "goal": "예상과 달라서 기쁜 경우에도 のに를 써요.",
-      "minutes": 10,
+      "minutes": 15,
       "blocks": [
         {
           "type": "text",
@@ -598,6 +815,50 @@
           "id": "lesson-05-applied-check"
         },
         {
+          "id": "lesson-05-compare-reading",
+          "type": "table",
+          "title": "기대와 달라서 기뻤던 예도 찾아요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "初めてなのに、よくできました。",
+              "はじめて なのに、よく できました。",
+              "처음인데도 잘했어요."
+            ],
+            [
+              "練習したのに、うまくできませんでした。",
+              "れんしゅう したのに、うまく できませんでした。",
+              "연습했는데도 잘하지 못했어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-05-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "결과가 좋아서 기분 좋게 놀란 문장은 어느 쪽인가요?",
+            "options": [
+              "初めてなのに、よくできました。",
+              "練習したのに、うまくできませんでした。"
+            ],
+            "answer": 0,
+            "explanation": "よくできました가 좋은 결과예요. のに는 기대와 달랐음을 보여 주며, 결과에 대한 평가는 뒤의 내용을 읽어야 알 수 있어요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -623,7 +884,7 @@
       "id": "practice",
       "title": "이해 확인과 말하기",
       "goal": "문장에 직접 나오지 않은 기대를 찾아 말해 봐요.",
-      "minutes": 8,
+      "minutes": 13,
       "blocks": [
         {
           "type": "reflection",
@@ -703,6 +964,50 @@
           "id": "practice-applied-explain"
         },
         {
+          "id": "practice-compare-reading",
+          "type": "table",
+          "title": "한 사실을 이유로도, 어긋난 기대로도 쓸 수 있어요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "日曜日なので、人が多いです。",
+              "にちようび なので、ひとが おおいです。",
+              "일요일이라 사람이 많아요."
+            ],
+            [
+              "日曜日なのに、人が少ないです。",
+              "にちようび なのに、ひとが すくないです。",
+              "일요일인데도 사람이 적어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "쉬는 날에 찾는 사람이 많을 줄 알았는데 거리가 한산했다면 어느 쪽인가요?",
+            "options": [
+              "日曜日なので、人が多いです。",
+              "日曜日なのに、人が少ないです。"
+            ],
+            "answer": 1,
+            "explanation": "일요일이면 평소 붐빌 것이라는 기대가 있었어요. 실제로 적었으므로 なのに가 자연스러워요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -737,6 +1042,10 @@
     {
       "id": "applied-practice-20261204",
       "label": "2026-12-04 학습용 보충 예문 및 연습"
+    },
+    {
+      "id": "chapter-practice-20261207",
+      "label": "2026-12-07 장별 비교 예문과 해설"
     }
   ],
   "glossary": [
@@ -837,6 +1146,97 @@
       "reading": "たかい",
       "meaning": "비싸다·높다",
       "note": ""
+    },
+    {
+      "id": "tutor-90e8-5c4b",
+      "word": "部屋",
+      "reading": "へや",
+      "meaning": "방",
+      "note": "部屋の中＝방 안입니다. 이 단어의 실제 읽기를 통째로 익혀 주세요."
+    },
+    {
+      "id": "tutor-5b66-6821",
+      "word": "学校",
+      "reading": "がっこう",
+      "meaning": "학교",
+      "note": ""
+    },
+    {
+      "id": "tutor-4e08-592b",
+      "word": "丈夫",
+      "reading": "じょうぶ",
+      "meaning": "튼튼함",
+      "note": ""
+    },
+    {
+      "id": "tutor-516c-5712",
+      "word": "公園",
+      "reading": "こうえん",
+      "meaning": "공원",
+      "note": ""
+    },
+    {
+      "id": "tutor-7df4-7fd2",
+      "word": "練習",
+      "reading": "れんしゅう",
+      "meaning": "연습",
+      "note": ""
+    },
+    {
+      "id": "tutor-6c17-8efd",
+      "word": "気軽",
+      "reading": "きがる",
+      "meaning": "마음이 가볍고 편함",
+      "note": ""
+    },
+    {
+      "id": "tutor-5bfe-5fdc",
+      "word": "対応",
+      "reading": "たいおう",
+      "meaning": "대응",
+      "note": ""
+    },
+    {
+      "id": "tutor-8a55-5224",
+      "word": "評判",
+      "reading": "ひょうばん",
+      "meaning": "평판",
+      "note": ""
+    },
+    {
+      "id": "tutor-96e8",
+      "word": "雨",
+      "reading": "あめ",
+      "meaning": "비",
+      "note": ""
+    },
+    {
+      "id": "tutor-8a66-5408",
+      "word": "試合",
+      "reading": "しあい",
+      "meaning": "경기",
+      "note": ""
+    },
+    {
+      "id": "tutor-4e2d-6b62",
+      "word": "中止",
+      "reading": "ちゅうし",
+      "meaning": "중지, 취소",
+      "note": ""
+    },
+    {
+      "id": "tutor-5e73-65e5",
+      "word": "平日",
+      "reading": "へいじつ",
+      "meaning": "평일",
+      "note": ""
+    },
+    {
+      "id": "tutor-5bb6-8cc3",
+      "word": "家賃",
+      "reading": "やちん",
+      "meaning": "집세",
+      "note": ""
     }
   ],
   "coverage": [
@@ -875,6 +1275,19 @@
         "practice"
       ],
       "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
+    },
+    {
+      "sourceId": "chapter-practice-20261207",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "practice"
+      ],
+      "reason": "각 장의 대조표와 장면 판단 문제입니다."
     }
   ]
 }

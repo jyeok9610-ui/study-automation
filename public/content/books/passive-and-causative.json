@@ -1,12 +1,12 @@
 {
   "id": "passive-and-causative",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "subject": "japanese",
   "section": "일본어 20권",
   "title": "누가 했고 누가 영향을 받았는지 말해요",
   "subtitle": "수동·사역·사역수동",
   "level": "기초",
-  "minutes": 54,
+  "minutes": 84,
   "coverColor": "#446582",
   "summary": "수동·사역·사역수동 문장에서 행동한 사람과 행동을 받거나 해야 했던 사람을 찾아요.",
   "objectives": [
@@ -20,7 +20,7 @@
       "id": "lesson-01",
       "title": "수동 — 내가 행동을 받는 쪽이에요",
       "goal": "칭찬받는 사람을 주어로 놓고 누가 칭찬했는지 밝혀요.",
-      "minutes": 8,
+      "minutes": 13,
       "blocks": [
         {
           "title": "선생님에게 칭찬받았어요?",
@@ -119,6 +119,50 @@
           "id": "lesson-01-applied-explain"
         },
         {
+          "id": "lesson-01-compare-reading",
+          "type": "table",
+          "title": "행동한 사람과 그 행동을 받은 사람을 바꿔 말해요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "先生が私を褒めました。",
+              "せんせいが わたしを ほめました。",
+              "선생님이 저를 칭찬했어요."
+            ],
+            [
+              "私は先生に褒められました。",
+              "わたしは せんせいに ほめられました。",
+              "저는 선생님에게 칭찬받았어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-01-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "내가 그 일을 겪은 쪽이라는 점을 문장 맨 앞에 놓은 것은 어느 쪽인가요?",
+            "options": [
+              "先生が私を褒めました。",
+              "私は先生に褒められました。"
+            ],
+            "answer": 1,
+            "explanation": "수동에서는 칭찬받은 私가 앞에 와요. 행동한 사람은 先生に로 알려 줘요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -144,7 +188,7 @@
       "id": "lesson-02",
       "title": "사역 — 다른 사람이 어떤 행동을 하게 해요",
       "goal": "누가 행동하게 하는지와 그 행동을 할 사람이 누군지 구별해요.",
-      "minutes": 10,
+      "minutes": 15,
       "blocks": [
         {
           "type": "example",
@@ -214,6 +258,50 @@
           "id": "lesson-02-applied-check"
         },
         {
+          "id": "lesson-02-compare-reading",
+          "type": "table",
+          "title": "사역에서 실제 행동은 누가 하는지 먼저 봐요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "先生は本を読みました。",
+              "せんせいは ほんを よみました。",
+              "선생님은 책을 읽었어요."
+            ],
+            [
+              "先生は学生に本を読ませました。",
+              "せんせいは がくせいに ほんを よませました。",
+              "선생님은 학생에게 책을 읽게 했어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-02-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "책을 읽은 사람이 학생인 문장은 어느 쪽인가요?",
+            "options": [
+              "先生は本を読みました。",
+              "先生は学生に本を読ませました。"
+            ],
+            "answer": 1,
+            "explanation": "読ませました가 시킨 일을 설명해요. 学生に가 실제로 읽는 사람을 알려 줘요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -239,7 +327,7 @@
       "id": "lesson-03",
       "title": "사역수동 — 남이 시켜서 내가 해야 했어요",
       "goal": "시키는 사람의 지시로 내가 한 일을 사역수동으로 말해요.",
-      "minutes": 8,
+      "minutes": 13,
       "blocks": [
         {
           "type": "example",
@@ -340,6 +428,50 @@
           "id": "lesson-03-applied-explain"
         },
         {
+          "id": "lesson-03-compare-reading",
+          "type": "table",
+          "title": "누가 시켰는지와 누가 해야 했는지 구분해요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "母は弟に野菜を食べさせました。",
+              "ははは おとうとに やさいを たべさせました。",
+              "엄마는 동생에게 채소를 먹게 했어요."
+            ],
+            [
+              "弟は母に野菜を食べさせられました。",
+              "おとうとは ははに やさいを たべさせられました。",
+              "동생은 엄마가 시켜서 채소를 먹어야 했어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-03-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "동생이 원하지 않아도 먹어야 했다는 쪽에서 말하면 어느 문장인가요?",
+            "options": [
+              "母は弟に野菜を食べさせました。",
+              "弟は母に野菜を食べさせられました。"
+            ],
+            "answer": 1,
+            "explanation": "弟가 행동을 해야 했던 사람이고 母に가 시킨 사람이에요. 食べさせられました가 동생의 입장을 보여 줘요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -365,7 +497,7 @@
       "id": "lesson-04",
       "title": "S173의 전체 규칙표를 찾아볼 수 있게 옮겼어요",
       "goal": "활용표에서 す로 끝나는 동사의 사역과 사역수동을 찾아요.",
-      "minutes": 10,
+      "minutes": 15,
       "blocks": [
         {
           "type": "table",
@@ -450,10 +582,12 @@
             ]
           ],
           "sourceIds": [
-            "lesson-20"
+            "lesson-20",
+            "S173"
           ],
           "provenance": "supplement",
-          "id": "lesson-04-01"
+          "id": "lesson-04-01",
+          "title": "수동·사역·사역수동 · 전체 규칙 12행"
         },
         {
           "type": "text",
@@ -508,6 +642,50 @@
           "id": "lesson-04-applied-check"
         },
         {
+          "id": "lesson-04-compare-reading",
+          "type": "table",
+          "title": "표의 첫 열을 찾고 す로 끝나는 동사의 기본 형태를 확인해요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "先生は私に話させました。",
+              "せんせいは わたしに はなさせました。",
+              "선생님이 제게 말하게 했어요."
+            ],
+            [
+              "私は先生に話させられました。",
+              "わたしは せんせいに はなさせられました。",
+              "저는 선생님이 시켜서 말해야 했어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-04-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "말하라는 지시를 받은 내가 주어인 문장을 고르세요.",
+            "options": [
+              "先生は私に話させました。",
+              "私は先生に話させられました。"
+            ],
+            "answer": 1,
+            "explanation": "話す의 사역은 話させる, 사역수동은 話させられる예요. 표를 읽을 때 す 행에서 두 형태를 함께 찾아요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -533,7 +711,7 @@
       "id": "lesson-05",
       "title": "られる만 보고 뜻을 단정하면 헷갈려요",
       "goal": "られる가 가능인지 수동인지 문장의 사람과 대상에서 판단해요.",
-      "minutes": 10,
+      "minutes": 15,
       "blocks": [
         {
           "type": "text",
@@ -597,6 +775,50 @@
           "id": "lesson-05-applied-check"
         },
         {
+          "id": "lesson-05-compare-reading",
+          "type": "table",
+          "title": "られる 앞뒤에서 능력인지 수동인지 알아봐요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "この席から映画が見られます。",
+              "この せきから えいがが みられます。",
+              "이 자리에서 영화를 볼 수 있어요."
+            ],
+            [
+              "日記を弟に見られました。",
+              "にっきを おとうとに みられました。",
+              "동생이 제 일기를 보는 일을 겪었어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-05-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "동생이 한 행동 때문에 영향을 받은 말은 어느 쪽인가요?",
+            "options": [
+              "この席から映画が見られます。",
+              "日記を弟に見られました。"
+            ],
+            "answer": 1,
+            "explanation": "실제로 본 사람은 弟に예요. 첫 문장은 자리 조건에서 볼 수 있다는 가능을 표현해요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -622,7 +844,7 @@
       "id": "practice",
       "title": "이해 확인과 말하기",
       "goal": "같은 일을 시킨 사람과 해야 했던 사람의 관점으로 바꿔 말해요.",
-      "minutes": 8,
+      "minutes": 13,
       "blocks": [
         {
           "type": "reflection",
@@ -702,6 +924,50 @@
           "id": "practice-applied-explain"
         },
         {
+          "id": "practice-compare-reading",
+          "type": "table",
+          "title": "같은 사건을 말하는 관점에 따라 조사를 확인해요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "店長は私に床を掃除させました。",
+              "てんちょうは わたしに ゆかを そうじ させました。",
+              "점장이 제게 바닥을 청소하게 했어요."
+            ],
+            [
+              "私は店長に床を掃除させられました。",
+              "わたしは てんちょうに ゆかを そうじ させられました。",
+              "저는 점장이 시켜서 바닥을 청소해야 했어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "시키는 사람을 앞에 놓고 상황을 설명한 것은 어느 문장인가요?",
+            "options": [
+              "店長は私に床を掃除させました。",
+              "私は店長に床を掃除させられました。"
+            ],
+            "answer": 0,
+            "explanation": "첫 문장은 시킨 店長을 は로 놓아요. 두 번째는 해야 했던 나를 앞에 두며 店長に로 지시한 사람을 밝히죠."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -736,6 +1002,10 @@
     {
       "id": "applied-practice-20261204",
       "label": "2026-12-04 학습용 보충 예문 및 연습"
+    },
+    {
+      "id": "chapter-practice-20261207",
+      "label": "2026-12-07 장별 비교 예문과 해설"
     }
   ],
   "glossary": [
@@ -815,6 +1085,90 @@
       "reading": "よむ",
       "meaning": "읽다",
       "note": ""
+    },
+    {
+      "id": "tutor-6620-753b",
+      "word": "映画",
+      "reading": "えいが",
+      "meaning": "영화",
+      "note": ""
+    },
+    {
+      "id": "tutor-5199-771f",
+      "word": "写真",
+      "reading": "しゃしん",
+      "meaning": "사진",
+      "note": "S009의 사물·가구 어휘입니다. これは…です, …はどこにありますか로 연습해 보세요."
+    },
+    {
+      "id": "tutor-91ce-83dc",
+      "word": "野菜",
+      "reading": "やさい",
+      "meaning": "채소",
+      "note": ""
+    },
+    {
+      "id": "tutor-6383-9664",
+      "word": "掃除",
+      "reading": "そうじ",
+      "meaning": "청소",
+      "note": ""
+    },
+    {
+      "id": "tutor-65e5-8a18",
+      "word": "日記",
+      "reading": "にっき",
+      "meaning": "일기",
+      "note": ""
+    },
+    {
+      "id": "tutor-4f5c-6587",
+      "word": "作文",
+      "reading": "さくぶん",
+      "meaning": "작문",
+      "note": ""
+    },
+    {
+      "id": "tutor-5e97-9577",
+      "word": "店長",
+      "reading": "てんちょう",
+      "meaning": "점장",
+      "note": ""
+    },
+    {
+      "id": "tutor-5f1f",
+      "word": "弟",
+      "reading": "おとうと",
+      "meaning": "남동생",
+      "note": ""
+    },
+    {
+      "id": "tutor-59b9",
+      "word": "妹",
+      "reading": "いもうと",
+      "meaning": "여동생",
+      "note": ""
+    },
+    {
+      "id": "tutor-6bcd",
+      "word": "母",
+      "reading": "はは",
+      "meaning": "어머니",
+      "note": ""
+    },
+    {
+      "id": "tutor-5e8a",
+      "word": "床",
+      "reading": "ゆか",
+      "meaning": "바닥",
+      "note": ""
+    },
+    {
+      "id": "tutor-8a98-3046",
+      "word": "誘う",
+      "reading": "さそう",
+      "meaning": "권하다, 초대하다",
+      "note": ""
     }
   ],
   "coverage": [
@@ -833,12 +1187,13 @@
     },
     {
       "sourceId": "S173",
-      "status": "reference",
+      "status": "covered",
       "pageIds": [
         "lesson-01",
-        "practice"
+        "practice",
+        "lesson-04"
       ],
-      "reason": "기존 학습 노트가 연결하는 수업 자료"
+      "reason": "기존 학습 노트가 연결하는 수업 자료 전사된 표의 전체 행을 장에 연결했습니다."
     },
     {
       "sourceId": "applied-practice-20261204",
@@ -852,6 +1207,19 @@
         "practice"
       ],
       "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
+    },
+    {
+      "sourceId": "chapter-practice-20261207",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "practice"
+      ],
+      "reason": "각 장의 대조표와 장면 판단 문제입니다."
     }
   ]
 }

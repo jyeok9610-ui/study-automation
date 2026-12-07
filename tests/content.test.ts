@@ -7,6 +7,24 @@ import { searchBooks, validateLibraryLinks } from '../src/lib/search.ts';
 import { parseReading } from '../src/lib/storage.ts';
 const book=JSON.parse(fs.readFileSync(path.resolve('public/content/books/first-sentences.json'),'utf8'));
 const library=LibrarySchema.parse(JSON.parse(fs.readFileSync(path.resolve('public/content/library.json'),'utf8')));
+
+test('재편집된 모든 일본어 장에 가나·뜻 대조표와 판단 해설이 있다',()=>{
+ const reviewed=library.books.filter(summary=>summary.subject==='japanese').slice(3).filter(summary=>summary.id!=='verbs-and-routines');
+ for(const summary of reviewed){
+  const book=validateBook(JSON.parse(fs.readFileSync(path.join('public/content/books',summary.id+'.json'),'utf8')));
+  for(const page of book.pages){
+   const table=page.blocks.find(block=>block.id===page.id+'-compare-reading');
+   const check=page.blocks.find(block=>block.id===page.id+'-compare-check');
+   const practice=page.blocks.find(block=>block.id===page.id+'-applied-practice');
+   assert.ok(table?.rows&&check?.question&&practice?.reflection,book.id+'/'+page.id);
+   assert.deepEqual(check.question.options,table.rows.map(row=>row[0]));
+   for(const [,kana,meaning] of table.rows){
+    assert.match(kana,/\p{Script=Hiragana}|\p{Script=Katakana}/u);
+    assert.match(meaning,/\p{Script=Hangul}/u);
+   }
+  }
+ }
+});
 test('실제 원자료01 책의 원문·문항·용어집·연결을 검증한다',()=>{
  const b=validateBook(book);assert.equal(b.pages.length,8);assert.ok(b.pages.flatMap(p=>p.blocks).filter(b=>b.type==='question').length>=20);assert.equal(new Set(b.coverage.map(c=>c.sourceId)).size,10);assert.ok(b.glossary.length>=20);validateLibraryLinks(library,library.books.map(summary=>validateBook(JSON.parse(fs.readFileSync(path.resolve('public/content/books',summary.id+'.json'),'utf8')))));
  for(const p of b.pages)for(const block of p.blocks)if(block.question)assert.ok(block.question.explanation.length>15);

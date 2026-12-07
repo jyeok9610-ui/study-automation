@@ -1,5 +1,24 @@
 import { test, expect } from '@playwright/test';
 
+test('4권의 활용표와 17·20권 본문의 단어 읽기 종류를 펼쳐 본다',async({page})=>{
+ await page.goto('/#/books/comparison-and-connectors/pages/lesson-03');
+ const adjectiveTable=page.getByRole('region',{name:'い형용사 · 수업의 완성 활용표',exact:true});
+ await expect(adjectiveTable.locator('tbody tr')).toHaveCount(11);
+ await expect(page.getByRole('region',{name:'な형용사와 명사 · 수업의 완성 활용표',exact:true}).locator('tbody tr')).toHaveCount(13);
+ await page.goto('/#/books/directions-and-conditions/pages/practice');
+ await page.getByRole('button',{name:'交差点 단어 풀이',exact:true}).first().click();
+ const crossing=page.getByRole('dialog',{name:'交差点',exact:true});
+ await expect(crossing.locator('.word-reading')).toHaveText('こうさてん');
+ await expect(crossing.locator('.word-kanji-reading')).toHaveText(['こう','さ','てん']);
+ await expect(crossing).toContainText('읽기 종류 · 음독');
+ await page.goto('/#/books/passive-and-causative/pages/lesson-05');
+ await page.getByRole('button',{name:'日記 단어 풀이',exact:true}).first().click();
+ const diary=page.getByRole('dialog',{name:'日記',exact:true});
+ await expect(diary.locator('.word-reading')).toHaveText('にっき');
+ await expect(diary.locator('.word-kanji-reading .reading-audio-group > span:first-child')).toHaveText(['にっ','き']);
+ await expect(diary).toContainText('읽기 종류 · 음독');
+});
+
 test('5권의 동사 분류표에 읽기·뜻·활용이 있고 출근 단어를 통째로 확인한다',async({page})=>{
  await page.goto('/#/books/verbs-and-routines/pages/lesson-02');
  const group=page.getByRole('region',{name:'1그룹 · 끝소리 바꾸기 · 원자료 활용표'});

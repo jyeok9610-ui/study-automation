@@ -1,12 +1,12 @@
 {
   "id": "ability-and-change",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "subject": "japanese",
   "section": "일본어 19권",
   "title": "할 수 있는 일과 달라진 능력을 말해요",
   "subtitle": "가능형·ことができる·ようになる",
   "level": "기초",
-  "minutes": 62,
+  "minutes": 97,
   "coverColor": "#795544",
   "summary": "동사를 가능형으로 바꾸고 전에는 못 했지만 지금은 할 수 있게 된 일을 설명해요.",
   "objectives": [
@@ -20,7 +20,7 @@
       "id": "lesson-01",
       "title": "‘가요’와 ‘갈 수 있어요’는 달라요",
       "goal": "실제 행동과 행동이 가능한 상태를 다른 형태로 말해요.",
-      "minutes": 8,
+      "minutes": 13,
       "blocks": [
         {
           "title": "일본어로 메뉴를 읽을 수 있어요?",
@@ -119,6 +119,50 @@
           "id": "lesson-01-applied-explain"
         },
         {
+          "id": "lesson-01-compare-reading",
+          "type": "table",
+          "title": "한다는 말과 할 수 있다는 말을 읽고 답해요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "明日は車で行きます。",
+              "あしたは くるまで いきます。",
+              "내일은 차로 가요. 내일 어떻게 갈지 결정했어요."
+            ],
+            [
+              "明日なら車で行けます。",
+              "あしたなら くるまで いけます。",
+              "내일이라면 차로 갈 수 있어요. 특정 조건에서 가능해요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-01-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "일정이 아직 확정되지 않았고 내일만 가능하다고 알려 주려면 어느 쪽인가요?",
+            "options": [
+              "明日は車で行きます。",
+              "明日なら車で行けます。"
+            ],
+            "answer": 1,
+            "explanation": "行けます가 가능형이고 明日なら가 가능한 조건을 제한해 줘요. 行きます는 하겠다는 행동을 직접 말해요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -144,7 +188,7 @@
       "id": "lesson-02",
       "title": "명사＋できる, 행동＋ことができる도 있어요",
       "goal": "명사 뒤 できる와 행동 뒤 ことができる를 나눠 써요.",
-      "minutes": 8,
+      "minutes": 13,
       "blocks": [
         {
           "type": "text",
@@ -229,6 +273,50 @@
           "id": "lesson-02-applied-explain"
         },
         {
+          "id": "lesson-02-compare-reading",
+          "type": "table",
+          "title": "명사와 행동의 덩어리에 각각 できる를 연결해요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "ここでは水泳ができます。",
+              "ここでは すいえいが できます。",
+              "여기서는 수영을 할 수 있어요. 水泳은 활동 이름이에요."
+            ],
+            [
+              "ここでは泳ぐことができます。",
+              "ここでは およぐ ことが できます。",
+              "여기서는 헤엄칠 수 있어요. 泳ぐ에 こと를 붙였어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-02-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "동사를 그대로 써서 가능한 행동 전체를 가리킨 문장은 어느 쪽인가요?",
+            "options": [
+              "ここでは水泳ができます。",
+              "ここでは泳ぐことができます。"
+            ],
+            "answer": 1,
+            "explanation": "泳ぐこと가 동작을 가리키는 꾸러미예요. 명사 水泳은 こと를 더하지 않아도 ができます로 이어요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -254,7 +342,7 @@
       "id": "lesson-03",
       "title": "1그룹은 마지막 소리를 え단으로 바꿔요",
       "goal": "1그룹 어미를 え단으로 바꿔 가능형을 만들어요.",
-      "minutes": 8,
+      "minutes": 13,
       "blocks": [
         {
           "type": "text",
@@ -350,6 +438,50 @@
           "id": "lesson-03-applied-explain"
         },
         {
+          "id": "lesson-03-compare-reading",
+          "type": "table",
+          "title": "1그룹 가능형에서 끝소리를 え단으로 바꿔요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "この荷物を持ちます。",
+              "この にもつを もちます。",
+              "이 짐을 들어요. 행동을 말해요."
+            ],
+            [
+              "この荷物は持てます。",
+              "この にもつは もてます。",
+              "이 짐은 들 수 있어요. 능력이나 가능을 말해요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-03-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "짐이 무거운지 보고 들 수 있다고 답하는 것은 어느 쪽인가요?",
+            "options": [
+              "この荷物を持ちます。",
+              "この荷物は持てます。"
+            ],
+            "answer": 1,
+            "explanation": "持つ의 つ를 て로 바꾸고 る를 붙이면 持てる예요. 持てます의 て를 들어 보세요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -375,7 +507,7 @@
       "id": "lesson-04",
       "title": "2그룹과 불규칙 동사는 따로 봐요",
       "goal": "2그룹과 する·来る의 가능형을 따로 익혀요.",
-      "minutes": 10,
+      "minutes": 15,
       "blocks": [
         {
           "type": "text",
@@ -439,6 +571,50 @@
           "id": "lesson-04-applied-check"
         },
         {
+          "id": "lesson-04-compare-reading",
+          "type": "table",
+          "title": "見る와 来る는 られる가 붙어도 소리가 달라요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "ここで映画が見られます。",
+              "ここで えいがが みられます。",
+              "여기서 영화를 볼 수 있어요."
+            ],
+            [
+              "明日はここに来られます。",
+              "あしたは ここに こられます。",
+              "내일은 여기 올 수 있어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-04-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "내일 올 수 있다고 답한 문장에서 来られます를 어떻게 읽나요?",
+            "options": [
+              "ここで映画が見られます。",
+              "明日はここに来られます。"
+            ],
+            "answer": 1,
+            "explanation": "来る는 불규칙이라 くる에서 こられる로 바뀌어요. 見る의 가능은 みられる예요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -464,7 +640,7 @@
       "id": "lesson-05",
       "title": "이번 표의 모든 동사를 읽어 봐요",
       "goal": "가능형 표에서 원형과 바뀐 소리를 짝지어 읽어요.",
-      "minutes": 10,
+      "minutes": 15,
       "blocks": [
         {
           "type": "table",
@@ -569,10 +745,15 @@
             ]
           ],
           "sourceIds": [
-            "lesson-19"
+            "lesson-19",
+            "S174",
+            "S175",
+            "S176",
+            "S177"
           ],
           "provenance": "supplement",
-          "id": "lesson-05-01"
+          "id": "lesson-05-01",
+          "title": "가능과 능력의 변화 · 13행 원자료"
         },
         {
           "type": "text",
@@ -627,6 +808,50 @@
           "id": "lesson-05-applied-check"
         },
         {
+          "id": "lesson-05-compare-reading",
+          "type": "table",
+          "title": "표에서 비슷한 る의 앞소리와 그룹을 대조해요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "魚が食べられます。",
+              "さかなが たべられます。",
+              "생선을 먹을 수 있어요."
+            ],
+            [
+              "写真が撮れます。",
+              "しゃしんが とれます。",
+              "사진을 찍을 수 있어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-05-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "食べる처럼 る를 떼고 られる를 붙인 예는 어느 쪽인가요?",
+            "options": [
+              "魚が食べられます。",
+              "写真が撮れます。"
+            ],
+            "answer": 0,
+            "explanation": "食べる는 2그룹이라 食べられる예요. 撮る는 1그룹이라 마지막 る를 れ로 바꿔 撮れる예요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -652,7 +877,7 @@
       "id": "lesson-06",
       "title": "‘할 수 있어요’에 ‘이제는’을 더해 볼게요",
       "goal": "가능형에 ようになりました를 붙여 새로 생긴 능력을 말해요.",
-      "minutes": 10,
+      "minutes": 15,
       "blocks": [
         {
           "type": "example",
@@ -722,6 +947,50 @@
           "id": "lesson-06-applied-check"
         },
         {
+          "id": "lesson-06-compare-reading",
+          "type": "table",
+          "title": "지금 가능하다는 말에 변화가 있었는지 확인해요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "短い日本語の文が読めます。",
+              "みじかい にほんごの ぶんが よめます。",
+              "짧은 일본어 문장을 읽을 수 있어요."
+            ],
+            [
+              "短い日本語の文が読めるようになりました。",
+              "みじかい にほんごの ぶんが よめる ように なりました。",
+              "짧은 일본어 문장을 읽을 수 있게 됐어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "lesson-06-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "예전에는 못 읽었는데 연습한 뒤 읽을 수 있게 됐다고 말하는 문장은 어느 쪽인가요?",
+            "options": [
+              "短い日本語の文が読めます。",
+              "短い日本語の文が読めるようになりました。"
+            ],
+            "answer": 1,
+            "explanation": "가능형 読める 뒤에 ようになりました를 붙여 이전과 지금의 차이를 나타냈어요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -747,7 +1016,7 @@
       "id": "practice",
       "title": "이해 확인과 말하기",
       "goal": "가능한 일과 가능해진 일을 말하고 새 상황에 적용해요.",
-      "minutes": 8,
+      "minutes": 13,
       "blocks": [
         {
           "type": "reflection",
@@ -840,6 +1109,50 @@
           "id": "practice-applied-explain"
         },
         {
+          "id": "practice-compare-reading",
+          "type": "table",
+          "title": "능력인지 조건에 따라 가능한 일인지 상황에서 읽어요",
+          "headers": [
+            "일본어",
+            "읽기",
+            "뜻과 살펴볼 점"
+          ],
+          "rows": [
+            [
+              "一人で自転車に乗れます。",
+              "ひとりで じてんしゃに のれます。",
+              "혼자 자전거를 탈 수 있어요."
+            ],
+            [
+              "この道なら自転車で行けます。",
+              "この みちなら じてんしゃで いけます。",
+              "이 길이라면 자전거로 갈 수 있어요."
+            ]
+          ],
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "practice-compare-check",
+          "type": "question",
+          "title": "상황에 맞는 표현을 골라요",
+          "question": {
+            "prompt": "자전거는 탈 줄 알지만 공사 중인 길을 피할 수 있는지 말할 때 어느 답이 맞나요?",
+            "options": [
+              "一人で自転車に乗れます。",
+              "この道なら自転車で行けます。"
+            ],
+            "answer": 1,
+            "explanation": "この道なら가 탈 수 있는 경로의 조건이에요. 첫 문장은 사람의 능력을 말해요."
+          },
+          "sourceIds": [
+            "chapter-practice-20261207"
+          ],
+          "provenance": "supplement"
+        },
+        {
           "type": "reflection",
           "title": "새 상황에서 말해 봐요",
           "reflection": {
@@ -886,6 +1199,10 @@
     {
       "id": "applied-practice-20261204",
       "label": "2026-12-04 학습용 보충 예문 및 연습"
+    },
+    {
+      "id": "chapter-practice-20261207",
+      "label": "2026-12-07 장별 비교 예문과 해설"
     }
   ],
   "glossary": [
@@ -1014,6 +1331,97 @@
       "reading": "えき",
       "meaning": "역",
       "note": ""
+    },
+    {
+      "id": "tutor-6620-753b",
+      "word": "映画",
+      "reading": "えいが",
+      "meaning": "영화",
+      "note": ""
+    },
+    {
+      "id": "tutor-6c34-6cf3",
+      "word": "水泳",
+      "reading": "すいえい",
+      "meaning": "수영",
+      "note": "S004 수업 필기에 추가한 취미 명사입니다."
+    },
+    {
+      "id": "tutor-5199-771f",
+      "word": "写真",
+      "reading": "しゃしん",
+      "meaning": "사진",
+      "note": "S009의 사물·가구 어휘입니다. これは…です, …はどこにありますか로 연습해 보세요."
+    },
+    {
+      "id": "tutor-96fb-8a71",
+      "word": "電話",
+      "reading": "でんわ",
+      "meaning": "전화",
+      "note": "S009의 사물·가구 어휘입니다. これは…です, …はどこにありますか로 연습해 보세요."
+    },
+    {
+      "id": "tutor-4eca-65e5",
+      "word": "今日",
+      "reading": "きょう",
+      "meaning": "오늘",
+      "note": ""
+    },
+    {
+      "id": "tutor-660e-65e5",
+      "word": "明日",
+      "reading": "あした",
+      "meaning": "내일",
+      "note": ""
+    },
+    {
+      "id": "tutor-53bb-5e74",
+      "word": "去年",
+      "reading": "きょねん",
+      "meaning": "작년",
+      "note": ""
+    },
+    {
+      "id": "tutor-6bce-65e5",
+      "word": "毎日",
+      "reading": "まいにち",
+      "meaning": "매일",
+      "note": ""
+    },
+    {
+      "id": "tutor-7df4-7fd2",
+      "word": "練習",
+      "reading": "れんしゅう",
+      "meaning": "연습",
+      "note": ""
+    },
+    {
+      "id": "tutor-8377-7269",
+      "word": "荷物",
+      "reading": "にもつ",
+      "meaning": "짐, 소지품",
+      "note": ""
+    },
+    {
+      "id": "tutor-6f22-5b57",
+      "word": "漢字",
+      "reading": "かんじ",
+      "meaning": "한자",
+      "note": ""
+    },
+    {
+      "id": "tutor-4e00-4eba",
+      "word": "一人",
+      "reading": "ひとり",
+      "meaning": "한 사람, 혼자",
+      "note": ""
+    },
+    {
+      "id": "tutor-59b9",
+      "word": "妹",
+      "reading": "いもうと",
+      "meaning": "여동생",
+      "note": ""
     }
   ],
   "coverage": [
@@ -1033,30 +1441,37 @@
     },
     {
       "sourceId": "S174",
-      "status": "reference",
+      "status": "covered",
       "pageIds": [
         "lesson-01",
-        "practice"
+        "practice",
+        "lesson-05"
       ],
-      "reason": "기존 학습 노트가 연결하는 수업 자료"
+      "reason": "기존 학습 노트가 연결하는 수업 자료 전사된 표의 전체 행을 장에 연결했습니다."
     },
     {
       "sourceId": "S175",
-      "status": "reference",
-      "pageIds": [],
-      "reason": "기존 학습 노트가 연결하는 수업 자료"
+      "status": "covered",
+      "pageIds": [
+        "lesson-05"
+      ],
+      "reason": "기존 학습 노트가 연결하는 수업 자료 전사된 표의 전체 행을 장에 연결했습니다."
     },
     {
       "sourceId": "S176",
-      "status": "reference",
-      "pageIds": [],
-      "reason": "기존 학습 노트가 연결하는 수업 자료"
+      "status": "covered",
+      "pageIds": [
+        "lesson-05"
+      ],
+      "reason": "기존 학습 노트가 연결하는 수업 자료 전사된 표의 전체 행을 장에 연결했습니다."
     },
     {
       "sourceId": "S177",
-      "status": "reference",
-      "pageIds": [],
-      "reason": "기존 학습 노트가 연결하는 수업 자료"
+      "status": "covered",
+      "pageIds": [
+        "lesson-05"
+      ],
+      "reason": "기존 학습 노트가 연결하는 수업 자료 전사된 표의 전체 행을 장에 연결했습니다."
     },
     {
       "sourceId": "applied-practice-20261204",
@@ -1071,6 +1486,20 @@
         "practice"
       ],
       "reason": "각 장에서 배운 표현의 예문, 해설, 응용 연습"
+    },
+    {
+      "sourceId": "chapter-practice-20261207",
+      "status": "covered",
+      "pageIds": [
+        "lesson-01",
+        "lesson-02",
+        "lesson-03",
+        "lesson-04",
+        "lesson-05",
+        "lesson-06",
+        "practice"
+      ],
+      "reason": "각 장의 대조표와 장면 판단 문제입니다."
     }
   ]
 }
