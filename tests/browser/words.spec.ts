@@ -37,16 +37,31 @@ test('5권의 동사 분류표에 읽기·뜻·활용이 있고 출근 단어를
 });
 
 test('등록되지 않은 단어의 한자도 본문에서 뜻과 음독·훈독을 보여준다',async({page})=>{
- await page.goto('/#/books/verbs-and-routines/pages/lesson-02');
- const character=page.getByRole('button',{name:'死 한자 풀이',exact:true}).first();
+ await page.goto('/#/books/weather-and-invitations/pages/lesson-04');
+ const character=page.getByRole('button',{name:'霧 한자 풀이',exact:true}).first();
  await character.click();
- const popup=page.getByRole('dialog',{name:'死',exact:true});
- await expect(popup.locator('.word-meaning')).toHaveText('죽을 사');
- await expect(popup.locator('.word-character-line').filter({hasText:'음독'})).toContainText('し');
- await expect(popup.locator('.word-character-line').filter({hasText:'훈독'})).toContainText('しぬ');
+ const popup=page.getByRole('dialog',{name:'霧',exact:true});
+ await expect(popup.locator('.word-meaning')).toHaveText('안개 무');
+ await expect(popup.locator('.word-character-line').filter({hasText:'음독'})).toContainText('む');
+ await expect(popup.locator('.word-character-line').filter({hasText:'훈독'})).toContainText('きり');
  await expect(popup.locator('.word-reading')).toHaveCount(0);
  await page.keyboard.press('Escape');
  await expect(character).toBeFocused();
+});
+
+test('ます 앞부분은 표에 적힌 형태 그대로 읽고 기본형은 별도로 알려 준다',async({page})=>{
+ await page.goto('/#/books/verbs-and-routines/pages/lesson-02');
+ const table=page.locator('#lesson-02-01 table');
+ for(const [word,kana,base] of [['話し','はなし','話す（はなす）'],['死に','しに','死ぬ（しぬ）']]){
+  await expect(table).toContainText(word+'（'+kana+'）');
+  await table.getByRole('button',{name:word+' 단어 풀이',exact:true}).click();
+  const popup=page.getByRole('dialog',{name:word,exact:true});
+  await expect(popup.locator('.word-reading')).toHaveText(kana);
+  await expect(popup.locator('.word-note').filter({hasText:'기본형은'})).toContainText(base);
+  await popup.getByRole('button',{name:'단어 설명 닫기'}).click();
+ }
+ await table.getByRole('button',{name:'話します 단어 풀이',exact:true}).click();
+ await expect(page.getByRole('dialog',{name:'話します',exact:true}).locator('.word-reading')).toHaveText('はなします');
 });
 
 test('오늘은 단어 전체를 읽고 今과 日의 사전 읽기를 따로 볼 수 있다',async({page})=>{

@@ -1,5 +1,5 @@
 {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "subjects": [
     {
       "id": "japanese",
@@ -146,7 +146,7 @@
     },
     {
       "id": "verbs-and-routines",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "subject": "japanese",
       "section": "일본어 5권",
       "title": "동사로 하루 일과를 말해요",
