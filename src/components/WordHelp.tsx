@@ -3,6 +3,7 @@ import { X } from 'lucide-react';
 import { SpeechButton, useDeviceSpeech } from './DeviceSpeech';
 import { standaloneReading } from '../lib/speech';
 import { getWordEntries } from '../lib/word-data';
+import { applyPassageReadings } from '../lib/passage-readings';
 import { getReadingGuide, getReadingKind, characterReadings } from '../lib/word-readings';
 import { getCharacterReadings, kanjiRepeatMark } from '../lib/character-readings';
 import kanjiMeanings from '../content/japanese-kanji.json';
@@ -43,7 +44,7 @@ export function WordDefinition({entry}:{entry:GlossaryEntry}){
  const characters=[...new Set(entry.word.match(/\p{Script=Han}/gu)||[])];
  return <><p className="word-reading" lang="ja"><ReadingAudio reading={entry.reading} wordReading={entry.reading} label={'단어 '+entry.word}/></p><p className="word-meaning">{entry.meaning}</p>
   {characters.length>0&&<section className="word-kanji">
-   <h3>{guide?.grouped?'한자 뜻과 사전 읽기':'이 단어에서의 읽기와 한자 뜻'}</h3>
+   <h3>{!guide||guide.grouped?'한자 뜻과 사전 읽기':'이 단어에서의 읽기와 한자 뜻'}</h3>
    {guide?.note&&<p className="word-reading-note">{guide.note}</p>}
    <dl>{characters.map(character=>{
     const inWord=characterReadings(guide,character);
@@ -72,7 +73,7 @@ export function WordHelpProvider({children,entries,enabled=true}:{entries:Glossa
  const popup=useRef<HTMLDivElement>(null),closeButton=useRef<HTMLButtonElement>(null),titleId=useId();
  const split=useMemo(()=>{
   const matchWords=createWordMatcher(enabled?getWordEntries(entries):[]);
-  return enabled?(text:string)=>matchWords(text).flatMap(withCharacterHelp):matchWords;
+  return enabled?(text:string)=>applyPassageReadings(text,matchWords(text)).flatMap(withCharacterHelp):matchWords;
  },[entries,enabled]);
  const close=(restore=false)=>{popup.current?.hidePopover();if(restore&&selection?.anchor.isConnected)requestAnimationFrame(()=>selection.anchor.focus({preventScroll:true}));};
  useEffect(()=>{

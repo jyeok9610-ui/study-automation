@@ -1,5 +1,24 @@
 import { test, expect } from '@playwright/test';
 
+test('활용형을 누르면 해당 형태의 읽기를 기본형과 구분한다', async ({ page }) => {
+ const examples = [
+  ['verbs-and-routines', 'lesson-06', '窓が開いていることに気づきました。', '開いて', 'あいて', '開く（あく）'],
+  ['te-ta-tari', 'lesson-02', '本を開いて、名前を書きます。', '開いて', 'ひらいて', '開く（ひらく）'],
+  ['te-ta-tari', 'lesson-01', '', '来て', 'きて', '来る（くる）'],
+  ['verb-review-and-nai', 'lesson-01', '', '死なない', 'しなない', '死ぬ（しぬ）'],
+  ['passive-and-causative', 'lesson-04', '', '話させられる', 'はなさせられる', '話す（はなす）'],
+ ];
+ for (const [book, chapter, sentence, word, kana, base] of examples) {
+  await page.goto('/#/books/' + book + '/pages/' + chapter);
+  const passage = sentence ? page.locator('.japanese').filter({ hasText: sentence }) : page.locator('.reading-paper');
+  await passage.getByRole('button', { name: word + ' 단어 풀이', exact: true }).first().click();
+  const popup = page.getByRole('dialog', { name: word, exact: true });
+  await expect(popup.locator('.word-reading')).toHaveText(kana);
+  await expect(popup.locator('.word-note').filter({ hasText: '기본형은' })).toContainText(base);
+  await popup.getByRole('button', { name: '단어 설명 닫기' }).click();
+ }
+});
+
 test('4권의 활용표와 17·20권 본문의 단어 읽기 종류를 펼쳐 본다',async({page})=>{
  await page.goto('/#/books/comparison-and-connectors/pages/lesson-03');
  const adjectiveTable=page.getByRole('region',{name:'い형용사 · 수업의 완성 활용표',exact:true});

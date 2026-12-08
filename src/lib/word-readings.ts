@@ -26,7 +26,7 @@ export function getReadingGuide(entry:GlossaryEntry):ReadingGuide|undefined{
  const group=(note:string):ReadingGuide=>({parts:[{text:entry.word,reading:primary}],grouped:true,note});
  if(entry.word==='時計')return group('時計는 글자별 소리로 나누기보다 とけい라는 단어 전체로 읽어주세요.');
  const explicit=authored[entry.word];
- if(explicit){
+ if(explicit&&explicit.map(([,reading])=>reading).join('')===primary){
   if(explicit.length===1 && /\p{Script=Han}.*\p{Script=Han}/u.test(entry.word)){
    return group('이 표현은 '+primary+'라고 단어 전체를 묶어 읽어요. 아래의 음독·훈독은 글자 자체의 사전 읽기예요.');
   }

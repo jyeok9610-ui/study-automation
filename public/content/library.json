@@ -222,7 +222,7 @@
     },
     {
       "id": "verb-review-and-nai",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 9권",
       "title": "하지 않는 행동과 부탁을 말해요",
@@ -260,7 +260,7 @@
     },
     {
       "id": "stories-and-plain-form",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 11권",
       "title": "보통형으로 사건을 이야기해요",
