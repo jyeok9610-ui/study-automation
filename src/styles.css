@@ -2046,11 +2046,11 @@ img {
 .dictionary-list {
   margin-top:20px;
 }
-.dictionary-list details {
+.dictionary-list>details {
   border-bottom:1px solid #dfe3ea;
   padding:15px 0;
 }
-.dictionary-list summary {
+.dictionary-list>details>summary {
   display:flex;
   justify-content:space-between;
   gap:10px;
@@ -2058,11 +2058,11 @@ img {
   align-items:center;
   min-height:32px;
 }
-.dictionary-list summary>span {
+.dictionary-list>details>summary>span {
   font-size:19px;
   font-weight:550;
 }
-.dictionary-list summary small {
+.dictionary-list>details>summary small {
   color:#606a79;
   font-size:12px;
   text-align:right;
@@ -3200,10 +3200,17 @@ button.word-link:active{transform:none}
 .word-popover-header h2{line-height:2.2}
 .word-popover-header ruby{ruby-align:center}
 .word-popover-header rt{font-size:12px;font-weight:500;color:var(--accent-text);line-height:1.4;letter-spacing:0}
-.word-kanji dd{display:grid;gap:2px}
+.word-kanji dd{display:grid;gap:2px;min-width:0}
 .word-kanji-reading{color:var(--accent-text);font-size:16px;font-weight:550}
 .word-kanji-meaning{font-size:14px}
 .word-reading-note{margin:0 0 14px;color:var(--muted);font-size:12px;line-height:1.8}
+.word-character-readings{display:grid;gap:3px;margin:6px 0;color:var(--ink);font-size:14px;line-height:1.65}
+.word-character-line{display:grid;grid-template-columns:2.5em minmax(0,1fr);gap:6px}
+.word-character-line>span:first-child{color:var(--muted);font-size:12px}
+.word-character-line>[lang=ja]{overflow-wrap:anywhere}
+.word-character-details summary{cursor:pointer;color:var(--accent-text);font-size:12px}
+.word-reading-source{display:block;margin-top:10px;font-size:12px}
+.word-symbol-note{margin:6px 0;font-size:13px;line-height:1.65}
 
 .speech-control{display:inline-flex;align-items:center;flex-wrap:wrap;max-width:100%;vertical-align:middle}
 button.speech-button{display:inline-grid;place-items:center;flex-shrink:0;width:44px;height:44px;min-height:44px;margin:0;padding:0;border:0;border-radius:12px;background:transparent;color:var(--accent-text);vertical-align:middle}

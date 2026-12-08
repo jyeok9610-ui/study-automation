@@ -28,7 +28,7 @@ export function getReadingGuide(entry:GlossaryEntry):ReadingGuide|undefined{
  const explicit=authored[entry.word];
  if(explicit){
   if(explicit.length===1 && /\p{Script=Han}.*\p{Script=Han}/u.test(entry.word)){
-   return group('이 표현은 '+primary+'라고 단어 전체로 읽어요. 한자별 뜻은 아래에서 확인할 수 있어요.');
+   return group('이 표현은 '+primary+'라고 단어 전체를 묶어 읽어요. 아래의 음독·훈독은 글자 자체의 사전 읽기예요.');
   }
   return {parts:explicit.map(([text,reading])=>({text,reading})),note:entry.reading.includes('／')?'아래 글자별 표시는 첫 번째 읽기를 기준으로 했어요.':undefined};
  }

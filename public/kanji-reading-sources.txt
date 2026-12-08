@@ -1,0 +1,15 @@
+Japanese character readings (on and kun)
+
+Source: KANJIDIC2, Electronic Dictionary Research and Development Group.
+Project: https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+Licence: Creative Commons Attribution-ShareAlike 4.0 International
+https://www.edrdg.org/edrdg/licence.html
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Reading fields extracted from david luz gouveia's JSON conversion:
+https://github.com/davidluzgouveia/kanji-data/tree/00fd7079c3890f430759536f91aa5e854ec0ca4f
+
+Adaptation: selected the Japanese on and kun reading fields for the characters
+with an explanation in this library, removed spacing markers in the display,
+and left contextual word readings in the existing textbook dictionary.
+The derived Japanese character reading dataset is available under CC BY-SA 4.0.

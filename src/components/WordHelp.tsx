@@ -4,6 +4,7 @@ import { SpeechButton, useDeviceSpeech } from './DeviceSpeech';
 import { standaloneReading } from '../lib/speech';
 import { getWordEntries } from '../lib/word-data';
 import { getReadingGuide, getReadingKind, characterReadings } from '../lib/word-readings';
+import { getCharacterReadings, kanjiRepeatMark } from '../lib/character-readings';
 import kanjiMeanings from '../content/japanese-kanji.json';
 import { createWordMatcher, type GlossaryEntry, type WordPart } from '../lib/words';
 
@@ -18,16 +19,51 @@ function withCharacterHelp(part:WordPart):WordPart[]{
  return part.text.split(/(\p{Script=Han})/u).filter(Boolean).map(text=>({text,entry:characterEntries.get(text)}));
 }
 
+function DictionaryReadings({character}:{character:string}){
+ if(character===kanjiRepeatMark)return <p className="word-symbol-note">따로 읽는 소리가 없어요. 앞 한자를 반복하며, 단어에 따라 소리가 달라질 수 있어요.</p>;
+ const {on,kun}=getCharacterReadings(character);
+ return <div className="word-character-readings">
+  {on.length>0&&<CharacterReadingList label="음독" readings={on}/>}
+  {kun.length>0&&<CharacterReadingList label="훈독" readings={kun}/>}
+ </div>;
+}
+
+function CharacterReadingList({label,readings}:{label:string;readings:string[]}){
+ return <div className="word-character-line"><span>{label}</span><span lang="ja">{readings.map(reading=>reading.replace(/^-|-$|\./gu,mark=>mark==='.'?'':'〜')).join('、')}</span></div>;
+}
+
 export function WordDefinition({entry}:{entry:GlossaryEntry}){
- if(!entry.reading)return <p className="word-meaning">{entry.meaning}</p>;
+ if(!entry.reading)return <>
+  <p className="word-meaning">{entry.meaning}</p>
+  <DictionaryReadings character={entry.word}/>
+  <ReadingSource/>
+ </>;
  const guide=getReadingGuide(entry);
  const kind=getReadingKind(entry);
  const characters=[...new Set(entry.word.match(/\p{Script=Han}/gu)||[])];
  return <><p className="word-reading" lang="ja"><ReadingAudio reading={entry.reading} wordReading={entry.reading} label={'단어 '+entry.word}/></p><p className="word-meaning">{entry.meaning}</p>
-  {characters.length>0&&<section className="word-kanji"><h3>이 단어에서의 읽기와 한자 뜻</h3>{guide?.note&&<p className="word-reading-note">{guide.note}</p>}<dl>{characters.map(character=><div key={character}><dt lang="ja">{character}</dt><dd>{characterReadings(guide,character)&&<span className="word-kanji-reading" lang="ja"><ReadingAudio reading={characterReadings(guide,character)} wordReading={entry.reading} label={'한자 '+character}/></span>}<span className="word-kanji-meaning">{meanings[character]||'풀이 준비 중'}</span></dd></div>)}</dl></section>}
+  {characters.length>0&&<section className="word-kanji">
+   <h3>{guide?.grouped?'한자 뜻과 사전 읽기':'이 단어에서의 읽기와 한자 뜻'}</h3>
+   {guide?.note&&<p className="word-reading-note">{guide.note}</p>}
+   <dl>{characters.map(character=>{
+    const inWord=characterReadings(guide,character);
+    return <div key={character}><dt lang="ja">{character}</dt><dd>
+     {inWord&&<span className="word-kanji-reading" lang="ja"><ReadingAudio reading={inWord} wordReading={entry.reading} label={'한자 '+character}/></span>}
+     <span className="word-kanji-meaning">{meanings[character]||'풀이 준비 중'}</span>
+     {inWord
+      ? <details className="word-character-details"><summary>이 한자의 음독·훈독</summary><DictionaryReadings character={character}/></details>
+      : <DictionaryReadings character={character}/>}
+    </dd></div>;
+   })}</dl>
+   <ReadingSource/>
+  </section>}
   {kind&&<p className="word-note">읽기 종류 · {kind}</p>}
   {entry.note&&<p className="word-note">{entry.note}</p>}
  </>;
+}
+
+function ReadingSource(){
+ return <small className="word-reading-source"><a href={import.meta.env.BASE_URL+'kanji-reading-sources.txt'} target="_blank" rel="noreferrer">한자 읽기 출처</a></small>;
 }
 
 export function WordHelpProvider({children,entries,enabled=true}:{entries:GlossaryEntry[];enabled?:boolean}&PropsWithChildren){

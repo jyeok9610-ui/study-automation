@@ -36,15 +36,35 @@ test('5권의 동사 분류표에 읽기·뜻·활용이 있고 출근 단어를
  await expect(popup).toContainText('읽기 종류 · 음독');
 });
 
-test('등록되지 않은 단어의 한자도 본문에서 뜻을 보여준다',async({page})=>{
+test('등록되지 않은 단어의 한자도 본문에서 뜻과 음독·훈독을 보여준다',async({page})=>{
  await page.goto('/#/books/verbs-and-routines/pages/lesson-02');
  const character=page.getByRole('button',{name:'死 한자 풀이',exact:true}).first();
  await character.click();
  const popup=page.getByRole('dialog',{name:'死',exact:true});
  await expect(popup.locator('.word-meaning')).toHaveText('죽을 사');
+ await expect(popup.locator('.word-character-line').filter({hasText:'음독'})).toContainText('し');
+ await expect(popup.locator('.word-character-line').filter({hasText:'훈독'})).toContainText('しぬ');
  await expect(popup.locator('.word-reading')).toHaveCount(0);
  await page.keyboard.press('Escape');
  await expect(character).toBeFocused();
+});
+
+test('오늘은 단어 전체를 읽고 今과 日의 사전 읽기를 따로 볼 수 있다',async({page})=>{
+ await page.goto('/#/books/verbs-and-routines/pages/lesson-02');
+ await page.getByRole('button',{name:'今日 단어 풀이',exact:true}).first().click();
+ const today=page.getByRole('dialog',{name:'今日',exact:true});
+ await expect(today.locator('.word-reading')).toHaveText('きょう');
+ await expect(today.locator('.word-kanji-reading')).toHaveCount(0);
+ const now=today.locator('dl > div').filter({has:page.locator('dt',{hasText:/^今$/})});
+ const day=today.locator('dl > div').filter({has:page.locator('dt',{hasText:/^日$/})});
+ await expect(now.locator('.word-character-readings')).toContainText('いま');
+ await expect(day.locator('.word-character-readings')).toContainText('にち');
+ await expect(day.locator('.word-character-readings')).toContainText('ひ');
+ await expect(today).toContainText('읽기 종류 · 숙자훈');
+ await today.getByRole('button',{name:'단어 설명 닫기'}).click();
+ await page.goto('/#/books/comparison-and-connectors/pages/lesson-05');
+ await page.getByRole('button',{name:'今朝 단어 풀이',exact:true}).first().click();
+ await expect(page.getByRole('dialog',{name:'今朝',exact:true}).locator('.word-reading')).toHaveText('けさ');
 });
 
 test('보강 장에서 질문·답변과 모델 답안의 읽기·뜻을 따로 보여준다',async({page})=>{
@@ -84,8 +104,8 @@ test('표의 긴 단어와 사전에도 같은 풀이가 있고 페이지 이동
  await page.getByRole('button',{name:'메뉴 열기',exact:true}).click();await expect(popup).toBeHidden();
  await page.getByRole('navigation',{name:'주 메뉴'}).getByRole('link',{name:'내 서재',exact:true}).click();await expect(page).toHaveURL(/#\/library$/);await expect(page.locator('.word-popover')).toHaveCount(0);
  await page.goto('/#/books/first-sentences/pages/nominal');await page.getByRole('button',{name:'사전',exact:true}).click();
- await page.locator('.dictionary-list details').filter({has:page.locator('summary span',{hasText:/^学生$/})}).locator('summary').click();
- const entry=page.locator('.dictionary-list details[open]').first();await expect(entry.locator('.word-kanji-meaning')).toHaveText(['배울 학','날 생']);
+ await page.locator('.dictionary-list > details').filter({has:page.locator('summary span',{hasText:/^学生$/})}).locator(':scope > summary').click();
+ const entry=page.locator('.dictionary-list > details[open]').first();await expect(entry.locator('.word-kanji-meaning')).toHaveText(['배울 학','날 생']);
 });
 test('누락 단어와 숫자 날짜도 분명한 파란 단어로 표시한다',async({page})=>{
  for(const [pageId,word,reading] of [['nominal','会社員','かいしゃいん'],['hobbies','日本語','にほんご'],['dates','3日','みっか']]){
@@ -98,7 +118,7 @@ test('누락 단어와 숫자 날짜도 분명한 파란 단어로 표시한다'
  await page.getByRole('button',{name:'사전',exact:true}).click();
  for(const [word,reading] of [['20分','にじゅっぷん'],['2000年','にせんねん']]){
   await page.getByLabel('단어·읽기·뜻 찾기').fill(word);
-  const entry=page.locator('.dictionary-list details').filter({has:page.locator('summary span',{hasText:new RegExp('^'+word+'$')})});await entry.locator('summary').click();await expect(entry.locator('.word-reading')).toHaveText(reading);
+  const entry=page.locator('.dictionary-list > details').filter({has:page.locator('summary span',{hasText:new RegExp('^'+word+'$')})});await entry.locator(':scope > summary').click();await expect(entry.locator('.word-reading')).toHaveText(reading);
  }});
 test('단어 안의 한자 읽기와 통째로 읽는 예외를 구분한다',async({page})=>{
  await page.goto('/#/books/first-sentences/pages/dates');
