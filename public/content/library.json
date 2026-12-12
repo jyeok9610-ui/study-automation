@@ -1,5 +1,5 @@
 {
-  "version": "1.3.7",
+  "version": "1.4.0",
   "subjects": [
     {
       "id": "japanese",
@@ -55,6 +55,14 @@
           "path": "tools/market-cycle-lab.html"
         }
       ]
+    },
+    {
+      "id": "english",
+      "title": "영어",
+      "subtitle": "한 문장에서 이야기로",
+      "description": "내 경험으로 답하는 오픽 말하기 연습.",
+      "color": "#355b80",
+      "motif": "Aa"
     }
   ],
   "books": [
@@ -469,6 +477,25 @@
         "미리 외워야 할 철학 용어는 없습니다. 읽다가 낯선 말은 사전에서 확인하세요."
       ],
       "pageCount": 4
+    },
+    {
+      "id": "opic-speaking",
+      "version": "1.0.0",
+      "subject": "english",
+      "section": "영어 회화",
+      "title": "퇴근 후 8분, 오픽 말하기",
+      "subtitle": "IM2에서 AL을 목표로 하는 26주 영작과 말하기",
+      "level": "기초부터 실전까지",
+      "minutes": 3770,
+      "coverColor": "#355b80",
+      "summary": "월요일에는 한국어 세 문장을 영어로 바꾸고, 주말에는 같은 소재로 처음 듣는 질문에 답해 보세요. 바쁜 날은 한 문장만 2분간 연습합니다. 23주부터는 매주 15문항 모의 연습이 이어집니다.",
+      "objectives": [
+        "짧은 문장을 만들고 과거와 현재, 앞으로의 계획을 연결합니다.",
+        "경험을 구체적으로 설명하고 예상 밖의 상황에서 해결책을 제시합니다.",
+        "녹음을 다시 듣고 반복되는 실수 하나를 스스로 고칩니다."
+      ],
+      "prerequisites": [],
+      "pageCount": 26
     }
   ],
   "paths": [
