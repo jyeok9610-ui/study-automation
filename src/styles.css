@@ -3231,3 +3231,23 @@ button.speech-button:hover,button.speech-button[aria-pressed=true]{background:va
 .reflection-explanation { margin-top:20px; }
 .reflection-explanation summary { cursor:pointer; color:var(--accent-text); line-height:1.7; font-weight:600; }
 .reflection-explanation .explanation { margin-top:12px; }
+
+.practice-days {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 18px 0;
+}
+.practice-days button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid currentColor;
+  border-radius: 12px;
+}
+.listening-prompt summary, .practice-draft summary {
+  cursor: pointer;
+  padding: 10px 0;
+  color: var(--accent-text);
+}
+.listening-prompt p { line-height: 1.7; }
+.practice-draft + .reflection-explanation { margin-top: 0; }

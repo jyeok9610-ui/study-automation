@@ -36,15 +36,30 @@ function PracticeText({text}:{text:string}) {
  if (!speech?.english || !/^[A-Za-z]/.test(text) || /[가-힣]/.test(text)) return <WordText text={text}/>;
  return <><span lang="en">{text}</span> <SpeechButton text={text} label={text.slice(0,60)}/></>;
 }
+function ListeningPrompt({prompt}:{prompt:string}) {
+  return <div className="listening-prompt">
+    <span>먼저 듣고 답해 보세요 <SpeechButton text={prompt} label="영어 질문"/></span>
+    <details><summary>질문 원문 보기</summary><p lang="en">{prompt}</p></details>
+  </div>;
+}
+
 function ReflectionCard({block}:{block:Block}) {
   const question=block.reflection!,[answer,setAnswer]=useState('');
+  const english = useDeviceSpeech()?.english;
+  const listenFirst = english && /^[A-Za-z]/.test(question.prompt) && !/[가-힣]/.test(question.prompt);
   const answerId=block.id+'-answer',hintId=block.id+'-hint';
   return <div className="question reflection"><h3>{block.title||'생각을 적어 볼까요?'}</h3>
-    <p className="reflection-prompt"><PracticeText text={question.prompt}/></p>
+    {listenFirst ? <ListeningPrompt prompt={question.prompt}/> :
+      <p className="reflection-prompt"><PracticeText text={question.prompt}/></p>}
+    {english && <details className="practice-draft"><summary>직접 써 보기</summary>
+      <textarea aria-label="영어 연습" rows={3} maxLength={5000} value={answer} onChange={event=>setAnswer(event.target.value)}/>
+      <p className="reflection-hint">연습 답은 페이지를 떠나면 지워집니다.</p>
+    </details>}
+    {!english && <>
     <label className="field-label" htmlFor={answerId}>생각 적기</label>
     <textarea id={answerId} aria-describedby={hintId} rows={4} maxLength={5000} value={answer} onChange={event=>setAnswer(event.target.value)}/>
-    <p id={hintId} className="reflection-hint">이 답은 페이지를 떠나거나 새로고침하면 비워집니다. 보관할 생각은 메모에 적어주세요.</p>
-    <details className="reflection-explanation"><summary>해설과 검토 기준 보기</summary>
+    <p id={hintId} className="reflection-hint">이 답은 페이지를 떠나거나 새로고침하면 비워집니다. 보관할 생각은 메모에 적어주세요.</p></>}
+    <details className="reflection-explanation"><summary>{english ? '예시와 해설 보기' : '해설과 검토 기준 보기'}</summary>
       {block.examples?.map((example,index)=><ExampleView key={index} example={example}/>)}
       <div className="explanation">{question.explanation.split(/\n{2,}/).map((text,index)=><p key={index}><PracticeText text={text}/></p>)}</div>
     </details>
@@ -52,7 +67,7 @@ function ReflectionCard({block}:{block:Block}) {
 }
 function BlockView({block,showSources,epoch}:{block:Block;showSources:boolean;epoch:number}) {
   const provenance=block.provenance==='supplement'?'이해를 돕는 보충':block.provenance==='correction'?'교정을 반영한 설명':'원자료를 바탕으로';
-  return <section className={'learning-block block-'+block.type} id={block.id} data-block-id={block.id}>
+  return <section className={'learning-block block-'+block.type} id={block.id} tabIndex={block.id.includes('-day-') ? -1 : undefined} data-block-id={block.id}>
     {block.type==='question'?<QuestionCard key={block.id+'-'+epoch} block={block}/>:block.type==='reflection'?<ReflectionCard key={block.id+'-'+epoch} block={block}/>:<>
       {block.title&&<h2><WordText text={block.title}/></h2>}
       {block.text&&block.text.split(/\n{2,}/).map((v,i)=><p key={i}><WordText text={v}/></p>)}
@@ -60,6 +75,9 @@ function BlockView({block,showSources,epoch}:{block:Block;showSources:boolean;ep
       {block.type==='table'&&<div className="table-scroll" role="region" aria-label={block.title||'학습 표'} tabIndex={0}><table><thead><tr>{block.headers?.map((h,i)=><th key={i}><WordText text={h}/></th>)}</tr></thead><tbody>{block.rows?.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j}><WordText text={cell}/></td>)}</tr>)}</tbody></table></div>}
       {block.type==='dialogue'&&<DialogueLab/>}{block.type==='position'&&<PositionLab/>}{block.type==='sentence'&&<SentenceLab/>}{block.type==='counter'&&<CounterLab/>}
     </>}
+    {block.id.endsWith('-restart-condition') && <button className="text-button" onClick={()=>{
+      document.querySelector('.practice-days')?.scrollIntoView({block:'center'});
+    }}>요일 선택으로 돌아가기</button>}
     {showSources&&<p className="provenance">{provenance} · {block.sourceIds.join(' · ')}</p>}
   </section>;
 }
@@ -156,6 +174,15 @@ export default function Reader() {
     <main className="reader-main" id="main"><div className="reader-toolbar"><button className="text-button mobile-toc" onClick={()=>setToc(!toc)} aria-expanded={toc}><List size={18}/>목차</button><span>{index+1} / {book.pages.length}</span><div><BookmarkButton key={bookId+'/'+pageId} bookId={bookId} pageId={pageId}/><button onClick={event=>togglePanel('dictionary',event.currentTarget)} aria-expanded={panel==='dictionary'}>사전</button><button onClick={event=>togglePanel('sources',event.currentTarget)} aria-expanded={panel==='sources'}>출처</button><button aria-label="메모" onClick={event=>togglePanel('notes',event.currentTarget)} aria-expanded={panel==='notes'}><MessageSquare size={16}/><span>메모</span></button></div></div>
       <article className="reading-paper"><header className="page-header"><Link to={'/subjects/'+book.subject}>{book.section}</Link><h1><WordText text={page.title}/></h1><p className="page-goal"><WordText text={page.goal}/></p><span className="read-time">차근차근 약 {page.minutes}분</span></header>
         {book.subject==='japanese'&&<p className="word-help-hint">파란색 단어를 누르면 읽기와 한자 풀이를 볼 수 있어요.</p>}
+        {book.id==='opic-speaking' && <nav className="practice-days" aria-label="요일별 학습">
+          {page.blocks.filter(block=>block.id.startsWith(page.id+'-day-')).map(block=>
+            <button className="text-button" key={block.id} onClick={()=>{
+              const target=document.getElementById(block.id);
+              target?.scrollIntoView({block:'start'});
+              target?.focus({preventScroll:true});
+            }}>{block.title?.split(' · ')[0]}</button>
+          )}
+        </nav>}
         {page.blocks.map(block=><BlockView key={block.id+'-'+epoch} block={block} epoch={epoch} showSources={showSources}/>)}
         <footer className="page-end"><BookOpen size={30}/><h2>오늘 이해한 것을 한 문장으로 말해 보세요</h2><p>정답을 외웠는지보다, 왜 그렇게 생각하는지 설명할 수 있는지 확인해 보세요.</p><div className="choice-row"><button aria-pressed={progress?.readPages.includes(pageId)||false} onClick={()=>mark('readPages')}><Check size={17}/>읽음 표시</button><button aria-pressed={progress?.reviewPages.includes(pageId)||false} onClick={()=>mark('reviewPages')}>복습 표시</button></div><p className="save-status" role="status">{saveMessage}</p><p className="quiet">읽던 위치와 진도는 이 브라우저에 남아요. 문제와 이전 풀이 기록은 다시 열 때 비워져요.</p></footer>
       </article>
