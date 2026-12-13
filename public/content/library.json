@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "subjects": [
     {
       "id": "japanese",
@@ -68,7 +68,7 @@
   "books": [
     {
       "id": "first-sentences",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "subject": "japanese",
       "section": "첫 문장",
       "title": "나를 소개하고 주변을 말하는 첫 문장",
@@ -92,7 +92,7 @@
     },
     {
       "id": "time-and-counters",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "subject": "japanese",
       "section": "일본어 2권",
       "title": "일정과 수량을 말해요",
@@ -114,7 +114,7 @@
     },
     {
       "id": "prices-and-adjectives",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "subject": "japanese",
       "section": "일본어 3권",
       "title": "가격을 묻고 특징을 설명해요",
@@ -135,7 +135,7 @@
     },
     {
       "id": "comparison-and-connectors",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 4권",
       "title": "비교하고 이유를 이어 말해요",
@@ -154,7 +154,7 @@
     },
     {
       "id": "verbs-and-routines",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "subject": "japanese",
       "section": "일본어 5권",
       "title": "동사로 하루 일과를 말해요",
@@ -173,7 +173,7 @@
     },
     {
       "id": "daily-questions",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "subject": "japanese",
       "section": "일본어 6권",
       "title": "일상 질문에 한 문장 더 답해요",
@@ -192,7 +192,7 @@
     },
     {
       "id": "te-ta-tari",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 7권",
       "title": "행동을 이어 말하고 예를 들어요",
@@ -211,7 +211,7 @@
     },
     {
       "id": "state-permission-ability",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 8권",
       "title": "상태를 설명하고 허락을 구해요",
@@ -230,7 +230,7 @@
     },
     {
       "id": "verb-review-and-nai",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "subject": "japanese",
       "section": "일본어 9권",
       "title": "하지 않는 행동과 부탁을 말해요",
@@ -249,7 +249,7 @@
     },
     {
       "id": "nai-and-volitional",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "subject": "japanese",
       "section": "일본어 10권",
       "title": "하려는 일과 계획을 말해요",
@@ -268,7 +268,7 @@
     },
     {
       "id": "stories-and-plain-form",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "subject": "japanese",
       "section": "일본어 11권",
       "title": "보통형으로 사건을 이야기해요",
@@ -287,7 +287,7 @@
     },
     {
       "id": "plain-form-and-invitations",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 12권",
       "title": "함께하자고 권하고 사정을 설명해요",
@@ -306,7 +306,7 @@
     },
     {
       "id": "supplement-requests-and-review",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 13권",
       "title": "부탁을 주고받고 대안을 제시해요",
@@ -325,7 +325,7 @@
     },
     {
       "id": "advice-reasons-and-opinions",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 14권",
       "title": "이유를 들어 조언하고 의견을 말해요",
@@ -344,7 +344,7 @@
     },
     {
       "id": "hearsay-and-appearance",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 15권",
       "title": "들은 소식과 눈에 보이는 모습을 말해요",
@@ -363,7 +363,7 @@
     },
     {
       "id": "weather-and-invitations",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 16권",
       "title": "날씨 변화를 말하고 자연스럽게 초대해요",
@@ -382,7 +382,7 @@
     },
     {
       "id": "directions-and-conditions",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 17권",
       "title": "길을 안내하고 조건에 맞춰 부탁해요",
@@ -420,7 +420,7 @@
     },
     {
       "id": "ability-and-change",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 19권",
       "title": "할 수 있는 일과 달라진 능력을 말해요",
@@ -439,7 +439,7 @@
     },
     {
       "id": "passive-and-causative",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "subject": "japanese",
       "section": "일본어 20권",
       "title": "누가 했고 누가 영향을 받았는지 말해요",

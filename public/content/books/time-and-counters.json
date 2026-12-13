@@ -1,6 +1,6 @@
 {
   "id": "time-and-counters",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "subject": "japanese",
   "section": "일본어 2권",
   "title": "일정과 수량을 말해요",
@@ -1318,6 +1318,60 @@
           "id": "counters-07"
         },
         {
+          "type": "example",
+          "id": "counters-context-7",
+          "provenance": "supplement",
+          "sourceIds": [
+            "S020"
+          ],
+          "title": "카페와 서점에서 수량 묻기",
+          "text": "우리말로는 모두 몇 개냐고 물을 수 있지만, 일본어에서는 무엇을 세는지에 따라 何 뒤에 붙는 말이 달라져요.",
+          "examples": [
+            {
+              "ja": "コーヒーは何杯飲みましたか。",
+              "reading": "コーヒーは なんばい のみましたか。",
+              "meaning": "커피를 몇 잔 마셨어요?",
+              "role": "question",
+              "note": "잔으로 세므로 何杯라고 물어요."
+            },
+            {
+              "ja": "朝、コーヒーを一杯飲みました。",
+              "reading": "あさ、コーヒーを いっぱい のみました。",
+              "meaning": "아침에 커피를 한 잔 마셨어요.",
+              "role": "answer",
+              "note": "一杯는 いっぱい예요. 작은 っ에서 잠깐 막았다가 ぱ를 읽어요."
+            },
+            {
+              "ja": "本を何冊買いましたか。",
+              "reading": "ほんを なんさつ かいましたか。",
+              "meaning": "책을 몇 권 샀어요?",
+              "role": "question",
+              "note": "책은 冊으로 세요. 本은 여기서 ‘책’이라는 명사예요."
+            },
+            {
+              "ja": "二冊買いました。",
+              "reading": "にさつ かいました。",
+              "meaning": "두 권 샀어요.",
+              "role": "answer",
+              "note": "무엇을 샀는지 이미 알아서 本を를 생략했어요."
+            },
+            {
+              "ja": "切符は何枚ありますか。",
+              "reading": "きっぷは なんまい ありますか。",
+              "meaning": "표는 몇 장 있어요?",
+              "role": "question",
+              "note": "얇고 납작한 표는 枚로 세요."
+            },
+            {
+              "ja": "四枚あります。",
+              "reading": "よんまい あります。",
+              "meaning": "네 장 있어요.",
+              "role": "answer",
+              "note": "四枚의 四는 よん으로 읽어요."
+            }
+          ]
+        },
+        {
           "type": "question",
           "title": "이해 확인",
           "question": {
@@ -1631,6 +1685,60 @@
           ],
           "provenance": "supplement",
           "id": "travel-recap-06"
+        },
+        {
+          "type": "example",
+          "id": "travel-recap-context-6",
+          "provenance": "supplement",
+          "sourceIds": [
+            "S014"
+          ],
+          "title": "여행 이야기를 세 번에 나눠 물어봐요",
+          "text": "여행지와 동행을 먼저 물어보고, 그다음에 얼마나 머물렀는지 물어보세요.",
+          "examples": [
+            {
+              "ja": "先週はどこに行きましたか。",
+              "reading": "せんしゅうは どこに いきましたか。",
+              "meaning": "지난주에는 어디에 갔어요?",
+              "role": "question",
+              "note": "지난주에 한 일이므로 ましたか로 물어요."
+            },
+            {
+              "ja": "京都に行きました。",
+              "reading": "きょうとに いきました。",
+              "meaning": "교토에 갔어요.",
+              "role": "answer",
+              "note": "장소를 묻는 どこ 자리에 京都를 넣어요."
+            },
+            {
+              "ja": "誰と行きましたか。",
+              "reading": "だれと いきましたか。",
+              "meaning": "누구와 갔어요?",
+              "role": "question",
+              "note": "사람 뒤의 と는 ‘~와 함께’예요."
+            },
+            {
+              "ja": "姉と二人で行きました。",
+              "reading": "あねと ふたりで いきました。",
+              "meaning": "언니나 누나와 둘이서 갔어요.",
+              "role": "answer",
+              "note": "姉と는 동행, 二人で는 나까지 포함한 인원이에요."
+            },
+            {
+              "ja": "京都には何日いましたか。",
+              "reading": "きょうとには なんにち いましたか。",
+              "meaning": "교토에는 며칠 있었어요?",
+              "role": "question",
+              "note": "여기서 何日は 머문 기간을 물어요."
+            },
+            {
+              "ja": "三日いました。",
+              "reading": "みっか いました。",
+              "meaning": "사흘 있었어요.",
+              "role": "answer",
+              "note": "三日は 날짜로는 3일, 기간으로는 사흘이에요."
+            }
+          ]
         },
         {
           "type": "reflection",
@@ -3057,6 +3165,20 @@
       "meaning": "25일",
       "id": "time-and-counters-word-201",
       "note": ""
+    },
+    {
+      "id": "counter-student",
+      "word": "学生",
+      "reading": "がくせい",
+      "meaning": "학생",
+      "note": "学生が一人います는 학생이 한 명 있다는 뜻이에요."
+    },
+    {
+      "id": "counter-book",
+      "word": "本",
+      "reading": "ほん",
+      "meaning": "책",
+      "note": "本が一冊あります에서는 책을 冊으로 세요. 연필처럼 긴 물건을 세는 단위 本과 구별해요."
     }
   ]
 }

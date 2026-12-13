@@ -12,12 +12,14 @@ export function DialogueLab() {
       <div>
         <span>질문 :</span>
         <p lang="ja"><WordText text={scene==='intro'?'はじめまして。自己紹介をお願いします。':'誰が学生ですか。'}/></p>
+        <small lang="ja">{scene==='intro'?'はじめまして。じこしょうかいを おねがいします。':'だれが がくせいですか。'}</small>
         <small>{scene==='intro'?'처음 뵙겠습니다. 자기소개 부탁드려요.':'누가 학생이에요?'}</small>
       </div>
       <div>
         <span>답변 :</span>
         <p lang="ja"><WordText text="私 "/><strong>{answer||'？'}</strong><WordText text=" 学生です。"/></p>
-        <small>저는/제가 학생이에요.</small>
+        <small lang="ja">わたし{answer||'？'} がくせいです。</small>
+        <small>{answer==='は'?'저는 학생이에요.':answer==='が'?'제가 학생이에요.':'저는/제가 학생이에요.'}</small>
       </div>
     </div>
     <div className="choice-row"><button className={answer==='は'?'selected':''} onClick={()=>setAnswer('は')}>は를 넣어 보기</button><button className={answer==='が'?'selected':''} onClick={()=>setAnswer('が')}>が를 넣어 보기</button></div>

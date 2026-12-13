@@ -8,15 +8,19 @@ import { parseReading } from '../src/lib/storage.ts';
 const book=JSON.parse(fs.readFileSync(path.resolve('public/content/books/first-sentences.json'),'utf8'));
 const library=LibrarySchema.parse(JSON.parse(fs.readFileSync(path.resolve('public/content/library.json'),'utf8')));
 
-test('일본어 4~20권은 매 장의 본문에 읽기와 뜻이 있는 예문을 10개 이상 제공한다',()=>{
+test('일본어 전권은 매 장의 본문에 읽기와 뜻이 있는 예문을 10개 이상 제공한다',()=>{
  const japanese=library.books.filter(summary=>summary.subject==='japanese');
- for(const summary of japanese.slice(3)){
+ for(const [index,summary] of japanese.entries()){
   const book=validateBook(JSON.parse(fs.readFileSync(path.join('public/content/books',summary.id+'.json'),'utf8')));
   for(const page of book.pages){
    const examples=page.blocks.filter(block=>block.type!=='reflection').flatMap(block=>block.examples??[]);
    const complete=examples.filter(example=>example.ja.trim()&&example.reading.trim()&&/\p{Script=Hangul}/u.test(example.meaning));
    const distinct=new Set(complete.map(example=>example.ja.normalize('NFKC').replace(/[\s。、！？.,?!]/gu,'')));
    assert.ok(distinct.size>=10,book.id+'/'+page.id+' / '+distinct.size);
+   assert.equal(complete.length,examples.length,book.id+'/'+page.id);
+   assert.ok(page.blocks.some(block=>block.type==='table'&&block.rows?.length),page.id);
+   assert.ok(page.blocks.some(block=>block.question||block.reflection),page.id);
+   if(index<3)continue;
    const added=page.blocks.filter(block=>block.id.startsWith(page.id+'-worked-'));
    assert.ok(added.length&&added.every(block=>block.type==='example'&&block.text?.trim()),book.id+'/'+page.id);
    for(const block of added){

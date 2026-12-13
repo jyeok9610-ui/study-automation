@@ -1,6 +1,6 @@
 {
   "id": "stories-and-plain-form",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "subject": "japanese",
   "section": "일본어 11권",
   "title": "보통형으로 사건을 이야기해요",
@@ -2083,9 +2083,9 @@
     {
       "id": "stories-and-plain-form-word-003",
       "word": "人",
-      "reading": "にん",
-      "meaning": "사람을 세는 단위",
-      "note": ""
+      "reading": "ひと",
+      "meaning": "사람",
+      "note": "사람을 가리키면 ひと예요. 수를 셀 때는 一人（ひとり）, 二人（ふたり）, 三人（さんにん）처럼 읽어요."
     },
     {
       "id": "stories-and-plain-form-word-004",

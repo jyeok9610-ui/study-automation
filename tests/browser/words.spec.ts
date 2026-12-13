@@ -55,15 +55,17 @@ test('5권의 동사 분류표에 읽기·뜻·활용이 있고 출근 단어를
  await expect(popup).toContainText('읽기 종류 · 음독');
 });
 
-test('등록되지 않은 단어의 한자도 본문에서 뜻과 음독·훈독을 보여준다',async({page})=>{
+test('한 글자 단어도 문장 속 읽기와 사전의 음독·훈독을 함께 보여준다',async({page})=>{
  await page.goto('/#/books/weather-and-invitations/pages/lesson-04');
- const character=page.getByRole('button',{name:'霧 한자 풀이',exact:true}).first();
+ const character=page.getByRole('button',{name:'霧 단어 풀이',exact:true}).first();
  await character.click();
  const popup=page.getByRole('dialog',{name:'霧',exact:true});
- await expect(popup.locator('.word-meaning')).toHaveText('안개 무');
+ await expect(popup.locator('.word-meaning')).toHaveText('안개');
+ await expect(popup.locator('.word-kanji-meaning')).toHaveText('안개 무');
+ await expect(popup.locator('.word-reading')).toHaveText('きり');
+ await popup.locator('.word-character-details summary').click();
  await expect(popup.locator('.word-character-line').filter({hasText:'음독'})).toContainText('む');
  await expect(popup.locator('.word-character-line').filter({hasText:'훈독'})).toContainText('きり');
- await expect(popup.locator('.word-reading')).toHaveCount(0);
  await page.keyboard.press('Escape');
  await expect(character).toBeFocused();
 });
@@ -163,4 +165,28 @@ test('단어 안의 한자 읽기와 통째로 읽는 예외를 구분한다',as
  await page.getByRole('button',{name:'1日 단어 풀이',exact:true}).first().click();
  const day=page.getByRole('dialog',{name:'1日',exact:true});await expect(day).toBeVisible();
  await expect(day.locator('h2 rt')).toHaveText(['ついたち']);await expect(day.locator('.word-kanji-reading')).toHaveCount(0);await expect(day.locator('.word-reading-note')).toContainText('묶어 읽는');
+});
+
+test('체험의 자기소개와 수량 단어도 해당 문장의 읽기가 나온다', async ({page}) => {
+ await page.goto('/#/books/first-sentences/pages/wa-ga');
+ const lab=page.locator('.lab');
+ const checkWord=async (word:string, kana:string) => {
+  await lab.getByRole('button',{name:word+' 단어 풀이',exact:true}).first().click();
+  const popup=page.getByRole('dialog',{name:word,exact:true});
+  await expect(popup.locator('.word-reading')).toHaveText(kana);
+  await expect(popup.locator('.word-kanji-meaning')).toHaveCount(word.match(/\p{Script=Han}/gu)!.length);
+  await expect(popup).not.toContainText('풀이 준비 중');
+  await popup.getByRole('button',{name:'단어 설명 닫기'}).click();
+ };
+ await checkWord('自己紹介','じこしょうかい');
+ await lab.getByRole('button',{name:'학생인 사람 찾기'}).click();
+ await checkWord('誰','だれ');
+ await page.goto('/#/books/time-and-counters/pages/counters');
+ await checkWord('学生','がくせい');
+ await checkWord('1人','ひとり');
+ await lab.getByRole('button',{name:'책',exact:true}).click();
+ await checkWord('本','ほん');
+ await checkWord('1冊','いっさつ');
+ await lab.getByRole('button',{name:'긴 물건',exact:true}).click();
+ await checkWord('1本','いっぽん');
 });

@@ -13,6 +13,10 @@ function irregularCounter(digits:string,unit:string,reading:string){
 }
 
 export function getReadingKind(entry:GlossaryEntry){
+ if(entry.word==='人')return entry.reading==='にん'?'음독':'훈독';
+ if(entry.word==='中')return entry.reading==='ちゅう'?'음독':'훈독';
+ if(entry.word==='時')return entry.reading==='じ'?'음독':'훈독';
+ if(entry.word==='日'&&entry.reading.includes('／'))return '훈독·음독';
  const number=entry.word.match(counter);
  if(!number)return kinds[entry.word];
  const [,digits,unit]=number;

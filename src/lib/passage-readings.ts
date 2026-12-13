@@ -2,12 +2,12 @@ import data from '../content/japanese-passage-readings.json';
 import type { GlossaryEntry, WordPart } from './words';
 
 const passages = new Map(Object.entries(data.passages));
-const entries: GlossaryEntry[] = data.forms.map(([word, reading, meaning, base, baseReading, form], index) => ({
+const entries: GlossaryEntry[] = data.forms.map(([word, reading, meaning, base, baseReading, form, glossType], index) => ({
   id: 'passage-reading-' + index,
   word,
   reading,
-  meaning,
-  note: base ? `여기서는 ${form}으로 쓰였어요. 기본형은 ${base}（${baseReading}）예요.` : '',
+  meaning: base && glossType !== 'surface' ? `기본형 뜻 · ${meaning}` : meaning,
+  note: base ? `${form} · 기본형은 ${base}（${baseReading}）예요.` : '',
 }));
 
 type WordLink = { start: number; end: number; entry: GlossaryEntry };
