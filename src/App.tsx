@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
-import { Link, Route, Routes, useLocation, useParams, useSearchParams } from 'react-router-dom';
+import { Link, Navigate, Route, Routes, useLocation, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowDownToLine, ArrowLeft, ArrowRight, BookOpen, Check, ChevronRight, CircleHelp, Compass, Download, Grid2X2, List, Search, Upload } from 'lucide-react';
 import type { Book, BookSummary, Library } from './shared/schema';
+import { weeklyDestination } from './lib/weeklyBooks';
 import { getBook, getLibrary } from './lib/content';
 import { exportReading, getProgress, importReading, type Progress } from './lib/storage';
 import { searchBooks } from './lib/search';
@@ -95,6 +96,8 @@ export default function App(){
   },[]);
   const reading=/^\/books\/[^/]+\/pages\/[^/]+\/?$/.test(location.pathname);
   useEffect(()=>{if(!reading)window.scrollTo(0,0);},[location.key,reading]);
+  const weeklyRoute = weeklyDestination(location.pathname);
+  if(weeklyRoute) return <Navigate to={weeklyRoute} replace/>;
   if(location.pathname==='/')return <HomeFrame library={library}>{error?<Empty title="서재를 불러오지 못했어요" text={error} action={<button className="primary-button" onClick={()=>window.location.reload()}>다시 열기</button>}/>:library?<HomeDashboard library={library}/>:<Loading/>}</HomeFrame>;
   return <div className={'app has-drawer '+(reading?'is-reading':'')}>
     <SkipLink/>

@@ -75,9 +75,6 @@ function BlockView({block,showSources,epoch}:{block:Block;showSources:boolean;ep
       {block.type==='table'&&<div className="table-scroll" role="region" aria-label={block.title||'학습 표'} tabIndex={0}><table><thead><tr>{block.headers?.map((h,i)=><th key={i}><WordText text={h}/></th>)}</tr></thead><tbody>{block.rows?.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j}><WordText text={cell}/></td>)}</tr>)}</tbody></table></div>}
       {block.type==='dialogue'&&<DialogueLab/>}{block.type==='position'&&<PositionLab/>}{block.type==='sentence'&&<SentenceLab/>}{block.type==='counter'&&<CounterLab/>}
     </>}
-    {block.id.endsWith('-restart-condition') && <button className="text-button" onClick={()=>{
-      document.querySelector('.practice-days')?.scrollIntoView({block:'center'});
-    }}>요일 선택으로 돌아가기</button>}
     {showSources&&<p className="provenance">{provenance} · {block.sourceIds.join(' · ')}</p>}
   </section>;
 }
@@ -174,16 +171,18 @@ export default function Reader() {
     <main className="reader-main" id="main"><div className="reader-toolbar"><button className="text-button mobile-toc" onClick={()=>setToc(!toc)} aria-expanded={toc}><List size={18}/>목차</button><span>{index+1} / {book.pages.length}</span><div><BookmarkButton key={bookId+'/'+pageId} bookId={bookId} pageId={pageId}/><button onClick={event=>togglePanel('dictionary',event.currentTarget)} aria-expanded={panel==='dictionary'}>사전</button><button onClick={event=>togglePanel('sources',event.currentTarget)} aria-expanded={panel==='sources'}>출처</button><button aria-label="메모" onClick={event=>togglePanel('notes',event.currentTarget)} aria-expanded={panel==='notes'}><MessageSquare size={16}/><span>메모</span></button></div></div>
       <article className="reading-paper"><header className="page-header"><Link to={'/subjects/'+book.subject}>{book.section}</Link><h1><WordText text={page.title}/></h1><p className="page-goal"><WordText text={page.goal}/></p><span className="read-time">차근차근 약 {page.minutes}분</span></header>
         {book.subject==='japanese'&&<p className="word-help-hint">파란색 단어를 누르면 읽기와 한자 풀이를 볼 수 있어요.</p>}
-        {book.id==='opic-speaking' && <nav className="practice-days" aria-label="요일별 학습">
-          {page.blocks.filter(block=>block.id.startsWith(page.id+'-day-')).map(block=>
-            <button className="text-button" key={block.id} onClick={()=>{
-              const target=document.getElementById(block.id);
-              target?.scrollIntoView({block:'start'});
-              target?.focus({preventScroll:true});
-            }}>{block.title?.split(' · ')[0]}</button>
+        {book.id.startsWith('opic-week-') && <nav className="practice-days" aria-label="요일별 학습">
+          {book.pages.map(lesson=>
+            <Link key={lesson.id} to={'/books/'+book.id+'/pages/'+lesson.id}
+              aria-current={lesson.id===page.id?'page':undefined}
+              aria-label={lesson.title}>
+              {lesson.id==='guide'?'가이드':lesson.id==='recovery'?'복귀':lesson.title[0]}
+            </Link>
           )}
         </nav>}
         {page.blocks.map(block=><BlockView key={block.id+'-'+epoch} block={block} epoch={epoch} showSources={showSources}/>)}
+        {book.id.startsWith('opic-week-') && page.id==='recovery' &&
+          <Link className="back-link" to={'/books/'+book.id}><ArrowLeft size={16}/>이번 주 목차로 돌아가기</Link>}
         <footer className="page-end"><BookOpen size={30}/><h2>오늘 이해한 것을 한 문장으로 말해 보세요</h2><p>정답을 외웠는지보다, 왜 그렇게 생각하는지 설명할 수 있는지 확인해 보세요.</p><div className="choice-row"><button aria-pressed={progress?.readPages.includes(pageId)||false} onClick={()=>mark('readPages')}><Check size={17}/>읽음 표시</button><button aria-pressed={progress?.reviewPages.includes(pageId)||false} onClick={()=>mark('reviewPages')}>복습 표시</button></div><p className="save-status" role="status">{saveMessage}</p><p className="quiet">읽던 위치와 진도는 이 브라우저에 남아요. 문제와 이전 풀이 기록은 다시 열 때 비워져요.</p></footer>
       </article>
       <nav className="page-nav" aria-label="페이지 이동">{index>0?<Link to={'/books/'+bookId+'/pages/'+book.pages[index-1].id}><ArrowLeft size={18}/><span><small>이전</small>{book.pages[index-1].title}</span></Link>:<Link to={'/books/'+bookId}><ArrowLeft size={18}/>목차</Link>}{index<book.pages.length-1?<Link to={'/books/'+bookId+'/pages/'+book.pages[index+1].id}><span><small>다음</small>{book.pages[index+1].title}</span><ArrowRight size={18}/></Link>:<Link to={'/subjects/'+book.subject}>내부 서재로<ArrowRight size={18}/></Link>}</nav>

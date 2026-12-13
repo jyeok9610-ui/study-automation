@@ -1,0 +1,1311 @@
+{
+  "id": "opic-week-02",
+  "version": "3.0.0",
+  "subject": "english",
+  "section": "오픽 말하기 · 26주 과정",
+  "title": "2권 · 집에서 가장 편한 자리",
+  "subtitle": "2주차 · 영작과 실전 회화",
+  "level": "기초부터 실전까지",
+  "minutes": 315,
+  "coverColor": "#355b80",
+  "summary": "집에서 좋아하는 자리와 그 이유를 설명하세요. 평일에는 짧은 문장을 만들고 주말에는 첫 녹음과 교정한 답을 비교하세요.",
+  "objectives": [
+    "집에서 좋아하는 자리와 그 이유를 설명하세요.",
+    "영어 질문을 먼저 듣고 새로운 조건에 맞춰 대답합니다.",
+    "처음 듣는 질문에 답하고 다른 소재로 바꿔 한 번 더 녹음합니다."
+  ],
+  "prerequisites": [],
+  "sources": [
+    {
+      "id": "practice",
+      "label": "독립 제작한 영작과 창작 모의 연습 · 영문 예시는 여러 가능한 답 중 하나입니다."
+    }
+  ],
+  "pages": [
+    {
+      "id": "guide",
+      "title": "학습 가이드",
+      "goal": "집에서 좋아하는 자리와 그 이유를 설명하세요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "id": "week-02-01",
+          "type": "text",
+          "title": "이번 주 시작하기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "2주차 주제는 집에서 가장 편한 자리입니다. 집에서 좋아하는 자리와 그 이유를 설명하세요.\n\n요일을 눌러 오늘의 수업을 여세요. 평일은 하루 15분, 야근한 날은 각 수업 첫머리의 3분 과제만 합니다. 영어 질문은 먼저 듣고 필요하면 원문을 펼치세요. 휴대폰으로 첫 답을 녹음한 후 해설과 비교하세요."
+        },
+        {
+          "id": "week-02-guide-week",
+          "type": "text",
+          "title": "이번 주 다섯 가지 행동",
+          "text": "월요일 · 창가에 앉다\n\n화요일 · 커피를 내리다\n\n수요일 · 책상에서 책을 읽다\n\n목요일 · 스탠드를 켜다\n\n금요일 · 창문을 열다",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "week-02-guide-plan",
+          "type": "text",
+          "title": "주말과 복습",
+          "text": "토요일에는 낯선 질문에 답하고 일요일에는 비교와 돌발 상황을 연습하세요.\n\n주말은 하루 120분씩, 바쁘면 60분으로 줄입니다. 가이드와 결석 복구 시간은 주간 315분에 포함됩니다. 쉬었던 날은 복구 페이지로 돌아오세요. 1·3·7·14·30일 간격의 복습은 앞 권의 내용까지 이어집니다.\n\n읽음과 복습은 각 수업 끝에서 표시합니다. 이전 합본에서 이 주에 적은 메모와 북마크는 이 가이드에서 확인할 수 있습니다.",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement"
+        }
+      ]
+    },
+    {
+      "id": "mon",
+      "title": "월요일 · 창가에 앉다",
+      "goal": "평소·어제·다음 일을 말하고 이번 주 표현 세 가지를 연결합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-02-day-0",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 기본 1과 2를 말하고 오늘과 어제의 차이를 들으세요."
+        },
+        {
+          "id": "week-02-core-0-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창가에 앉다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually sit by the window.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · sit by the window — 창가에 앉다"
+          }
+        },
+        {
+          "id": "week-02-apply-0-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창가에 앉다 — 평소에는 하지 않아요",
+            "explanation": "I don't usually sit by the window.\n\nI와 함께 현재의 부정은 don’t를 써요."
+          }
+        },
+        {
+          "id": "week-02-apply-0-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창가에 앉다 — 상대가 보통 하는지 물어요",
+            "explanation": "Do you usually sit by the window?\n\nDo를 맨 앞에 두고 you로 상대에게 물어요."
+          }
+        },
+        {
+          "id": "week-02-core-0-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창가에 앉다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I sat by the window.\n\nsit → sat. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · sit by the window — 창가에 앉다"
+          }
+        },
+        {
+          "id": "week-02-apply-0-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창가에 앉다 — 어제는 안 했어요",
+            "explanation": "I didn't sit by the window yesterday.\n\n과거는 did가 맡으므로 행동은 기본형이에요."
+          }
+        },
+        {
+          "id": "week-02-apply-0-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창가에 앉다 — 상대가 어제 했는지 물어요",
+            "explanation": "Did you sit by the window yesterday?\n\nDid 뒤에 사람을 말하고 기본형을 놓으세요."
+          }
+        },
+        {
+          "id": "week-02-core-0-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창가에 앉다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll sit by the window.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · sit by the window — 창가에 앉다"
+          }
+        },
+        {
+          "id": "week-02-apply-0-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창가에 앉다 — 다음에는 안 할 거예요",
+            "explanation": "Next time I won't sit by the window.\n\n하지 않을 계획은 won’t 뒤에 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-02-apply-0-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창가에 앉다 — 다음에 해 줄 수 있는지 부탁해요",
+            "explanation": "Could you sit by the window next time?\n\nCould you는 부탁을 부드럽게 해요."
+          }
+        },
+        {
+          "id": "week-02-fix-0-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. Can you sits by the window?",
+            "explanation": "Can you sit by the window?\n\nCan you로 부탁할 때 동사는 기본형으로 둡니다."
+          }
+        },
+        {
+          "id": "week-02-fix-0-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I didn't sat by the window.",
+            "explanation": "I didn't sit by the window.\n\n과거 표시는 did가 맡아요. 뒤에는 기본형 sit만 남깁니다."
+          }
+        },
+        {
+          "id": "week-02-review-0",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 야간 근무 — 과거와 현재 비교\n3일 전 · 저녁을 주문하다 (어제)\n7일 전 · 퇴근 후에 산책하다 (다음번에)",
+            "explanation": "I used to call my family after work. Now I text before my shift so nobody has to stay up.\n\nYesterday I ordered dinner.\n\nNext time I'll go for a walk after work.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-02-02",
+          "type": "reflection",
+          "title": "연결 표현 1 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "창가에 작은 책상이 있어요.",
+            "explanation": "There's a small desk by the window.\n\n처음 소개하는 물건 하나는 There is a로 시작해요. by는 여기서 ‘옆에’입니다.\n\n다시 말하기 · 창가에 작은 책상이 있어요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-02-03",
+          "type": "reflection",
+          "title": "연결 표현 2 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "저는 거기서 커피를 마셔요.",
+            "explanation": "I drink coffee there.\n\nthere 자체가 ‘거기에서’라서 앞에 at을 붙이지 않아요.\n\n다시 말하기 · 저는 거기서 커피를 마셔요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-02-04",
+          "type": "reflection",
+          "title": "연결 표현 3 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "조용해서 그 자리가 좋아요.",
+            "explanation": "I like that spot because it's quiet.\n\n좋아하는 이유를 because 뒤에 붙여요. 조용한 상태에는 it is가 필요해요.\n\n다시 말하기 · 조용해서 그 자리가 좋아요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-02-bridge",
+          "type": "text",
+          "title": "세 문장에서 한 장면으로",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "세 문장을 가리고 첫 행동 앞에 원래 계획을 하나 넣으세요. 마지막에는 그래서 무엇이 달라졌는지를 덧붙입니다. 한 문장이 막히면 and 앞에서 끊고 새 문장으로 시작하세요.\n\n이번 주 질문의 핵심 — 집에서 좋아하는 자리와 그 이유를 설명하세요."
+        }
+      ]
+    },
+    {
+      "id": "tue",
+      "title": "화요일 · 커피를 내리다",
+      "goal": "과거형과 부정문을 고쳐 말하고 짧은 사건을 완성합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-02-day-1",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 기본 2를 과거 부정으로 바꾸고 문법 1을 고치세요."
+        },
+        {
+          "id": "week-02-core-1-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "커피를 내리다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually make coffee.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · make coffee — 커피를 내리다"
+          }
+        },
+        {
+          "id": "week-02-apply-1-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "커피를 내리다 — 평소에는 하지 않아요",
+            "explanation": "I don't usually make coffee.\n\nI와 함께 현재의 부정은 don’t를 써요."
+          }
+        },
+        {
+          "id": "week-02-apply-1-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "커피를 내리다 — 상대가 보통 하는지 물어요",
+            "explanation": "Do you usually make coffee?\n\nDo를 맨 앞에 두고 you로 상대에게 물어요."
+          }
+        },
+        {
+          "id": "week-02-core-1-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "커피를 내리다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I made coffee.\n\nmake → made. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · make coffee — 커피를 내리다"
+          }
+        },
+        {
+          "id": "week-02-apply-1-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "커피를 내리다 — 어제는 안 했어요",
+            "explanation": "I didn't make coffee yesterday.\n\n과거는 did가 맡으므로 행동은 기본형이에요."
+          }
+        },
+        {
+          "id": "week-02-apply-1-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "커피를 내리다 — 상대가 어제 했는지 물어요",
+            "explanation": "Did you make coffee yesterday?\n\nDid 뒤에 사람을 말하고 기본형을 놓으세요."
+          }
+        },
+        {
+          "id": "week-02-core-1-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "커피를 내리다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll make coffee.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · make coffee — 커피를 내리다"
+          }
+        },
+        {
+          "id": "week-02-apply-1-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "커피를 내리다 — 다음에는 안 할 거예요",
+            "explanation": "Next time I won't make coffee.\n\n하지 않을 계획은 won’t 뒤에 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-02-apply-1-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "커피를 내리다 — 다음에 해 줄 수 있는지 부탁해요",
+            "explanation": "Could you make coffee next time?\n\nCould you는 부탁을 부드럽게 해요."
+          }
+        },
+        {
+          "id": "week-02-fix-1-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. Can you makes coffee?",
+            "explanation": "Can you make coffee?\n\nCan you로 부탁할 때 동사는 기본형으로 둡니다."
+          }
+        },
+        {
+          "id": "week-02-fix-1-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I'll makes coffee.",
+            "explanation": "I'll make coffee.\n\nwill 뒤에는 주어나 시점과 관계없이 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-02-review-1",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 창가에 앉다 (평소에)\n3일 전 · 야간 근무 — 계획이 틀어진 사건\n7일 전 · 집에서 저녁을 만들다 (다음번에)",
+            "explanation": "I usually sit by the window.\n\nI was supposed to leave at ten. A coworker got sick, so I covered the last hour. My brother drove me home.\n\nNext time I'll make dinner at home.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-02-05",
+          "type": "question",
+          "title": "마지막 확인 · 두 문장 중 고르기",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "question": {
+            "prompt": "어느 쪽이 자연스러운 문장인가요? 고른 뒤 틀린 문장도 직접 고쳐 말해 보세요.",
+            "options": [
+              "There are a desk by the window.",
+              "There is a desk by the window."
+            ],
+            "answer": 1,
+            "explanation": "There is a desk by the window. — 책상 하나는 is, 의자 두 개라면 There are two chairs라고 해요."
+          }
+        },
+        {
+          "id": "week-02-07",
+          "type": "reflection",
+          "title": "연결 연습 · 짧은 답 완성",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "창가에 작은 책상이 있어요. → 저는 거기서 커피를 마셔요. → 조용해서 그 자리가 좋아요. → 의자에 앉아서 새소리를 들을 수 있어요.",
+            "explanation": "There's a small desk by the window. I drink coffee there. I like that spot because it's quiet. I can hear the birds from my chair.\n\ncan 다음에는 hear를 그대로 쓰세요. 소리 한 가지로 공간을 묘사했어요.\n\n한 번 더 · 마지막 단서를 내 경험에 맞게 바꿔 처음부터 말해 보세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "wed",
+      "title": "수요일 · 책상에서 책을 읽다",
+      "goal": "영어 질문을 먼저 듣고 새로운 조건에 맞춰 대답합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-02-day-2",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 1을 듣고 질문의 핵심에 한 문장으로 답하세요.\n\n첫 질문에서 해야 할 일을 손가락으로 하나씩 세고 마지막 요구까지 답했는지 점검하세요."
+        },
+        {
+          "id": "week-02-core-2-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "책상에서 책을 읽다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually read a book at my desk.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · read a book at my desk — 책상에서 책을 읽다"
+          }
+        },
+        {
+          "id": "week-02-apply-2-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "책상에서 책을 읽다 — 평소에는 하지 않아요",
+            "explanation": "I don't usually read a book at my desk.\n\nI와 함께 현재의 부정은 don’t를 써요."
+          }
+        },
+        {
+          "id": "week-02-apply-2-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "책상에서 책을 읽다 — 상대가 보통 하는지 물어요",
+            "explanation": "Do you usually read a book at your desk?\n\nDo를 맨 앞에 두고 you로 상대에게 물어요."
+          }
+        },
+        {
+          "id": "week-02-core-2-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "책상에서 책을 읽다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I read a book at my desk.\n\nread → read. 철자는 같지만 현재는 리드, 과거는 레드로 읽어요. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · read a book at my desk — 책상에서 책을 읽다"
+          }
+        },
+        {
+          "id": "week-02-apply-2-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "책상에서 책을 읽다 — 어제는 안 했어요",
+            "explanation": "I didn't read a book at my desk yesterday.\n\n과거는 did가 맡으므로 행동은 기본형이에요."
+          }
+        },
+        {
+          "id": "week-02-apply-2-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "책상에서 책을 읽다 — 상대가 어제 했는지 물어요",
+            "explanation": "Did you read a book at your desk yesterday?\n\nDid 뒤에 사람을 말하고 기본형을 놓으세요."
+          }
+        },
+        {
+          "id": "week-02-core-2-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "책상에서 책을 읽다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll read a book at my desk.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · read a book at my desk — 책상에서 책을 읽다"
+          }
+        },
+        {
+          "id": "week-02-apply-2-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "책상에서 책을 읽다 — 다음에는 안 할 거예요",
+            "explanation": "Next time I won't read a book at my desk.\n\n하지 않을 계획은 won’t 뒤에 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-02-apply-2-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "책상에서 책을 읽다 — 다음에 해 줄 수 있는지 부탁해요",
+            "explanation": "Could you read a book at your desk next time?\n\nCould you는 부탁을 부드럽게 해요."
+          }
+        },
+        {
+          "id": "week-02-fix-2-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. Did you reads a book at your desk?",
+            "explanation": "Did you read a book at your desk?\n\nDid로 과거를 물으면 본동사는 기본형 read입니다."
+          }
+        },
+        {
+          "id": "week-02-fix-2-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I need to reads a book at my desk.",
+            "explanation": "I need to read a book at my desk.\n\nneed to 뒤에는 해야 할 행동의 기본형이 옵니다."
+          }
+        },
+        {
+          "id": "week-02-review-2",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 커피를 내리다 (평소에)\n3일 전 · 야간 근무 — 과거와 현재 비교\n7일 전 · 동료에게 전화하다 (다음번에)",
+            "explanation": "I usually make coffee.\n\nI used to call my family after work. Now I text before my shift so nobody has to stay up.\n\nNext time I'll call a coworker.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-02-06",
+          "type": "reflection",
+          "title": "말하기 1 · 처음 듣는 상황",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Where do you work or study at home? Describe the space, the sounds and the way you use it now.",
+            "explanation": "I study at a desk facing the street. It used to be quiet, but now I hear trucks all morning. I moved my chair to the kitchen. There's less light there, so I use a small lamp.\n\n도로변 책상에서 주방으로 옮겼고 빛이 부족해 등을 써요. 소리가 행동을 바꾼 이유를 넣으세요.\n\n예시를 닫고 실제로 겪은 다른 장소나 사람으로 바꿔 다시 말해 보세요."
+          }
+        },
+        {
+          "id": "week-02-surprise-1",
+          "type": "reflection",
+          "title": "돌발 1 · 방금 답에 조건 추가",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "The kitchen is occupied and the library is closed. Find a third place and explain why it works.",
+            "explanation": "I'll use the lounge downstairs. It's quiet before lunch and there's a big table.\n\n주방도 도서관도 못 써요. 세 번째 장소와 이유를 대세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "thu",
+      "title": "목요일 · 스탠드를 켜다",
+      "goal": "앞으로 할 일을 순서대로 말하고 계획이 틀어졌을 때의 대안을 제시합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-02-day-3",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 2에서 내일 할 일과 계획이 틀어졌을 때의 대안을 말하세요."
+        },
+        {
+          "id": "week-02-core-3-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "스탠드를 켜다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually turn on the lamp.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · turn on the lamp — 스탠드를 켜다"
+          }
+        },
+        {
+          "id": "week-02-apply-3-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "스탠드를 켜다 — 평소에는 하지 않아요",
+            "explanation": "I don't usually turn on the lamp.\n\nI와 함께 현재의 부정은 don’t를 써요."
+          }
+        },
+        {
+          "id": "week-02-apply-3-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "스탠드를 켜다 — 상대가 보통 하는지 물어요",
+            "explanation": "Do you usually turn on the lamp?\n\nDo를 맨 앞에 두고 you로 상대에게 물어요."
+          }
+        },
+        {
+          "id": "week-02-core-3-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "스탠드를 켜다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I turned on the lamp.\n\nturn → turned. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · turn on the lamp — 스탠드를 켜다"
+          }
+        },
+        {
+          "id": "week-02-apply-3-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "스탠드를 켜다 — 어제는 안 했어요",
+            "explanation": "I didn't turn on the lamp yesterday.\n\n과거는 did가 맡으므로 행동은 기본형이에요."
+          }
+        },
+        {
+          "id": "week-02-apply-3-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "스탠드를 켜다 — 상대가 어제 했는지 물어요",
+            "explanation": "Did you turn on the lamp yesterday?\n\nDid 뒤에 사람을 말하고 기본형을 놓으세요."
+          }
+        },
+        {
+          "id": "week-02-core-3-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "스탠드를 켜다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll turn on the lamp.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · turn on the lamp — 스탠드를 켜다"
+          }
+        },
+        {
+          "id": "week-02-apply-3-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "스탠드를 켜다 — 다음에는 안 할 거예요",
+            "explanation": "Next time I won't turn on the lamp.\n\n하지 않을 계획은 won’t 뒤에 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-02-apply-3-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "스탠드를 켜다 — 다음에 해 줄 수 있는지 부탁해요",
+            "explanation": "Could you turn on the lamp next time?\n\nCould you는 부탁을 부드럽게 해요."
+          }
+        },
+        {
+          "id": "week-02-fix-3-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I didn't turned on the lamp.",
+            "explanation": "I didn't turn on the lamp.\n\n과거 표시는 did가 맡아요. 뒤에는 기본형 turn만 남깁니다."
+          }
+        },
+        {
+          "id": "week-02-fix-3-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. Did you turned on the lamp?",
+            "explanation": "Did you turn on the lamp?\n\nDid로 과거를 물으면 본동사는 기본형 turn입니다."
+          }
+        },
+        {
+          "id": "week-02-review-3",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 책상에서 책을 읽다 (평소에)\n3일 전 · 창가에 앉다 (어제)\n7일 전 · 택시로 귀가하다 (다음번에)",
+            "explanation": "I usually read a book at my desk.\n\nYesterday I sat by the window.\n\nNext time I'll take a taxi home.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-02-future",
+          "type": "reflection",
+          "title": "말하기 2 · 미래 계획",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Imagine you are making arrangements for a shared workspace. What will you do beforehand, what will happen on the day and what will you do if something goes wrong?",
+            "explanation": "I'll reserve a desk tonight and bring headphones tomorrow. If the room gets loud, I'll move to a quiet booth.\n\n공용 작업 공간에 관해 미리 할 일, 당일, 문제가 생겼을 때의 행동을 구분하세요. 예시에서 시각과 장소를 바꿔 내 계획으로 다시 말하세요."
+          }
+        },
+        {
+          "id": "week-02-surprise-2",
+          "type": "reflection",
+          "title": "돌발 2 · 두 가지 요구",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Two people need quiet calls at the same time. Explain the conflict and divide the available space fairly.",
+            "explanation": "I'll use the hallway for ten minutes. Could you take the room first and switch with me at three?\n\n통화가 겹쳐요. 공간과 교대 시간을 정하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fri",
+      "title": "금요일 · 창문을 열다",
+      "goal": "해설을 열기 전에 첫 답을 녹음하고 추가 질문에 바로 답합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-02-day-4",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 3을 듣고 첫 답을 녹음한 뒤 빠진 정보 한 가지만 더하세요."
+        },
+        {
+          "id": "week-02-core-4-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창문을 열다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually open the window.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · open the window — 창문을 열다"
+          }
+        },
+        {
+          "id": "week-02-apply-4-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창문을 열다 — 평소에는 하지 않아요",
+            "explanation": "I don't usually open the window.\n\nI와 함께 현재의 부정은 don’t를 써요."
+          }
+        },
+        {
+          "id": "week-02-apply-4-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창문을 열다 — 상대가 보통 하는지 물어요",
+            "explanation": "Do you usually open the window?\n\nDo를 맨 앞에 두고 you로 상대에게 물어요."
+          }
+        },
+        {
+          "id": "week-02-core-4-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창문을 열다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I opened the window.\n\nopen → opened. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · open the window — 창문을 열다"
+          }
+        },
+        {
+          "id": "week-02-apply-4-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창문을 열다 — 어제는 안 했어요",
+            "explanation": "I didn't open the window yesterday.\n\n과거는 did가 맡으므로 행동은 기본형이에요."
+          }
+        },
+        {
+          "id": "week-02-apply-4-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창문을 열다 — 상대가 어제 했는지 물어요",
+            "explanation": "Did you open the window yesterday?\n\nDid 뒤에 사람을 말하고 기본형을 놓으세요."
+          }
+        },
+        {
+          "id": "week-02-core-4-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창문을 열다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll open the window.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · open the window — 창문을 열다"
+          }
+        },
+        {
+          "id": "week-02-apply-4-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창문을 열다 — 다음에는 안 할 거예요",
+            "explanation": "Next time I won't open the window.\n\n하지 않을 계획은 won’t 뒤에 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-02-apply-4-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "창문을 열다 — 다음에 해 줄 수 있는지 부탁해요",
+            "explanation": "Could you open the window next time?\n\nCould you는 부탁을 부드럽게 해요."
+          }
+        },
+        {
+          "id": "week-02-fix-4-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I'll opens the window.",
+            "explanation": "I'll open the window.\n\nwill 뒤에는 주어나 시점과 관계없이 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-02-fix-4-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I usually opens the window.",
+            "explanation": "I usually open the window.\n\n주어 I와 현재 습관을 말할 때는 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-02-review-4",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 스탠드를 켜다 (평소에)\n3일 전 · 커피를 내리다 (어제)\n7일 전 · 저녁을 주문하다 (다음번에)",
+            "explanation": "I usually turn on the lamp.\n\nYesterday I made coffee.\n\nNext time I'll order dinner.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-02-08",
+          "type": "reflection",
+          "title": "말하기 3 · 금요일 첫 녹음",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "Describe your favorite spot at home. What makes it special?",
+            "explanation": "My favorite spot is a little desk by the window. There's just enough room for my cup and a book. The window faces a small park, so I can watch people walk their dogs. I sit there before I check my phone. Those ten quiet minutes are my favorite part of the morning.\n\n창가의 작은 책상을 제일 좋아해요. 컵과 책 하나를 놓을 공간이 딱 있어요. 창문이 작은 공원을 향해서 사람들이 개를 산책시키는 게 보여요. 휴대폰을 확인하기 전에 거기 앉아요. 그 조용한 10분이 아침에 제일 좋아하는 시간이에요.\n\n질문의 뜻 · 집에서 좋아하는 자리와 그 이유를 설명하세요.\n\n물건 목록 뒤에 창밖의 장면과 그 자리에서 하는 행동을 넣어 보세요. room은 여기서 ‘공간’이에요.\n\n원본을 다시 듣고 막혔던 한 문장만 바꿔 재녹음하세요."
+          }
+        },
+        {
+          "id": "week-02-10",
+          "type": "reflection",
+          "title": "돌발 3 · 추가 질문",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "What would you change about that space?",
+            "explanation": "I'd add a lamp. It's too dark to read there at night.\n\n스탠드를 하나 둘래요. 밤엔 거기서 책을 읽기엔 너무 어두워요.\n\n과제 · 그 공간에서 무엇을 바꾸고 싶나요? 예문을 닫고 조건 한 가지를 바꿔 다시 답하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sat",
+      "title": "토요일 집중 수업",
+      "goal": "처음 듣는 질문에 답하고 다른 소재로 바꿔 한 번 더 녹음합니다.",
+      "minutes": 120,
+      "blocks": [
+        {
+          "id": "week-02-day-5",
+          "type": "text",
+          "title": "첫 녹음과 재도전",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "30분씩 네 번 나눠 하세요. ① 복습 후 이번 주 다섯 행동으로 새 경험 만들기 ② 새 질문에 답하기 ③ 다시 듣고 빠진 요구와 오류 찾기 ④ 같은 기능을 다른 상황에서 다시 녹음하기. 바쁜 날은 첫 두 단계만 합니다.\n\n평일 결석이 있으면 첫 30분 중 15분을 복귀에 쓰세요. 나머지 15분은 말하기 4의 첫 답을 녹음하고 해설과 대조하세요. 60분만 한다면 마지막 5분은 첫 답을 듣고 한 문장 고치기에 씁니다."
+        },
+        {
+          "id": "week-02-review-5",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 창문을 열다 (평소에)\n3일 전 · 책상에서 책을 읽다 (어제)\n7일 전 · 야간 근무 — 계획이 틀어진 사건",
+            "explanation": "I usually open the window.\n\nYesterday I read a book at my desk.\n\nI was supposed to leave at ten. A coworker got sick, so I covered the last hour. My brother drove me home.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-02-09",
+          "type": "text",
+          "title": "토요일 점검",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "주제를 처음 접한 사람도 시간 순서를 알 수 있나요? 질문을 다시 듣고 요구를 하나씩 세어 보세요. 첫 시도는 해설을 열기 전에 끝냅니다."
+        },
+        {
+          "id": "week-02-past",
+          "type": "reflection",
+          "title": "말하기 4 · 처음과 나중",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Tell me about a time when your plans for a shared workspace changed. What did you originally expect, what actually happened and how did it end?",
+            "explanation": "I expected an empty room. A team was recording a video there, so I worked in the lounge until noon.\n\n계획 → 어긋난 지점 → 내가 한 행동 → 결과 순으로 공용 작업 공간 경험으로 바꾸세요. 원래 계획과 마지막 결과가 서로 달라야 합니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "title": "일요일 복습 및 평가",
+      "goal": "두 시기를 비교하고 첫 답에서 놓친 정보를 교정합니다.",
+      "minutes": 120,
+      "blocks": [
+        {
+          "id": "week-02-day-6",
+          "type": "text",
+          "title": "첫 답과 교정 후 답 비교",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "30분씩 네 번 진행하세요. ① 복습과 이번 주 첫 녹음 청취 ② 아래 상황에 답하고 요청을 빠뜨렸는지 확인 ③ 피드백과 교정 ④ 처음 다룬 소재로 옮겨 말하기. 한 시간만 가능하면 ①과 ②에 25분씩 쓰고 마지막 10분에는 첫 답에서 빠진 내용과 잘못 말한 문장을 각각 하나씩 고치세요.\n\n토요일을 쉬었다면 첫 15분은 복귀, 다음 15분은 토요일 말하기 4, 다음 20분은 오늘의 비교와 돌발, 마지막 10분은 반드시 첫 답을 듣고 한 문장 고치기에 쓰세요. 첫 답을 듣지 못했다면 다음 주 월요일 첫 3분에 확인하세요.\n\n교정 시간 마지막 5분에 아래 초안에서 놓친 요구를 찾아 고쳐 보세요. 토요일 몫까지 하는 60분이라면 모의 첫 답 하나를 같은 방식으로 고치세요."
+        },
+        {
+          "id": "week-02-review-6",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 공용 작업 공간 — 계획이 틀어진 사건\n3일 전 · 스탠드를 켜다 (어제)\n7일 전 · 야간 근무 — 과거와 현재 비교",
+            "explanation": "I expected an empty room. A team was recording a video there, so I worked in the lounge until noon.\n\nYesterday I turned on the lamp.\n\nI used to call my family after work. Now I text before my shift so nobody has to stay up.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-02-compare",
+          "type": "reflection",
+          "title": "말하기 5 · 비교와 영향",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "How has your experience with a shared workspace changed over time? Compare two periods and explain one effect on someone else.",
+            "explanation": "We used to share one table. Now we book separate desks, so my partner can make calls without interrupting me.\n\n공용 작업 공간에서 무엇이 달라졌는지 같은 기준으로 비교하세요. 예시와 다른 구체적인 행동을 두 개 넣어 주변 사람에게 미친 영향을 설명하세요."
+          }
+        },
+        {
+          "id": "week-02-surprise-4",
+          "type": "reflection",
+          "title": "돌발 4 · 모임 준비 중 새 조건",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "You are organizing a group discussion about a shared workspace. You can only spend half as much. What will you keep and what will you change?",
+            "explanation": "I'll keep the date but look for a free meeting space.\n\n예산이 절반으로 줄었어요 · 유지할 조건과 줄일 비용을 모두 언급했는지 확인하세요."
+          }
+        },
+        {
+          "id": "week-02-repair",
+          "type": "reflection",
+          "title": "첫 답 고쳐 말하기 · 5분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "자리가 바뀐 뒤 뭐가 보이고 어디에서 소리가 나는가?\n\n연습용 초안에 빠진 정보를 찾아 직접 고쳐 보세요. 문법 실수가 섞여 있습니다.\n\nI see trees. It's noisy.",
+            "explanation": "I see trees through the window. I hear music from the room next door.\n\nfrom으로 소리의 출처를 표시 보완 예시를 닫고 본인에게 맞는 정보 하나를 바꿔 다시 녹음하세요."
+          }
+        },
+        {
+          "id": "week-02-11",
+          "type": "text",
+          "title": "이번 주 녹음 교정",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "휴대폰 녹음에서 처음 한 말을 그대로 적거나 음성을 지원하는 대화에 보내세요. 첫 답과 교정 후 답을 섞지 마세요. 서재는 녹음하거나 점수를 매기지 않습니다.\n\n코치에게 보낼 요청 — 질문과 내 첫 답을 듣고 요구 충족, 시점, 문단 연결, 쉬운 말로 우회, 처음 듣는 사람의 이해도를 각각 확인해 줘. 음성이 없으면 발음과 멈춤은 미평가로 남겨 줘. 가장 큰 문제 두 개만 내 표현을 살려 고쳐 주고, 새 소재로 같은 기능을 묻는 영어 질문 하나를 내고 기다려 줘.\n\n누락이 반복되면 다음 월요일 첫 3분에 같은 기능을 쉬운 문장으로 다시 말하세요. 4·8·13·17·22·26주에는 처음 보는 소재로 과거 사건, 현재 묘사, 미래 계획, 돌발 대처를 확인하세요. 마지막 두 회는 첫 녹음을 외부 청자에게 들려주고 이해가 막힌 지점을 물으세요."
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "title": "결석 복구 학습",
+      "goal": "주말 수업의 첫 15분으로 빠진 시점 표현과 돌발 대응을 연습합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-02-day-restart",
+          "type": "text",
+          "title": "15분 복귀 순서",
+          "text": "평일을 하루 이상 쉬었으면 이번 주말 첫 15분으로 대신하세요. ① 3분 동안 아래 세 단서를 보고 말하기 ② 4분 동안 지난 시점과 앞으로의 행동을 구분하기 ③ 5분 동안 아래 추가 조건에 대답하기 ④ 3분 동안 첫 녹음을 듣고 빠진 정보 한 가지를 고쳐 말하기. 추가 분량은 없습니다.\n\n일주일을 통째로 쉬었다면 가장 최근에 빠진 주의 이 부분부터 하세요. 이번 주는 정상 진도로 돌아갑니다. 복귀 연습 한 번으로 지난주를 완주 처리하지 마세요.",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        },
+        {
+          "id": "week-02-restart-card",
+          "type": "reflection",
+          "title": "복귀 1 · 서로 다른 시점 세 개",
+          "reflection": {
+            "prompt": "창가에 앉다 — 평소에\n책상에서 책을 읽다 — 어제\n창문을 열다 — 다음번에",
+            "explanation": "I usually sit by the window.\n\nYesterday I read a book at my desk.\n\nNext time I'll open the window.\n\n서로 독립된 세 문장입니다. 한 사건으로 말할 때는 인물과 장소를 통일하세요."
+          },
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        },
+        {
+          "id": "week-02-restart-condition",
+          "type": "reflection",
+          "title": "복귀 2 · 단서가 바뀌었어요",
+          "reflection": {
+            "prompt": "먼저 떠올릴 상황 · 조용하던 집 앞에 공사가 시작됐어요\nThe kitchen is occupied and the library is closed. Find a third place and explain why it works.",
+            "explanation": "I'll use the lounge downstairs. It's quiet before lunch and there's a big table.\n\n주방도 도서관도 못 써요. 세 번째 장소와 이유를 대세요. 듣고 요구한 조건을 먼저 세어 보세요.\n\n복귀가 끝나면 이번 주 토요일 또는 일요일의 남은 분량으로 돌아가세요."
+          },
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "week-02-phrase-1",
+      "word": "There's a small desk by the window.",
+      "reading": "There's a small desk by the window.",
+      "meaning": "창가에 작은 책상이 있어요.",
+      "note": "처음 소개하는 물건 하나는 There is a로 시작해요. by는 여기서 ‘옆에’입니다."
+    },
+    {
+      "id": "week-02-phrase-2",
+      "word": "I drink coffee there.",
+      "reading": "I drink coffee there.",
+      "meaning": "저는 거기서 커피를 마셔요.",
+      "note": "there 자체가 ‘거기에서’라서 앞에 at을 붙이지 않아요."
+    },
+    {
+      "id": "week-02-phrase-3",
+      "word": "I like that spot because it's quiet.",
+      "reading": "I like that spot because it's quiet.",
+      "meaning": "조용해서 그 자리가 좋아요.",
+      "note": "좋아하는 이유를 because 뒤에 붙여요. 조용한 상태에는 it is가 필요해요."
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "practice",
+      "status": "covered",
+      "pageIds": [
+        "guide",
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun",
+        "recovery"
+      ],
+      "reason": "영작과 문법, 주제별 말하기, 주말 복습 및 모의 연습"
+    }
+  ]
+}

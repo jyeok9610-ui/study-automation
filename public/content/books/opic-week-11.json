@@ -1,0 +1,1311 @@
+{
+  "id": "opic-week-11",
+  "version": "3.0.0",
+  "subject": "english",
+  "section": "오픽 말하기 · 26주 과정",
+  "title": "11권 · 바뀐 여행 일정",
+  "subtitle": "11주차 · 영작과 실전 회화",
+  "level": "기초부터 실전까지",
+  "minutes": 315,
+  "coverColor": "#735647",
+  "summary": "계획과 달라진 여행에서 결국 무엇을 했나요? 평일에는 짧은 문장을 만들고 주말에는 첫 녹음과 교정한 답을 비교하세요.",
+  "objectives": [
+    "계획과 달라진 여행에서 결국 무엇을 했나요?",
+    "영어 질문을 먼저 듣고 새로운 조건에 맞춰 대답합니다.",
+    "처음 듣는 질문에 답하고 다른 소재로 바꿔 한 번 더 녹음합니다."
+  ],
+  "prerequisites": [],
+  "sources": [
+    {
+      "id": "practice",
+      "label": "독립 제작한 영작과 창작 모의 연습 · 영문 예시는 여러 가능한 답 중 하나입니다."
+    }
+  ],
+  "pages": [
+    {
+      "id": "guide",
+      "title": "학습 가이드",
+      "goal": "계획과 달라진 여행에서 결국 무엇을 했나요?",
+      "minutes": 3,
+      "blocks": [
+        {
+          "id": "week-11-01",
+          "type": "text",
+          "title": "이번 주 시작하기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "11주차 주제는 바뀐 여행 일정입니다. 계획과 달라진 여행에서 결국 무엇을 했나요?\n\n요일을 눌러 오늘의 수업을 여세요. 평일은 하루 15분, 야근한 날은 각 수업 첫머리의 3분 과제만 합니다. 영어 질문은 먼저 듣고 필요하면 원문을 펼치세요. 휴대폰으로 첫 답을 녹음한 후 해설과 비교하세요."
+        },
+        {
+          "id": "week-11-guide-week",
+          "type": "text",
+          "title": "이번 주 다섯 가지 행동",
+          "text": "월요일 · 항구로 운전해 가다\n\n화요일 · 배 시간을 확인하다\n\n수요일 · 섬으로 배를 타고 가다\n\n목요일 · 해변에서 점심을 먹다\n\n금요일 · 해안을 따라 걷다",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "week-11-guide-plan",
+          "type": "text",
+          "title": "주말과 복습",
+          "text": "토요일에는 낯선 질문에 답하고 일요일에는 비교와 돌발 상황을 연습하세요.\n\n주말은 하루 120분씩, 바쁘면 60분으로 줄입니다. 가이드와 결석 복구 시간은 주간 315분에 포함됩니다. 쉬었던 날은 복구 페이지로 돌아오세요. 1·3·7·14·30일 간격의 복습은 앞 권의 내용까지 이어집니다.\n\n읽음과 복습은 각 수업 끝에서 표시합니다. 이전 합본에서 이 주에 적은 메모와 북마크는 이 가이드에서 확인할 수 있습니다.",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement"
+        }
+      ]
+    },
+    {
+      "id": "mon",
+      "title": "월요일 · 항구로 운전해 가다",
+      "goal": "평소·어제·다음 일을 말하고 이번 주 표현 세 가지를 연결합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-11-day-0",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 기본 1과 2를 말하고 오늘과 어제의 차이를 들으세요."
+        },
+        {
+          "id": "week-11-core-0-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "항구로 운전해 가다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually drive to the port.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · drive to the port — 항구로 운전해 가다"
+          }
+        },
+        {
+          "id": "week-11-apply-0-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "항구로 운전해 가다 — 예전에는 했지만 지금은 드물어요",
+            "explanation": "I used to drive to the port, but now I rarely do.\n\n앞 행동을 do로 받아 반복을 줄여요."
+          }
+        },
+        {
+          "id": "week-11-apply-0-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "항구로 운전해 가다 — 요즘 더 자주 해요",
+            "explanation": "These days I drive to the port more often.\n\nmore often은 빈도가 늘었다는 뜻이에요."
+          }
+        },
+        {
+          "id": "week-11-core-0-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "항구로 운전해 가다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I drove to the port.\n\ndrive → drove. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · drive to the port — 항구로 운전해 가다"
+          }
+        },
+        {
+          "id": "week-11-apply-0-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "항구로 운전해 가다 — 처음 했을 때 긴장했어요",
+            "explanation": "The first time I drove to the port, I was nervous.\n\ndrive → drove. 처음 겪은 일과 감정을 연결해요."
+          }
+        },
+        {
+          "id": "week-11-apply-0-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "항구로 운전해 가다 — 지난주까지 해 본 적이 없었어요",
+            "explanation": "Until last week, I had never tried to drive to the port.\n\n지난주보다 더 앞선 경험은 had never tried로 꺼내요."
+          }
+        },
+        {
+          "id": "week-11-core-0-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "항구로 운전해 가다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll drive to the port.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · drive to the port — 항구로 운전해 가다"
+          }
+        },
+        {
+          "id": "week-11-apply-0-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "항구로 운전해 가다 — 다음에는 혼자 해 볼 거예요",
+            "explanation": "Next time I'll try to drive to the port on my own.\n\ntry to는 시도, on my own은 혼자서예요."
+          }
+        },
+        {
+          "id": "week-11-apply-0-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "항구로 운전해 가다 — 시간이 더 있다면 해 볼 텐데요",
+            "explanation": "If I had more time, I would drive to the port.\n\n현재와 다른 조건을 상상할 때 had와 would를 짝지어요."
+          }
+        },
+        {
+          "id": "week-11-fix-0-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I didn't drove to the port.",
+            "explanation": "I didn't drive to the port.\n\n과거 표시는 did가 맡아요. 뒤에는 기본형 drive만 남깁니다."
+          }
+        },
+        {
+          "id": "week-11-fix-0-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. Can you drives to the port?",
+            "explanation": "Can you drive to the port?\n\nCan you로 부탁할 때 동사는 기본형으로 둡니다."
+          }
+        },
+        {
+          "id": "week-11-review-0",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 공연 — 과거와 현재 비교\n3일 전 · 음악을 휴대폰에 저장하다 (어제)\n7일 전 · 앨범을 통째로 듣다 (다음번에)\n14일 전 · 시장에서 장을 보다 (평소에)\n30일 전 · 배달 — 계획이 틀어진 사건",
+            "explanation": "I used to stand near the stage. Now I choose seats near the exit so my father can leave easily.\n\nYesterday I saved music on my phone.\n\nNext time I'll listen to a whole album.\n\nI usually shop at the market.\n\nI expected my food at seven. The driver went to another building, so we met at the gate and I ate at eight.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-11-02",
+          "type": "reflection",
+          "title": "연결 표현 1 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "우리는 배를 탈 예정이었어요.",
+            "explanation": "We were going to take a ferry.\n\n과거 시점에 세워 둔 계획은 were going to로 꺼내요.\n\n다시 말하기 · 우리는 배를 탈 예정이었어요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-11-03",
+          "type": "reflection",
+          "title": "연결 표현 2 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "바람이 너무 강했어요.",
+            "explanation": "The wind was too strong.\n\ntoo는 여기서 어떤 일을 못 할 만큼 지나쳤다는 뜻이에요.\n\n다시 말하기 · 바람이 너무 강했어요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-11-04",
+          "type": "reflection",
+          "title": "연결 표현 3 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "대신 해안을 따라 운전했어요.",
+            "explanation": "We drove along the coast instead.\n\ndrive의 과거는 drove예요. along은 길이나 해안을 따라가는 느낌이에요.\n\n다시 말하기 · 대신 해안을 따라 운전했어요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-11-bridge",
+          "type": "text",
+          "title": "세 문장에서 한 장면으로",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "세 문장을 가리고 첫 행동 앞에 원래 계획을 하나 넣으세요. 마지막에는 그래서 무엇이 달라졌는지를 덧붙입니다. 한 문장이 막히면 and 앞에서 끊고 새 문장으로 시작하세요.\n\n이번 주 질문의 핵심 — 계획과 달라진 여행에서 결국 무엇을 했나요?"
+        }
+      ]
+    },
+    {
+      "id": "tue",
+      "title": "화요일 · 배 시간을 확인하다",
+      "goal": "과거형과 부정문을 고쳐 말하고 짧은 사건을 완성합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-11-day-1",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 기본 2를 과거 부정으로 바꾸고 문법 1을 고치세요."
+        },
+        {
+          "id": "week-11-core-1-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "배 시간을 확인하다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually check the ferry schedule.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · check the ferry schedule — 배 시간을 확인하다"
+          }
+        },
+        {
+          "id": "week-11-apply-1-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "배 시간을 확인하다 — 예전에는 했지만 지금은 드물어요",
+            "explanation": "I used to check the ferry schedule, but now I rarely do.\n\n앞 행동을 do로 받아 반복을 줄여요."
+          }
+        },
+        {
+          "id": "week-11-apply-1-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "배 시간을 확인하다 — 요즘 더 자주 해요",
+            "explanation": "These days I check the ferry schedule more often.\n\nmore often은 빈도가 늘었다는 뜻이에요."
+          }
+        },
+        {
+          "id": "week-11-core-1-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "배 시간을 확인하다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I checked the ferry schedule.\n\ncheck → checked. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · check the ferry schedule — 배 시간을 확인하다"
+          }
+        },
+        {
+          "id": "week-11-apply-1-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "배 시간을 확인하다 — 처음 했을 때 긴장했어요",
+            "explanation": "The first time I checked the ferry schedule, I was nervous.\n\ncheck → checked. 처음 겪은 일과 감정을 연결해요."
+          }
+        },
+        {
+          "id": "week-11-apply-1-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "배 시간을 확인하다 — 지난주까지 해 본 적이 없었어요",
+            "explanation": "Until last week, I had never tried to check the ferry schedule.\n\n지난주보다 더 앞선 경험은 had never tried로 꺼내요."
+          }
+        },
+        {
+          "id": "week-11-core-1-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "배 시간을 확인하다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll check the ferry schedule.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · check the ferry schedule — 배 시간을 확인하다"
+          }
+        },
+        {
+          "id": "week-11-apply-1-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "배 시간을 확인하다 — 다음에는 혼자 해 볼 거예요",
+            "explanation": "Next time I'll try to check the ferry schedule on my own.\n\ntry to는 시도, on my own은 혼자서예요."
+          }
+        },
+        {
+          "id": "week-11-apply-1-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "배 시간을 확인하다 — 시간이 더 있다면 해 볼 텐데요",
+            "explanation": "If I had more time, I would check the ferry schedule.\n\n현재와 다른 조건을 상상할 때 had와 would를 짝지어요."
+          }
+        },
+        {
+          "id": "week-11-fix-1-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I'll checks the ferry schedule.",
+            "explanation": "I'll check the ferry schedule.\n\nwill 뒤에는 주어나 시점과 관계없이 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-11-fix-1-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. If I will have time, I will check the ferry schedule.",
+            "explanation": "If I have time, I will check the ferry schedule.\n\n단순 미래 조건의 if절에는 현재형을 써요. 결과에만 will을 남깁니다."
+          }
+        },
+        {
+          "id": "week-11-review-1",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 항구로 운전해 가다 (평소에)\n3일 전 · 공연 — 계획이 틀어진 사건\n7일 전 · 재생 목록을 만들다 (다음번에)\n14일 전 · 공원까지 걷다 (평소에)\n30일 전 · 배달 — 과거와 현재 비교",
+            "explanation": "I usually drive to the port.\n\nI expected an outdoor show. A storm moved it inside, and we ended up sitting closer to the stage.\n\nNext time I'll make a playlist.\n\nI usually walk to the park.\n\nDrivers used to call me for directions. Now I add a photo of the gate and they find it quickly.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-11-05",
+          "type": "question",
+          "title": "마지막 확인 · 두 문장 중 고르기",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "question": {
+            "prompt": "어느 쪽이 자연스러운 문장인가요? 고른 뒤 틀린 문장도 직접 고쳐 말해 보세요.",
+            "options": [
+              "We were going to took a ferry.",
+              "We were going to take a ferry."
+            ],
+            "answer": 1,
+            "explanation": "We were going to take a ferry. — 계획한 시점은 were에서 드러나요. to 뒤에는 take입니다."
+          }
+        },
+        {
+          "id": "week-11-07",
+          "type": "reflection",
+          "title": "연결 연습 · 짧은 답 완성",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "우리는 배를 탈 예정이었어요. → 바람이 너무 강했어요. → 대신 해안을 따라 운전했어요. → 가는 길에 작은 해변을 발견했어요.",
+            "explanation": "We were going to take a ferry. The wind was too strong. We drove along the coast instead. We found a tiny beach along the way.\n\nalong the way는 이동 도중이라는 뜻이에요.\n\n한 번 더 · 마지막 단서를 내 경험에 맞게 바꿔 처음부터 말해 보세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "wed",
+      "title": "수요일 · 섬으로 배를 타고 가다",
+      "goal": "영어 질문을 먼저 듣고 새로운 조건에 맞춰 대답합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-11-day-2",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 1을 듣고 질문의 핵심에 한 문장으로 답하세요.\n\n첫 질문에서 해야 할 일을 손가락으로 하나씩 세고 마지막 요구까지 답했는지 점검하세요."
+        },
+        {
+          "id": "week-11-core-2-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "섬으로 배를 타고 가다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually take a ferry to the island.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · take a ferry to the island — 섬으로 배를 타고 가다"
+          }
+        },
+        {
+          "id": "week-11-apply-2-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "섬으로 배를 타고 가다 — 예전에는 했지만 지금은 드물어요",
+            "explanation": "I used to take a ferry to the island, but now I rarely do.\n\n앞 행동을 do로 받아 반복을 줄여요."
+          }
+        },
+        {
+          "id": "week-11-apply-2-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "섬으로 배를 타고 가다 — 요즘 더 자주 해요",
+            "explanation": "These days I take a ferry to the island more often.\n\nmore often은 빈도가 늘었다는 뜻이에요."
+          }
+        },
+        {
+          "id": "week-11-core-2-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "섬으로 배를 타고 가다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I took a ferry to the island.\n\ntake → took. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · take a ferry to the island — 섬으로 배를 타고 가다"
+          }
+        },
+        {
+          "id": "week-11-apply-2-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "섬으로 배를 타고 가다 — 처음 했을 때 긴장했어요",
+            "explanation": "The first time I took a ferry to the island, I was nervous.\n\ntake → took. 처음 겪은 일과 감정을 연결해요."
+          }
+        },
+        {
+          "id": "week-11-apply-2-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "섬으로 배를 타고 가다 — 지난주까지 해 본 적이 없었어요",
+            "explanation": "Until last week, I had never tried to take a ferry to the island.\n\n지난주보다 더 앞선 경험은 had never tried로 꺼내요."
+          }
+        },
+        {
+          "id": "week-11-core-2-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "섬으로 배를 타고 가다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll take a ferry to the island.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · take a ferry to the island — 섬으로 배를 타고 가다"
+          }
+        },
+        {
+          "id": "week-11-apply-2-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "섬으로 배를 타고 가다 — 다음에는 혼자 해 볼 거예요",
+            "explanation": "Next time I'll try to take a ferry to the island on my own.\n\ntry to는 시도, on my own은 혼자서예요."
+          }
+        },
+        {
+          "id": "week-11-apply-2-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "섬으로 배를 타고 가다 — 시간이 더 있다면 해 볼 텐데요",
+            "explanation": "If I had more time, I would take a ferry to the island.\n\n현재와 다른 조건을 상상할 때 had와 would를 짝지어요."
+          }
+        },
+        {
+          "id": "week-11-fix-2-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. Did you took a ferry to the island?",
+            "explanation": "Did you take a ferry to the island?\n\nDid로 과거를 물으면 본동사는 기본형 take입니다."
+          }
+        },
+        {
+          "id": "week-11-fix-2-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. Can you takes a ferry to the island?",
+            "explanation": "Can you take a ferry to the island?\n\nCan you로 부탁할 때 동사는 기본형으로 둡니다."
+          }
+        },
+        {
+          "id": "week-11-review-2",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 배 시간을 확인하다 (평소에)\n3일 전 · 공연 — 과거와 현재 비교\n7일 전 · 친구에게 곡을 보내다 (다음번에)\n14일 전 · 밖에서 운동하다 (평소에)\n30일 전 · 기타를 연습하다 (어제)",
+            "explanation": "I usually check the ferry schedule.\n\nI used to stand near the stage. Now I choose seats near the exit so my father can leave easily.\n\nNext time I'll send a song to a friend.\n\nI usually exercise outside.\n\nYesterday I practiced the guitar.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-11-06",
+          "type": "reflection",
+          "title": "말하기 1 · 처음 듣는 상황",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Describe the last part of a trip when you missed your connection. How did you get home?",
+            "explanation": "Our train arrived late, and the last bus had already left. A taxi was too expensive for me alone. I met two other travelers going the same way. We shared a ride and got home before midnight.\n\n열차 지연과 막차 출발의 선후 관계, 비용을 나눈 이유를 말하세요.\n\n예시를 닫고 실제로 겪은 다른 장소나 사람으로 바꿔 다시 말해 보세요."
+          }
+        },
+        {
+          "id": "week-11-surprise-1",
+          "type": "reflection",
+          "title": "돌발 1 · 방금 답에 조건 추가",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "One passenger needs a different stop. Ask the driver about the route and the extra fare.",
+            "explanation": "Could we stop by the hospital first? How much would that add to the fare?\n\n한 사람이 다른 곳에서 내려요. 경로와 추가 요금을 물으세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "thu",
+      "title": "목요일 · 해변에서 점심을 먹다",
+      "goal": "앞으로 할 일을 순서대로 말하고 계획이 틀어졌을 때의 대안을 제시합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-11-day-3",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 2에서 내일 할 일과 계획이 틀어졌을 때의 대안을 말하세요."
+        },
+        {
+          "id": "week-11-core-3-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해변에서 점심을 먹다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually have lunch on the beach.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · have lunch on the beach — 해변에서 점심을 먹다"
+          }
+        },
+        {
+          "id": "week-11-apply-3-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해변에서 점심을 먹다 — 예전에는 했지만 지금은 드물어요",
+            "explanation": "I used to have lunch on the beach, but now I rarely do.\n\n앞 행동을 do로 받아 반복을 줄여요."
+          }
+        },
+        {
+          "id": "week-11-apply-3-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해변에서 점심을 먹다 — 요즘 더 자주 해요",
+            "explanation": "These days I have lunch on the beach more often.\n\nmore often은 빈도가 늘었다는 뜻이에요."
+          }
+        },
+        {
+          "id": "week-11-core-3-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해변에서 점심을 먹다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I had lunch on the beach.\n\nhave → had. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · have lunch on the beach — 해변에서 점심을 먹다"
+          }
+        },
+        {
+          "id": "week-11-apply-3-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해변에서 점심을 먹다 — 처음 했을 때 긴장했어요",
+            "explanation": "The first time I had lunch on the beach, I was nervous.\n\nhave → had. 처음 겪은 일과 감정을 연결해요."
+          }
+        },
+        {
+          "id": "week-11-apply-3-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해변에서 점심을 먹다 — 지난주까지 해 본 적이 없었어요",
+            "explanation": "Until last week, I had never tried to have lunch on the beach.\n\n지난주보다 더 앞선 경험은 had never tried로 꺼내요."
+          }
+        },
+        {
+          "id": "week-11-core-3-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해변에서 점심을 먹다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll have lunch on the beach.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · have lunch on the beach — 해변에서 점심을 먹다"
+          }
+        },
+        {
+          "id": "week-11-apply-3-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해변에서 점심을 먹다 — 다음에는 혼자 해 볼 거예요",
+            "explanation": "Next time I'll try to have lunch on the beach on my own.\n\ntry to는 시도, on my own은 혼자서예요."
+          }
+        },
+        {
+          "id": "week-11-apply-3-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해변에서 점심을 먹다 — 시간이 더 있다면 해 볼 텐데요",
+            "explanation": "If I had more time, I would have lunch on the beach.\n\n현재와 다른 조건을 상상할 때 had와 would를 짝지어요."
+          }
+        },
+        {
+          "id": "week-11-fix-3-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. If I will have time, I will have lunch on the beach.",
+            "explanation": "If I have time, I will have lunch on the beach.\n\n단순 미래 조건의 if절에는 현재형을 써요. 결과에만 will을 남깁니다."
+          }
+        },
+        {
+          "id": "week-11-fix-3-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I need to had lunch on the beach.",
+            "explanation": "I need to have lunch on the beach.\n\nneed to 뒤에는 해야 할 행동의 기본형이 옵니다."
+          }
+        },
+        {
+          "id": "week-11-review-3",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 섬으로 배를 타고 가다 (평소에)\n3일 전 · 항구로 운전해 가다 (어제)\n7일 전 · 이어폰을 사용하다 (다음번에)\n14일 전 · 이웃에게 인사하다 (평소에)\n30일 전 · 기타를 조율하다 (어제)",
+            "explanation": "I usually take a ferry to the island.\n\nYesterday I drove to the port.\n\nNext time I'll use earbuds.\n\nI usually say hello to my neighbors.\n\nYesterday I tuned the guitar.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-11-future",
+          "type": "reflection",
+          "title": "말하기 2 · 미래 계획",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Imagine you are making arrangements for a day trip. What will you do beforehand, what will happen on the day and what will you do if something goes wrong?",
+            "explanation": "I'll check the ferry times and drive to the port. If the wind is strong, we'll visit a museum on the coast.\n\n당일 여행에 관해 미리 할 일, 당일, 문제가 생겼을 때의 행동을 구분하세요. 예시에서 시각과 장소를 바꿔 내 계획으로 다시 말하세요."
+          }
+        },
+        {
+          "id": "week-11-surprise-2",
+          "type": "reflection",
+          "title": "돌발 2 · 두 가지 요구",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "The road to the beach is closed. Tell the group how the route and arrival time will change.",
+            "explanation": "We'll take the road through town. It adds thirty minutes, so we'll get there around noon.\n\n해변 진입로가 막혔어요. 우회로와 새 도착 시각을 설명하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fri",
+      "title": "금요일 · 해안을 따라 걷다",
+      "goal": "해설을 열기 전에 첫 답을 녹음하고 추가 질문에 바로 답합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-11-day-4",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 3을 듣고 첫 답을 녹음한 뒤 빠진 정보 한 가지만 더하세요."
+        },
+        {
+          "id": "week-11-core-4-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해안을 따라 걷다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually walk along the coast.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · walk along the coast — 해안을 따라 걷다"
+          }
+        },
+        {
+          "id": "week-11-apply-4-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해안을 따라 걷다 — 예전에는 했지만 지금은 드물어요",
+            "explanation": "I used to walk along the coast, but now I rarely do.\n\n앞 행동을 do로 받아 반복을 줄여요."
+          }
+        },
+        {
+          "id": "week-11-apply-4-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해안을 따라 걷다 — 요즘 더 자주 해요",
+            "explanation": "These days I walk along the coast more often.\n\nmore often은 빈도가 늘었다는 뜻이에요."
+          }
+        },
+        {
+          "id": "week-11-core-4-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해안을 따라 걷다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I walked along the coast.\n\nwalk → walked. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · walk along the coast — 해안을 따라 걷다"
+          }
+        },
+        {
+          "id": "week-11-apply-4-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해안을 따라 걷다 — 처음 했을 때 긴장했어요",
+            "explanation": "The first time I walked along the coast, I was nervous.\n\nwalk → walked. 처음 겪은 일과 감정을 연결해요."
+          }
+        },
+        {
+          "id": "week-11-apply-4-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해안을 따라 걷다 — 지난주까지 해 본 적이 없었어요",
+            "explanation": "Until last week, I had never tried to walk along the coast.\n\n지난주보다 더 앞선 경험은 had never tried로 꺼내요."
+          }
+        },
+        {
+          "id": "week-11-core-4-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해안을 따라 걷다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll walk along the coast.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · walk along the coast — 해안을 따라 걷다"
+          }
+        },
+        {
+          "id": "week-11-apply-4-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해안을 따라 걷다 — 다음에는 혼자 해 볼 거예요",
+            "explanation": "Next time I'll try to walk along the coast on my own.\n\ntry to는 시도, on my own은 혼자서예요."
+          }
+        },
+        {
+          "id": "week-11-apply-4-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "해안을 따라 걷다 — 시간이 더 있다면 해 볼 텐데요",
+            "explanation": "If I had more time, I would walk along the coast.\n\n현재와 다른 조건을 상상할 때 had와 would를 짝지어요."
+          }
+        },
+        {
+          "id": "week-11-fix-4-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I didn't walked along the coast.",
+            "explanation": "I didn't walk along the coast.\n\n과거 표시는 did가 맡아요. 뒤에는 기본형 walk만 남깁니다."
+          }
+        },
+        {
+          "id": "week-11-fix-4-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. If I will have time, I will walk along the coast.",
+            "explanation": "If I have time, I will walk along the coast.\n\n단순 미래 조건의 if절에는 현재형을 써요. 결과에만 will을 남깁니다."
+          }
+        },
+        {
+          "id": "week-11-review-4",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 해변에서 점심을 먹다 (평소에)\n3일 전 · 배 시간을 확인하다 (어제)\n7일 전 · 음악을 휴대폰에 저장하다 (다음번에)\n14일 전 · 신선한 과일을 사다 (평소에)\n30일 전 · 줄을 갈다 (어제)",
+            "explanation": "I usually have lunch on the beach.\n\nYesterday I checked the ferry schedule.\n\nNext time I'll save music on my phone.\n\nI usually buy fresh fruit.\n\nYesterday I changed the strings.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-11-08",
+          "type": "reflection",
+          "title": "말하기 3 · 금요일 첫 녹음",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "Tell me about a trip that didn't go as planned. What did you end up doing?",
+            "explanation": "We were going to take a ferry to a small island. When we reached the port, all the boats were tied up because of the wind. We drove along the coast instead and found a beach with hardly anyone on it. We ate lunch on the sand. That quiet afternoon became the highlight of the trip.\n\n작은 섬에 배로 갈 계획이었어요. 항구에 도착하니 바람 때문에 배가 다 묶여 있었어요. 대신 해안도로를 달리다가 사람이 거의 없는 해변을 발견했어요. 모래 위에서 점심을 먹었어요. 그 조용한 오후가 여행에서 가장 좋았어요.\n\n질문의 뜻 · 계획과 달라진 여행에서 결국 무엇을 했나요?\n\n계획과 실제 행동 사이에 항구에서 본 장면을 넣었어요. hardly anyone은 사람이 거의 없다는 뜻이에요.\n\n원본을 다시 듣고 막혔던 한 문장만 바꿔 재녹음하세요."
+          }
+        },
+        {
+          "id": "week-11-10",
+          "type": "reflection",
+          "title": "돌발 3 · 추가 질문",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "How would you prepare for a second trip there?",
+            "explanation": "I'd check the ferry schedule that morning and keep a map of the coast handy.\n\n그날 아침 배 시간을 확인하고 해안 지도를 바로 볼 수 있게 챙기겠어요.\n\n과제 · 다시 간다면 어떻게 준비하겠어요? 예문을 닫고 조건 한 가지를 바꿔 다시 답하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sat",
+      "title": "토요일 집중 수업",
+      "goal": "처음 듣는 질문에 답하고 다른 소재로 바꿔 한 번 더 녹음합니다.",
+      "minutes": 120,
+      "blocks": [
+        {
+          "id": "week-11-day-5",
+          "type": "text",
+          "title": "첫 녹음과 재도전",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "30분씩 네 번 나눠 하세요. ① 복습 후 이번 주 다섯 행동으로 새 경험 만들기 ② 새 질문에 답하기 ③ 다시 듣고 빠진 요구와 오류 찾기 ④ 같은 기능을 다른 상황에서 다시 녹음하기. 바쁜 날은 첫 두 단계만 합니다.\n\n평일 결석이 있으면 첫 30분 중 15분을 복귀에 쓰세요. 나머지 15분은 말하기 4의 첫 답을 녹음하고 해설과 대조하세요. 60분만 한다면 마지막 5분은 첫 답을 듣고 한 문장 고치기에 씁니다."
+        },
+        {
+          "id": "week-11-review-5",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 해안을 따라 걷다 (평소에)\n3일 전 · 섬으로 배를 타고 가다 (어제)\n7일 전 · 공연 — 계획이 틀어진 사건\n14일 전 · 공동 정원 — 계획이 틀어진 사건\n30일 전 · 친구에게 기타를 빌리다 (어제)",
+            "explanation": "I usually walk along the coast.\n\nYesterday I took a ferry to the island.\n\nI expected an outdoor show. A storm moved it inside, and we ended up sitting closer to the stage.\n\nI wanted to plant tomatoes. The ground was too wet, so I helped a neighbor repair the fence.\n\nYesterday I borrowed a guitar from a friend.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-11-09",
+          "type": "text",
+          "title": "토요일 점검",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "주제를 처음 접한 사람도 시간 순서를 알 수 있나요? 질문을 다시 듣고 요구를 하나씩 세어 보세요. 첫 시도는 해설을 열기 전에 끝냅니다."
+        },
+        {
+          "id": "week-11-past",
+          "type": "reflection",
+          "title": "말하기 4 · 처음과 나중",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Tell me about a time when your plans for a day trip changed. What did you originally expect, what actually happened and how did it end?",
+            "explanation": "We planned to drive to the beach. A road was closed, so we followed the river and found a quiet picnic spot.\n\n계획 → 어긋난 지점 → 내가 한 행동 → 결과 순으로 당일 여행 경험으로 바꾸세요. 원래 계획과 마지막 결과가 서로 달라야 합니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "title": "일요일 복습 및 평가",
+      "goal": "두 시기를 비교하고 첫 답에서 놓친 정보를 교정합니다.",
+      "minutes": 120,
+      "blocks": [
+        {
+          "id": "week-11-day-6",
+          "type": "text",
+          "title": "첫 답과 교정 후 답 비교",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "30분씩 네 번 진행하세요. ① 복습과 이번 주 첫 녹음 청취 ② 아래 상황에 답하고 요청을 빠뜨렸는지 확인 ③ 피드백과 교정 ④ 처음 다룬 소재로 옮겨 말하기. 한 시간만 가능하면 ①과 ②에 25분씩 쓰고 마지막 10분에는 첫 답에서 빠진 내용과 잘못 말한 문장을 각각 하나씩 고치세요.\n\n토요일을 쉬었다면 첫 15분은 복귀, 다음 15분은 토요일 말하기 4, 다음 20분은 오늘의 비교와 돌발, 마지막 10분은 반드시 첫 답을 듣고 한 문장 고치기에 쓰세요. 첫 답을 듣지 못했다면 다음 주 월요일 첫 3분에 확인하세요.\n\n교정 시간 마지막 5분에 아래 초안에서 놓친 요구를 찾아 고쳐 보세요. 토요일 몫까지 하는 60분이라면 모의 첫 답 하나를 같은 방식으로 고치세요."
+        },
+        {
+          "id": "week-11-review-6",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 당일 여행 — 계획이 틀어진 사건\n3일 전 · 해변에서 점심을 먹다 (어제)\n7일 전 · 공연 — 과거와 현재 비교\n14일 전 · 공동 정원 — 과거와 현재 비교\n30일 전 · 노래를 녹음하다 (어제)",
+            "explanation": "We planned to drive to the beach. A road was closed, so we followed the river and found a quiet picnic spot.\n\nYesterday I had lunch on the beach.\n\nI used to stand near the stage. Now I choose seats near the exit so my father can leave easily.\n\nI used to water the garden every day. Now we take turns so my neighbor can travel on weekends.\n\nYesterday I recorded a song.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-11-compare",
+          "type": "reflection",
+          "title": "말하기 5 · 비교와 영향",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "How has your experience with a day trip changed over time? Compare two periods and explain one effect on someone else.",
+            "explanation": "I used to drive the whole way. Now we switch drivers after lunch, so my friend can rest in the morning.\n\n당일 여행에서 무엇이 달라졌는지 같은 기준으로 비교하세요. 예시와 다른 구체적인 행동을 두 개 넣어 주변 사람에게 미친 영향을 설명하세요."
+          }
+        },
+        {
+          "id": "week-11-surprise-4",
+          "type": "reflection",
+          "title": "돌발 4 · 모임 준비 중 새 조건",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "You are organizing a group discussion about a day trip. The weather has just changed. What will you do indoors, and how will you tell the others?",
+            "explanation": "I'll move the meeting inside and leave a note on the door.\n\n날씨가 나빠졌어요 · 실내 장소와 공지 방법을 모두 언급했는지 확인하세요."
+          }
+        },
+        {
+          "id": "week-11-repair",
+          "type": "reflection",
+          "title": "첫 답 고쳐 말하기 · 5분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "늦은 배 때문에 저녁 약속에 못 간다. 사정과 대안 두 개는?\n\n연습용 초안에 빠진 정보를 찾아 직접 고쳐 보세요. 문법 실수가 섞여 있습니다.\n\nThe ferry is late. Can we meet tomorrow? Or next week?",
+            "explanation": "The ferry won't arrive until nine. Can we have a late dinner by the port or meet for brunch tomorrow?\n\n상대가 결정할 수 있도록 장소와 시각 제공 보완 예시를 닫고 본인에게 맞는 정보 하나를 바꿔 다시 녹음하세요."
+          }
+        },
+        {
+          "id": "week-11-11",
+          "type": "text",
+          "title": "이번 주 녹음 교정",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "휴대폰 녹음에서 처음 한 말을 그대로 적거나 음성을 지원하는 대화에 보내세요. 첫 답과 교정 후 답을 섞지 마세요. 서재는 녹음하거나 점수를 매기지 않습니다.\n\n코치에게 보낼 요청 — 질문과 내 첫 답을 듣고 요구 충족, 시점, 문단 연결, 쉬운 말로 우회, 처음 듣는 사람의 이해도를 각각 확인해 줘. 음성이 없으면 발음과 멈춤은 미평가로 남겨 줘. 가장 큰 문제 두 개만 내 표현을 살려 고쳐 주고, 새 소재로 같은 기능을 묻는 영어 질문 하나를 내고 기다려 줘.\n\n누락이 반복되면 다음 월요일 첫 3분에 같은 기능을 쉬운 문장으로 다시 말하세요. 4·8·13·17·22·26주에는 처음 보는 소재로 과거 사건, 현재 묘사, 미래 계획, 돌발 대처를 확인하세요. 마지막 두 회는 첫 녹음을 외부 청자에게 들려주고 이해가 막힌 지점을 물으세요."
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "title": "결석 복구 학습",
+      "goal": "주말 수업의 첫 15분으로 빠진 시점 표현과 돌발 대응을 연습합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-11-day-restart",
+          "type": "text",
+          "title": "15분 복귀 순서",
+          "text": "평일을 하루 이상 쉬었으면 이번 주말 첫 15분으로 대신하세요. ① 3분 동안 아래 세 단서를 보고 말하기 ② 4분 동안 지난 시점과 앞으로의 행동을 구분하기 ③ 5분 동안 아래 추가 조건에 대답하기 ④ 3분 동안 첫 녹음을 듣고 빠진 정보 한 가지를 고쳐 말하기. 추가 분량은 없습니다.\n\n일주일을 통째로 쉬었다면 가장 최근에 빠진 주의 이 부분부터 하세요. 이번 주는 정상 진도로 돌아갑니다. 복귀 연습 한 번으로 지난주를 완주 처리하지 마세요.",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        },
+        {
+          "id": "week-11-restart-card",
+          "type": "reflection",
+          "title": "복귀 1 · 서로 다른 시점 세 개",
+          "reflection": {
+            "prompt": "항구로 운전해 가다 — 평소에\n섬으로 배를 타고 가다 — 어제\n해안을 따라 걷다 — 다음번에",
+            "explanation": "I usually drive to the port.\n\nYesterday I took a ferry to the island.\n\nNext time I'll walk along the coast.\n\n서로 독립된 세 문장입니다. 한 사건으로 말할 때는 인물과 장소를 통일하세요."
+          },
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        },
+        {
+          "id": "week-11-restart-condition",
+          "type": "reflection",
+          "title": "복귀 2 · 단서가 바뀌었어요",
+          "reflection": {
+            "prompt": "먼저 떠올릴 상황 · 귀가 열차가 끊겼어요\nOne passenger needs a different stop. Ask the driver about the route and the extra fare.",
+            "explanation": "Could we stop by the hospital first? How much would that add to the fare?\n\n한 사람이 다른 곳에서 내려요. 경로와 추가 요금을 물으세요. 듣고 요구한 조건을 먼저 세어 보세요.\n\n복귀가 끝나면 이번 주 토요일 또는 일요일의 남은 분량으로 돌아가세요."
+          },
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "week-11-phrase-1",
+      "word": "We were going to take a ferry.",
+      "reading": "We were going to take a ferry.",
+      "meaning": "우리는 배를 탈 예정이었어요.",
+      "note": "과거 시점에 세워 둔 계획은 were going to로 꺼내요."
+    },
+    {
+      "id": "week-11-phrase-2",
+      "word": "The wind was too strong.",
+      "reading": "The wind was too strong.",
+      "meaning": "바람이 너무 강했어요.",
+      "note": "too는 여기서 어떤 일을 못 할 만큼 지나쳤다는 뜻이에요."
+    },
+    {
+      "id": "week-11-phrase-3",
+      "word": "We drove along the coast instead.",
+      "reading": "We drove along the coast instead.",
+      "meaning": "대신 해안을 따라 운전했어요.",
+      "note": "drive의 과거는 drove예요. along은 길이나 해안을 따라가는 느낌이에요."
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "practice",
+      "status": "covered",
+      "pageIds": [
+        "guide",
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun",
+        "recovery"
+      ],
+      "reason": "영작과 문법, 주제별 말하기, 주말 복습 및 모의 연습"
+    }
+  ]
+}

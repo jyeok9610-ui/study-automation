@@ -1,0 +1,1506 @@
+{
+  "id": "opic-week-22",
+  "version": "3.0.0",
+  "subject": "english",
+  "section": "오픽 말하기 · 26주 과정",
+  "title": "22권 · 여행에서 기억나는 한 끼",
+  "subtitle": "22주차 · 모의 6회",
+  "level": "기초부터 실전까지",
+  "minutes": 315,
+  "coverColor": "#375c6a",
+  "summary": "집을 떠나 먹은 식사에서 가장 기억에 남는 점을 말하세요. 평일에는 짧은 문장을 만들고 주말에는 첫 녹음과 교정한 답을 비교하세요.",
+  "objectives": [
+    "집을 떠나 먹은 식사에서 가장 기억에 남는 점을 말하세요.",
+    "영어 질문을 먼저 듣고 새로운 조건에 맞춰 대답합니다.",
+    "15문항을 듣고 첫 답을 녹음합니다. 두 문항을 골라 다른 상황에서 다시 답합니다."
+  ],
+  "prerequisites": [],
+  "sources": [
+    {
+      "id": "practice",
+      "label": "독립 제작한 영작과 창작 모의 연습 · 영문 예시는 여러 가능한 답 중 하나입니다."
+    }
+  ],
+  "pages": [
+    {
+      "id": "guide",
+      "title": "학습 가이드",
+      "goal": "집을 떠나 먹은 식사에서 가장 기억에 남는 점을 말하세요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "id": "week-22-01",
+          "type": "text",
+          "title": "이번 주 시작하기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "22주차 주제는 여행에서 기억나는 한 끼입니다. 집을 떠나 먹은 식사에서 가장 기억에 남는 점을 말하세요.\n\n요일을 눌러 오늘의 수업을 여세요. 평일은 하루 15분, 야근한 날은 각 수업 첫머리의 3분 과제만 합니다. 영어 질문은 먼저 듣고 필요하면 원문을 펼치세요. 휴대폰으로 첫 답을 녹음한 후 해설과 비교하세요."
+        },
+        {
+          "id": "week-22-guide-week",
+          "type": "text",
+          "title": "이번 주 다섯 가지 행동",
+          "text": "월요일 · 혼자 여행하다\n\n화요일 · 현지 음식을 맛보다\n\n수요일 · 오늘의 수프를 주문하다\n\n목요일 · 집에 전화하다\n\n금요일 · 조리법을 적어 두다",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "week-22-guide-plan",
+          "type": "text",
+          "title": "주말과 복습",
+          "text": "토요일에는 모의 6회 15문항에 답하세요. 토요일을 쉬었다면 일요일 첫 60분에 복귀 15분, 모의 40분, 교정 5분을 배정하세요.\n\n주말은 하루 120분씩, 바쁘면 60분으로 줄입니다. 가이드와 결석 복구 시간은 주간 315분에 포함됩니다. 쉬었던 날은 복구 페이지로 돌아오세요. 1·3·7·14·30일 간격의 복습은 앞 권의 내용까지 이어집니다.\n\n읽음과 복습은 각 수업 끝에서 표시합니다. 이전 합본에서 이 주에 적은 메모와 북마크는 이 가이드에서 확인할 수 있습니다.",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement"
+        }
+      ]
+    },
+    {
+      "id": "mon",
+      "title": "월요일 · 혼자 여행하다",
+      "goal": "평소·어제·다음 일을 말하고 이번 주 표현 세 가지를 연결합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-22-day-0",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 기본 1과 2를 말하고 오늘과 어제의 차이를 들으세요."
+        },
+        {
+          "id": "week-22-core-0-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "혼자 여행하다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually travel alone.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · travel alone — 혼자 여행하다"
+          }
+        },
+        {
+          "id": "week-22-apply-0-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "혼자 여행하다 — 가능하면 그렇게 하려고 해요",
+            "explanation": "I try to travel alone whenever I can.\n\nwhenever I can은 가능할 때마다예요."
+          }
+        },
+        {
+          "id": "week-22-apply-0-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "혼자 여행하다 — 다른 사람이 보통 왜 하는지 궁금해요",
+            "explanation": "I wonder why other people travel alone.\n\n궁금한 내용을 의문사 다음에 사람, 행동 순으로 넣어요."
+          }
+        },
+        {
+          "id": "week-22-core-0-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "혼자 여행하다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I traveled alone.\n\ntravel → traveled. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · travel alone — 혼자 여행하다"
+          }
+        },
+        {
+          "id": "week-22-apply-0-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "혼자 여행하다 — 하려는 순간 전화가 왔어요",
+            "explanation": "I was about to travel alone when my phone rang.\n\n하려던 행동과 갑자기 끼어든 사건을 나눠요."
+          }
+        },
+        {
+          "id": "week-22-apply-0-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "혼자 여행하다 — 지난번 그렇게 해서 다행이었어요",
+            "explanation": "I'm glad I traveled alone last time.\n\ntravel → traveled. 지금의 평가와 과거의 행동을 구분하세요."
+          }
+        },
+        {
+          "id": "week-22-core-0-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "혼자 여행하다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll travel alone.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · travel alone — 혼자 여행하다"
+          }
+        },
+        {
+          "id": "week-22-apply-0-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "혼자 여행하다 — 계획대로 되면 내일 할 거예요",
+            "explanation": "If everything goes as planned, I'll travel alone tomorrow.\n\n계획이 순조로울 때의 미래를 설명해요."
+          }
+        },
+        {
+          "id": "week-22-apply-0-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "혼자 여행하다 — 못 하면 다른 방법을 찾겠어요",
+            "explanation": "If I can't travel alone, I'll find another way.\n\n대안을 예고했으니 다음 한 문장에서 실제 방법을 덧붙이세요."
+          }
+        },
+        {
+          "id": "week-22-fix-0-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I usually travels alone.",
+            "explanation": "I usually travel alone.\n\n주어 I와 현재 습관을 말할 때는 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-22-fix-0-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I was about travel alone when the phone rang.",
+            "explanation": "I was about to travel alone when the phone rang.\n\n막 하려던 참은 was about to 뒤에 행동을 넣어요."
+          }
+        },
+        {
+          "id": "week-22-review-0",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 빌린 기기 — 과거와 현재 비교\n3일 전 · 오프라인 지도를 내려받다 (어제)\n7일 전 · 보조 배터리를 가지고 다니다 (다음번에)\n14일 전 · 저녁 후 기타를 치다 (평소에)\n30일 전 · 동창 모임 — 계획이 틀어진 사건",
+            "explanation": "I used to return things without charging them. Now I charge them first so the next person can use them right away.\n\nYesterday I downloaded an offline map.\n\nNext time I'll carry a power bank.\n\nI usually play the guitar after dinner.\n\nWe booked a room for ten. Four more friends came, so we moved to the terrace and ate outside.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-22-02",
+          "type": "reflection",
+          "title": "연결 표현 1 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "가장 기억나는 건 냄새예요.",
+            "explanation": "What I remember most is the smell.\n\nWhat I remember most를 한 덩어리 주어로 보고 is 뒤에 답을 놓아요.\n\n다시 말하기 · 가장 기억나는 건 냄새예요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-22-03",
+          "type": "reflection",
+          "title": "연결 표현 2 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "집에서 먹던 음식 맛이 났어요.",
+            "explanation": "It tasted like home cooking.\n\ntasted like 뒤에 비슷한 맛의 대상을 붙여요.\n\n다시 말하기 · 집에서 먹던 음식 맛이 났어요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-22-04",
+          "type": "reflection",
+          "title": "연결 표현 3 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "바로 집에 전화했어요.",
+            "explanation": "I called home right away.\n\nright away는 지체 없이 바로예요. called home은 집에 전화했다는 뜻입니다.\n\n다시 말하기 · 바로 집에 전화했어요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-22-bridge",
+          "type": "text",
+          "title": "세 문장에서 한 장면으로",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "세 문장을 가리고 첫 행동 앞에 원래 계획을 하나 넣으세요. 마지막에는 그래서 무엇이 달라졌는지를 덧붙입니다. 한 문장이 막히면 and 앞에서 끊고 새 문장으로 시작하세요.\n\n이번 주 질문의 핵심 — 집을 떠나 먹은 식사에서 가장 기억에 남는 점을 말하세요."
+        }
+      ]
+    },
+    {
+      "id": "tue",
+      "title": "화요일 · 현지 음식을 맛보다",
+      "goal": "과거형과 부정문을 고쳐 말하고 짧은 사건을 완성합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-22-day-1",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 기본 2를 과거 부정으로 바꾸고 문법 1을 고치세요."
+        },
+        {
+          "id": "week-22-core-1-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "현지 음식을 맛보다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually try a local dish.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · try a local dish — 현지 음식을 맛보다"
+          }
+        },
+        {
+          "id": "week-22-apply-1-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "현지 음식을 맛보다 — 가능하면 그렇게 하려고 해요",
+            "explanation": "I try to try a local dish whenever I can.\n\nwhenever I can은 가능할 때마다예요."
+          }
+        },
+        {
+          "id": "week-22-apply-1-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "현지 음식을 맛보다 — 다른 사람이 보통 어떻게 하는지 궁금해요",
+            "explanation": "I wonder how other people try a local dish.\n\n궁금한 내용을 how 다음에 사람, 행동 순으로 넣어요."
+          }
+        },
+        {
+          "id": "week-22-core-1-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "현지 음식을 맛보다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I tried a local dish.\n\ntry → tried. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · try a local dish — 현지 음식을 맛보다"
+          }
+        },
+        {
+          "id": "week-22-apply-1-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "현지 음식을 맛보다 — 하려는 순간 전화가 왔어요",
+            "explanation": "I was about to try a local dish when my phone rang.\n\n하려던 행동과 갑자기 끼어든 사건을 나눠요."
+          }
+        },
+        {
+          "id": "week-22-apply-1-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "현지 음식을 맛보다 — 지난번 그렇게 해서 다행이었어요",
+            "explanation": "I'm glad I tried a local dish last time.\n\ntry → tried. 지금의 평가와 과거의 행동을 구분하세요."
+          }
+        },
+        {
+          "id": "week-22-core-1-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "현지 음식을 맛보다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll try a local dish.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · try a local dish — 현지 음식을 맛보다"
+          }
+        },
+        {
+          "id": "week-22-apply-1-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "현지 음식을 맛보다 — 계획대로 되면 내일 할 거예요",
+            "explanation": "If everything goes as planned, I'll try a local dish tomorrow.\n\n계획이 순조로울 때의 미래를 설명해요."
+          }
+        },
+        {
+          "id": "week-22-apply-1-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "현지 음식을 맛보다 — 못 하면 다른 방법을 찾겠어요",
+            "explanation": "If I can't try a local dish, I'll find another way.\n\n대안을 예고했으니 다음 한 문장에서 실제 방법을 덧붙이세요."
+          }
+        },
+        {
+          "id": "week-22-fix-1-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I used to tried a local dish.",
+            "explanation": "I used to try a local dish.\n\n예전 습관은 used to와 동사 기본형으로 표현합니다."
+          }
+        },
+        {
+          "id": "week-22-fix-1-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. If I will have time, I will try a local dish.",
+            "explanation": "If I have time, I will try a local dish.\n\n단순 미래 조건의 if절에는 현재형을 써요. 결과에만 will을 남깁니다."
+          }
+        },
+        {
+          "id": "week-22-review-1",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 혼자 여행하다 (평소에)\n3일 전 · 빌린 기기 — 계획이 틀어진 사건\n7일 전 · 케이블을 연결하다 (다음번에)\n14일 전 · 연습 시간을 따로 내다 (평소에)\n30일 전 · 동창 모임 — 과거와 현재 비교",
+            "explanation": "I usually travel alone.\n\nI planned to use a borrowed tablet. I couldn't unlock it, so I called the owner and used my laptop instead.\n\nNext time I'll connect the cable.\n\nI usually set aside time to practice.\n\nI used to call everyone separately. Now I post updates in one chat so everyone gets the same information.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-22-05",
+          "type": "question",
+          "title": "마지막 확인 · 두 문장 중 고르기",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "question": {
+            "prompt": "어느 쪽이 자연스러운 문장인가요? 고른 뒤 틀린 문장도 직접 고쳐 말해 보세요.",
+            "options": [
+              "It tasted likes my mother's cooking.",
+              "It tasted like my mother's cooking."
+            ],
+            "answer": 1,
+            "explanation": "It tasted like my mother's cooking. — 닮은 맛의 대상이 명사일 때 tasted like 뒤에 한 번만 붙입니다."
+          }
+        },
+        {
+          "id": "week-22-07",
+          "type": "reflection",
+          "title": "연결 연습 · 짧은 답 완성",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "가장 기억나는 건 냄새예요. → 집에서 먹던 음식 맛이 났어요. → 바로 집에 전화했어요. → 엄마에게 조리법을 물어보고 싶었어요.",
+            "explanation": "What I remember most is the smell. It tasted like home cooking. I called home right away. I wanted to ask my mom for the recipe.\n\nask 뒤에 사람을 먼저 말한 다음 for로 원하는 것을 이어요.\n\n한 번 더 · 마지막 단서를 내 경험에 맞게 바꿔 처음부터 말해 보세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "wed",
+      "title": "수요일 · 오늘의 수프를 주문하다",
+      "goal": "영어 질문을 먼저 듣고 새로운 조건에 맞춰 대답합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-22-day-2",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 1을 듣고 질문의 핵심에 한 문장으로 답하세요.\n\n첫 질문에서 해야 할 일을 손가락으로 하나씩 세고 마지막 요구까지 답했는지 점검하세요."
+        },
+        {
+          "id": "week-22-core-2-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "오늘의 수프를 주문하다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually order the soup of the day.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · order the soup of the day — 오늘의 수프를 주문하다"
+          }
+        },
+        {
+          "id": "week-22-apply-2-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "오늘의 수프를 주문하다 — 가능하면 그렇게 하려고 해요",
+            "explanation": "I try to order the soup of the day whenever I can.\n\nwhenever I can은 가능할 때마다예요."
+          }
+        },
+        {
+          "id": "week-22-apply-2-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "오늘의 수프를 주문하다 — 다른 사람이 보통 어떻게 하는지 궁금해요",
+            "explanation": "I wonder how other people order the soup of the day.\n\n궁금한 내용을 how 다음에 사람, 행동 순으로 넣어요."
+          }
+        },
+        {
+          "id": "week-22-core-2-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "오늘의 수프를 주문하다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I ordered the soup of the day.\n\norder → ordered. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · order the soup of the day — 오늘의 수프를 주문하다"
+          }
+        },
+        {
+          "id": "week-22-apply-2-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "오늘의 수프를 주문하다 — 하려는 순간 전화가 왔어요",
+            "explanation": "I was about to order the soup of the day when my phone rang.\n\n하려던 행동과 갑자기 끼어든 사건을 나눠요."
+          }
+        },
+        {
+          "id": "week-22-apply-2-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "오늘의 수프를 주문하다 — 지난번 그렇게 해서 다행이었어요",
+            "explanation": "I'm glad I ordered the soup of the day last time.\n\norder → ordered. 지금의 평가와 과거의 행동을 구분하세요."
+          }
+        },
+        {
+          "id": "week-22-core-2-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "오늘의 수프를 주문하다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll order the soup of the day.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · order the soup of the day — 오늘의 수프를 주문하다"
+          }
+        },
+        {
+          "id": "week-22-apply-2-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "오늘의 수프를 주문하다 — 계획대로 되면 내일 할 거예요",
+            "explanation": "If everything goes as planned, I'll order the soup of the day tomorrow.\n\n계획이 순조로울 때의 미래를 설명해요."
+          }
+        },
+        {
+          "id": "week-22-apply-2-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "오늘의 수프를 주문하다 — 못 하면 다른 방법을 찾겠어요",
+            "explanation": "If I can't order the soup of the day, I'll find another way.\n\n대안을 예고했으니 다음 한 문장에서 실제 방법을 덧붙이세요."
+          }
+        },
+        {
+          "id": "week-22-fix-2-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I usually orders the soup of the day.",
+            "explanation": "I usually order the soup of the day.\n\n주어 I와 현재 습관을 말할 때는 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-22-fix-2-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. Did you ordered the soup of the day?",
+            "explanation": "Did you order the soup of the day?\n\nDid로 과거를 물으면 본동사는 기본형 order입니다."
+          }
+        },
+        {
+          "id": "week-22-review-2",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 현지 음식을 맛보다 (평소에)\n3일 전 · 빌린 기기 — 과거와 현재 비교\n7일 전 · 옆 버튼을 누르다 (다음번에)\n14일 전 · 휴대폰을 끄다 (평소에)\n30일 전 · 퇴근길에 장을 보다 (어제)",
+            "explanation": "I usually try a local dish.\n\nI used to return things without charging them. Now I charge them first so the next person can use them right away.\n\nNext time I'll press the side button.\n\nI usually turn off my phone.\n\nYesterday I picked up groceries after work.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-22-06",
+          "type": "reflection",
+          "title": "말하기 1 · 처음 듣는 상황",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Tell me about a guest whose eating habits were different from yours. What did you learn and change?",
+            "explanation": "I made soup for a guest who didn't eat meat. I thought it was fine until she asked about the broth. I had used chicken stock, so we made vegetable noodles together. Now I ask about ingredients in advance.\n\n고기가 보이지 않아 괜찮다고 생각했지만 육수가 문제였어요. 깨달음과 바뀐 습관을 말하세요.\n\n예시를 닫고 실제로 겪은 다른 장소나 사람으로 바꿔 다시 말해 보세요."
+          }
+        },
+        {
+          "id": "week-22-surprise-1",
+          "type": "reflection",
+          "title": "돌발 1 · 방금 답에 조건 추가",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "The shops are closed. Ask what the guest can eat and suggest two dishes with what you have.",
+            "explanation": "Do you eat eggs? I can make fried rice with eggs or a simple salad with tomatoes.\n\n가게가 닫혔어요. 먹을 수 있는 재료를 묻고 가능한 요리 두 가지를 제시하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "thu",
+      "title": "목요일 · 집에 전화하다",
+      "goal": "앞으로 할 일을 순서대로 말하고 계획이 틀어졌을 때의 대안을 제시합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-22-day-3",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 2에서 내일 할 일과 계획이 틀어졌을 때의 대안을 말하세요."
+        },
+        {
+          "id": "week-22-core-3-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에 전화하다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually call home.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · call home — 집에 전화하다"
+          }
+        },
+        {
+          "id": "week-22-apply-3-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에 전화하다 — 가능하면 그렇게 하려고 해요",
+            "explanation": "I try to call home whenever I can.\n\nwhenever I can은 가능할 때마다예요."
+          }
+        },
+        {
+          "id": "week-22-apply-3-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에 전화하다 — 다른 사람이 보통 어떻게 하는지 궁금해요",
+            "explanation": "I wonder how other people call home.\n\n궁금한 내용을 how 다음에 사람, 행동 순으로 넣어요."
+          }
+        },
+        {
+          "id": "week-22-core-3-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에 전화하다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I called home.\n\ncall → called. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · call home — 집에 전화하다"
+          }
+        },
+        {
+          "id": "week-22-apply-3-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에 전화하다 — 하려는 순간 전화가 왔어요",
+            "explanation": "I was about to call home when my phone rang.\n\n하려던 행동과 갑자기 끼어든 사건을 나눠요."
+          }
+        },
+        {
+          "id": "week-22-apply-3-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에 전화하다 — 지난번 그렇게 해서 다행이었어요",
+            "explanation": "I'm glad I called home last time.\n\ncall → called. 지금의 평가와 과거의 행동을 구분하세요."
+          }
+        },
+        {
+          "id": "week-22-core-3-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에 전화하다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll call home.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · call home — 집에 전화하다"
+          }
+        },
+        {
+          "id": "week-22-apply-3-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에 전화하다 — 계획대로 되면 내일 할 거예요",
+            "explanation": "If everything goes as planned, I'll call home tomorrow.\n\n계획이 순조로울 때의 미래를 설명해요."
+          }
+        },
+        {
+          "id": "week-22-apply-3-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에 전화하다 — 못 하면 다른 방법을 찾겠어요",
+            "explanation": "If I can't call home, I'll find another way.\n\n대안을 예고했으니 다음 한 문장에서 실제 방법을 덧붙이세요."
+          }
+        },
+        {
+          "id": "week-22-fix-3-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. Could you tell me when do you usually call home?",
+            "explanation": "Could you tell me when you usually call home?\n\n질문 안에 넣은 when 뒤는 주어와 동사 순서예요."
+          }
+        },
+        {
+          "id": "week-22-fix-3-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I used to called home.",
+            "explanation": "I used to call home.\n\n예전 습관은 used to와 동사 기본형으로 표현합니다."
+          }
+        },
+        {
+          "id": "week-22-review-3",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 오늘의 수프를 주문하다 (평소에)\n3일 전 · 혼자 여행하다 (어제)\n7일 전 · 배터리 잔량을 확인하다 (다음번에)\n14일 전 · 친구와 연습하다 (평소에)\n30일 전 · 휴대폰으로 음식을 주문하다 (어제)",
+            "explanation": "I usually order the soup of the day.\n\nYesterday I traveled alone.\n\nNext time I'll check the battery level.\n\nI usually practice with a friend.\n\nYesterday I ordered food on my phone.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-22-future",
+          "type": "reflection",
+          "title": "말하기 2 · 미래 계획",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Imagine you are making arrangements for a shared meal. What will you do beforehand, what will happen on the day and what will you do if something goes wrong?",
+            "explanation": "I'll ask about allergies and cook two dishes. If a guest can't eat either one, I'll make a salad with them.\n\n함께하는 식사에 관해 미리 할 일, 당일, 문제가 생겼을 때의 행동을 구분하세요. 예시에서 시각과 장소를 바꿔 내 계획으로 다시 말하세요."
+          }
+        },
+        {
+          "id": "week-22-surprise-2",
+          "type": "reflection",
+          "title": "돌발 2 · 두 가지 요구",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "The restaurant does not list ingredients. Explain a dietary concern and ask the server to check two things.",
+            "explanation": "I can't eat dairy. Could you ask whether the soup contains milk and whether the bread has butter?\n\n성분표가 없어요. 유제품이 들어가는지 두 요리에 대해 확인하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fri",
+      "title": "금요일 · 조리법을 적어 두다",
+      "goal": "해설을 열기 전에 첫 답을 녹음하고 추가 질문에 바로 답합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-22-day-4",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 3을 듣고 첫 답을 녹음한 뒤 빠진 정보 한 가지만 더하세요."
+        },
+        {
+          "id": "week-22-core-4-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "조리법을 적어 두다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually write down the recipe.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · write down the recipe — 조리법을 적어 두다"
+          }
+        },
+        {
+          "id": "week-22-apply-4-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "조리법을 적어 두다 — 가능하면 그렇게 하려고 해요",
+            "explanation": "I try to write down the recipe whenever I can.\n\nwhenever I can은 가능할 때마다예요."
+          }
+        },
+        {
+          "id": "week-22-apply-4-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "조리법을 적어 두다 — 다른 사람이 보통 어떻게 하는지 궁금해요",
+            "explanation": "I wonder how other people write down the recipe.\n\n궁금한 내용을 how 다음에 사람, 행동 순으로 넣어요."
+          }
+        },
+        {
+          "id": "week-22-core-4-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "조리법을 적어 두다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I wrote down the recipe.\n\nwrite → wrote. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · write down the recipe — 조리법을 적어 두다"
+          }
+        },
+        {
+          "id": "week-22-apply-4-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "조리법을 적어 두다 — 하려는 순간 전화가 왔어요",
+            "explanation": "I was about to write down the recipe when my phone rang.\n\n하려던 행동과 갑자기 끼어든 사건을 나눠요."
+          }
+        },
+        {
+          "id": "week-22-apply-4-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "조리법을 적어 두다 — 지난번 그렇게 해서 다행이었어요",
+            "explanation": "I'm glad I wrote down the recipe last time.\n\nwrite → wrote. 지금의 평가와 과거의 행동을 구분하세요."
+          }
+        },
+        {
+          "id": "week-22-core-4-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "조리법을 적어 두다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll write down the recipe.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · write down the recipe — 조리법을 적어 두다"
+          }
+        },
+        {
+          "id": "week-22-apply-4-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "조리법을 적어 두다 — 계획대로 되면 내일 할 거예요",
+            "explanation": "If everything goes as planned, I'll write down the recipe tomorrow.\n\n계획이 순조로울 때의 미래를 설명해요."
+          }
+        },
+        {
+          "id": "week-22-apply-4-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "조리법을 적어 두다 — 못 하면 다른 방법을 찾겠어요",
+            "explanation": "If I can't write down the recipe, I'll find another way.\n\n대안을 예고했으니 다음 한 문장에서 실제 방법을 덧붙이세요."
+          }
+        },
+        {
+          "id": "week-22-fix-4-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I was about write down the recipe when the phone rang.",
+            "explanation": "I was about to write down the recipe when the phone rang.\n\n막 하려던 참은 was about to 뒤에 행동을 넣어요."
+          }
+        },
+        {
+          "id": "week-22-fix-4-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I didn't wrote down the recipe.",
+            "explanation": "I didn't write down the recipe.\n\n과거 표시는 did가 맡아요. 뒤에는 기본형 write만 남깁니다."
+          }
+        },
+        {
+          "id": "week-22-review-4",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 집에 전화하다 (평소에)\n3일 전 · 현지 음식을 맛보다 (어제)\n7일 전 · 오프라인 지도를 내려받다 (다음번에)\n14일 전 · 온라인 모임에 참여하다 (평소에)\n30일 전 · 배달료를 비교하다 (어제)",
+            "explanation": "I usually call home.\n\nYesterday I tried a local dish.\n\nNext time I'll download an offline map.\n\nI usually join an online meeting.\n\nYesterday I compared delivery fees.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-22-08",
+          "type": "reflection",
+          "title": "말하기 3 · 금요일 첫 녹음",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "What do you remember most about a meal away from home?",
+            "explanation": "What I remember most is the smell of garlic. I was traveling alone and feeling a little homesick. I walked into a tiny restaurant and ordered the soup of the day. It tasted just like my mother's cooking. I called her right after lunch, and we spent twenty minutes trying to guess the ingredients.\n\n가장 기억나는 건 마늘 냄새예요. 혼자 여행하며 집이 조금 그리웠어요. 작은 식당에서 오늘의 수프를 시켰어요. 엄마 음식과 맛이 똑같았어요. 점심 직후 엄마에게 전화해서 20분 동안 재료를 추측했어요.\n\n질문의 뜻 · 집을 떠나 먹은 식사에서 가장 기억에 남는 점을 말하세요.\n\n맛 설명에서 멈추지 않고 누구와 무슨 이야기를 했는지까지 들려주면 감정이 전달돼요.\n\n원본을 다시 듣고 막혔던 한 문장만 바꿔 재녹음하세요."
+          }
+        },
+        {
+          "id": "week-22-10",
+          "type": "reflection",
+          "title": "돌발 3 · 추가 질문",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "How would you recreate that feeling for a guest at home?",
+            "explanation": "I'd ask what they ate as a child. Then I'd try to make a simple version of that dish.\n\n어릴 때 뭘 먹었는지 물어보고 그 음식을 간단히 만들어 볼 거예요.\n\n과제 · 집에 온 손님에게 비슷한 기분을 느끼게 하려면요? 예문을 닫고 조건 한 가지를 바꿔 다시 답하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sat",
+      "title": "토요일 집중 수업 · 모의 6회",
+      "goal": "15문항을 듣고 첫 답을 녹음합니다. 두 문항을 골라 다른 상황에서 다시 답합니다.",
+      "minutes": 120,
+      "blocks": [
+        {
+          "id": "week-22-day-5",
+          "type": "text",
+          "title": "첫 녹음과 재도전",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "첫 10분은 복습, 다음 40분은 15문항을 한 번씩 듣고 녹음, 10분은 막힌 두 문항 표시입니다. 여유가 있으면 30분씩 두 번 더 써서 해설 대조와 다른 소재 재녹음을 하세요. 모의 답변은 시작 예시이므로 이유와 사건을 직접 덧붙이세요.\n\n평일 결석이 있으면 복습 10분과 표시 5분을 복귀 15분으로 바꾸세요. 모의 40분과 교정 5분을 지킵니다. 시간이 남으면 말하기 4도 진행하세요. 오늘만 공부한다면 마지막 5분은 첫 답을 듣고 한 문장 고치기에 씁니다."
+        },
+        {
+          "id": "week-22-review-5",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 조리법을 적어 두다 (평소에)\n3일 전 · 오늘의 수프를 주문하다 (어제)\n7일 전 · 빌린 기기 — 계획이 틀어진 사건\n14일 전 · 주말 동호회 — 계획이 틀어진 사건\n30일 전 · 주간 예산을 정하다 (어제)",
+            "explanation": "I usually write down the recipe.\n\nYesterday I ordered the soup of the day.\n\nI planned to use a borrowed tablet. I couldn't unlock it, so I called the owner and used my laptop instead.\n\nWe planned a two-hour meeting. Half the group had to work, so we had a short video call instead.\n\nYesterday I set a weekly budget.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-22-09",
+          "type": "text",
+          "title": "토요일 점검",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "주제를 처음 접한 사람도 시간 순서를 알 수 있나요? 질문을 다시 듣고 요구를 하나씩 세어 보세요. 첫 시도는 해설을 열기 전에 끝냅니다. 60분만 쓸 때는 말하기 4를 다음 여유 시간으로 넘기세요."
+        },
+        {
+          "id": "week-22-mock-1",
+          "type": "reflection",
+          "title": "모의 6회 · 1/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Introduce yourself and tell me about a recent change in your routine.",
+            "explanation": "Let me start with a little about myself.\n\n확인할 내용 · 자기소개와 이어지는 한 가지 요청 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-2",
+          "type": "reflection",
+          "title": "모의 6회 · 2/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Describe a place where you wait for an appointment.",
+            "explanation": "There are rows of chairs facing a screen.\n\n확인할 내용 · 대기 공간 묘사 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-3",
+          "type": "reflection",
+          "title": "모의 6회 · 3/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "How do you keep track of schedules when you are busy?",
+            "explanation": "I put reminders on my phone.\n\n확인할 내용 · 바쁜 날 일정 관리 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-4",
+          "type": "reflection",
+          "title": "모의 6회 · 4/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Tell me about a booking you made for the wrong day.",
+            "explanation": "I read the date on my email too quickly.\n\n확인할 내용 · 잘못 예약한 날과 해결 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-5",
+          "type": "reflection",
+          "title": "모의 6회 · 5/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Describe a service you use online and explain how it works.",
+            "explanation": "I use an app to reserve a seat on the train.\n\n확인할 내용 · 온라인 서비스의 이용 순서 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-6",
+          "type": "reflection",
+          "title": "모의 6회 · 6/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "When did you last need help with an online service?",
+            "explanation": "The app closed before I could finish paying.\n\n확인할 내용 · 온라인 이용 중 도움받은 경험 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-7",
+          "type": "reflection",
+          "title": "모의 6회 · 7/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "What will you do before and during your next appointment if the booking app stops working?",
+            "explanation": "I'll save a copy of the confirmation before I leave.\n\n확인할 내용 · 예약 오류 대비와 당일 행동 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-8",
+          "type": "reflection",
+          "title": "모의 6회 · 8/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Describe a place in your city where visitors often ask for help.",
+            "explanation": "The bus terminal has several exits on different floors.\n\n확인할 내용 · 방문객이 도움을 묻는 장소 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-9",
+          "type": "reflection",
+          "title": "모의 6회 · 9/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "What has changed about customer service in recent years?",
+            "explanation": "I used to speak to someone at a counter.\n\n확인할 내용 · 서비스 변화와 영향 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-10",
+          "type": "reflection",
+          "title": "모의 6회 · 10/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Tell me about a time a staff member solved an unusual problem for you.",
+            "explanation": "A clerk found my reservation under a different name.\n\n확인할 내용 · 직원이 해결해 준 특이한 문제 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-11",
+          "type": "reflection",
+          "title": "모의 6회 · 11/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Call a visitor center and ask about accessibility, languages and parking.",
+            "explanation": "Is there an entrance without stairs?\n\n확인할 내용 · 접근성·언어·주차 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-12",
+          "type": "reflection",
+          "title": "모의 6회 · 12/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Your group arrives after the last tour starts. Explain and negotiate two alternatives.",
+            "explanation": "Could we join the tour at its next stop?\n\n확인할 내용 · 늦은 도착과 대안 협상 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-13",
+          "type": "reflection",
+          "title": "모의 6회 · 13/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Tell me about a time you had to explain a misunderstanding to a stranger.",
+            "explanation": "I thought we were waiting in the same line.\n\n확인할 내용 · 낯선 사람과의 오해 해소 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-14",
+          "type": "reflection",
+          "title": "모의 6회 · 14/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Compare receiving help from a person with using an automated service.",
+            "explanation": "A machine is quick when I know what I need.\n\n확인할 내용 · 대면과 자동 서비스 차이 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-mock-15",
+          "type": "reflection",
+          "title": "모의 6회 · 15/15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "How could a public office make its services easier for first-time visitors?",
+            "explanation": "A short example beside each form could prevent mistakes.\n\n확인할 내용 · 첫 방문객을 위한 서비스 개선 — 경험을 한 가지 골라 이유나 결과까지 이어 가세요."
+          }
+        },
+        {
+          "id": "week-22-past",
+          "type": "reflection",
+          "title": "말하기 4 · 처음과 나중",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Tell me about a time when your plans for a shared meal changed. What did you originally expect, what actually happened and how did it end?",
+            "explanation": "I made soup for my guests. One of them couldn't eat dairy, so I made a separate dish without cream.\n\n계획 → 어긋난 지점 → 내가 한 행동 → 결과 순으로 함께하는 식사 경험으로 바꾸세요. 원래 계획과 마지막 결과가 서로 달라야 합니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "title": "일요일 복습 및 평가",
+      "goal": "두 시기를 비교하고 첫 답에서 놓친 정보를 교정합니다.",
+      "minutes": 120,
+      "blocks": [
+        {
+          "id": "week-22-day-6",
+          "type": "text",
+          "title": "첫 답과 교정 후 답 비교",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "30분씩 네 번 진행하세요. ① 복습과 이번 주 첫 녹음 청취 ② 아래 상황에 답하고 요청을 빠뜨렸는지 확인 ③ 피드백과 교정 ④ 처음 다룬 소재로 옮겨 말하기. 한 시간만 가능하면 ①과 ②에 25분씩 쓰고 마지막 10분에는 첫 답에서 빠진 내용과 잘못 말한 문장을 각각 하나씩 고치세요.\n\n토요일을 쉬었다면 오늘 첫 60분은 토요일 모의로 교체하세요. 복귀 15분, 모의 40분, 가장 어려운 답 하나 교정 5분입니다. 120분을 쓸 수 있다면 다음 60분에 오늘의 비교·돌발과 교정을 진행하세요. 첫 답을 듣지 못했다면 다음 주 월요일 첫 3분에 확인하세요.\n\n교정 시간 마지막 5분에 아래 초안에서 놓친 요구를 찾아 고쳐 보세요. 토요일 몫까지 하는 60분이라면 모의 첫 답 하나를 같은 방식으로 고치세요."
+        },
+        {
+          "id": "week-22-review-6",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 함께하는 식사 — 계획이 틀어진 사건\n3일 전 · 집에 전화하다 (어제)\n7일 전 · 빌린 기기 — 과거와 현재 비교\n14일 전 · 주말 동호회 — 과거와 현재 비교\n30일 전 · 점심을 직접 싸다 (어제)",
+            "explanation": "I made soup for my guests. One of them couldn't eat dairy, so I made a separate dish without cream.\n\nYesterday I called home.\n\nI used to return things without charging them. Now I charge them first so the next person can use them right away.\n\nWe used to meet on Saturdays. Now we switch days each month so members who work weekends can join.\n\nYesterday I packed my own lunch.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-22-compare",
+          "type": "reflection",
+          "title": "말하기 5 · 비교와 영향",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "How has your experience with a shared meal changed over time? Compare two periods and explain one effect on someone else.",
+            "explanation": "I used to decide the menu alone. Now I ask everyone first so my guests can eat without worrying.\n\n함께하는 식사에서 무엇이 달라졌는지 같은 기준으로 비교하세요. 예시와 다른 구체적인 행동을 두 개 넣어 주변 사람에게 미친 영향을 설명하세요."
+          }
+        },
+        {
+          "id": "week-22-surprise-4",
+          "type": "reflection",
+          "title": "돌발 4 · 모임 준비 중 새 조건",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "You are organizing a group discussion about a shared meal. You can only spend half as much. What will you keep and what will you change?",
+            "explanation": "I'll keep the date but look for a free meeting space.\n\n예산이 절반으로 줄었어요 · 유지할 조건과 줄일 비용을 모두 언급했는지 확인하세요."
+          }
+        },
+        {
+          "id": "week-22-repair",
+          "type": "reflection",
+          "title": "첫 답 고쳐 말하기 · 5분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고기를 빼도 먹을 수 없는 이유와 대안은?\n\n연습용 초안에 빠진 정보를 찾아 직접 고쳐 보세요. 문법 실수가 섞여 있습니다.\n\nThe soup has chicken in it. Can you make salad? Or rice?",
+            "explanation": "Even without the meat, the soup contains chicken broth. Could we have rice with vegetables or a salad without dressing?\n\n왜 기존 대안이 안 되는지 먼저 설명 보완 예시를 닫고 본인에게 맞는 정보 하나를 바꿔 다시 녹음하세요."
+          }
+        },
+        {
+          "id": "week-22-11",
+          "type": "text",
+          "title": "이번 주 녹음 교정",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "휴대폰 녹음에서 처음 한 말을 그대로 적거나 음성을 지원하는 대화에 보내세요. 첫 답과 교정 후 답을 섞지 마세요. 서재는 녹음하거나 점수를 매기지 않습니다.\n\n코치에게 보낼 요청 — 질문과 내 첫 답을 듣고 요구 충족, 시점, 문단 연결, 쉬운 말로 우회, 처음 듣는 사람의 이해도를 각각 확인해 줘. 음성이 없으면 발음과 멈춤은 미평가로 남겨 줘. 가장 큰 문제 두 개만 내 표현을 살려 고쳐 주고, 새 소재로 같은 기능을 묻는 영어 질문 하나를 내고 기다려 줘.\n\n누락이 반복되면 다음 월요일 첫 3분에 같은 기능을 쉬운 문장으로 다시 말하세요. 4·8·13·17·22·26주에는 처음 보는 소재로 과거 사건, 현재 묘사, 미래 계획, 돌발 대처를 확인하세요. 마지막 두 회는 첫 녹음을 외부 청자에게 들려주고 이해가 막힌 지점을 물으세요."
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "title": "결석 복구 학습",
+      "goal": "주말 수업의 첫 15분으로 빠진 시점 표현과 돌발 대응을 연습합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-22-day-restart",
+          "type": "text",
+          "title": "15분 복귀 순서",
+          "text": "평일을 하루 이상 쉬었으면 이번 주말 첫 15분으로 대신하세요. ① 3분 동안 아래 세 단서를 보고 말하기 ② 4분 동안 지난 시점과 앞으로의 행동을 구분하기 ③ 5분 동안 아래 추가 조건에 대답하기 ④ 3분 동안 첫 녹음을 듣고 빠진 정보 한 가지를 고쳐 말하기. 추가 분량은 없습니다.\n\n일주일을 통째로 쉬었다면 가장 최근에 빠진 주의 이 부분부터 하세요. 이번 주는 정상 진도로 돌아갑니다. 복귀 연습 한 번으로 지난주를 완주 처리하지 마세요.",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        },
+        {
+          "id": "week-22-restart-card",
+          "type": "reflection",
+          "title": "복귀 1 · 서로 다른 시점 세 개",
+          "reflection": {
+            "prompt": "혼자 여행하다 — 평소에\n오늘의 수프를 주문하다 — 어제\n조리법을 적어 두다 — 다음번에",
+            "explanation": "I usually travel alone.\n\nYesterday I ordered the soup of the day.\n\nNext time I'll write down the recipe.\n\n서로 독립된 세 문장입니다. 한 사건으로 말할 때는 인물과 장소를 통일하세요."
+          },
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        },
+        {
+          "id": "week-22-restart-condition",
+          "type": "reflection",
+          "title": "복귀 2 · 단서가 바뀌었어요",
+          "reflection": {
+            "prompt": "먼저 떠올릴 상황 · 낯선 손님에게 집밥을 대접해요\nThe shops are closed. Ask what the guest can eat and suggest two dishes with what you have.",
+            "explanation": "Do you eat eggs? I can make fried rice with eggs or a simple salad with tomatoes.\n\n가게가 닫혔어요. 먹을 수 있는 재료를 묻고 가능한 요리 두 가지를 제시하세요. 듣고 요구한 조건을 먼저 세어 보세요.\n\n복귀가 끝나면 이번 주 토요일 또는 일요일의 남은 분량으로 돌아가세요."
+          },
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "week-22-phrase-1",
+      "word": "What I remember most is the smell.",
+      "reading": "What I remember most is the smell.",
+      "meaning": "가장 기억나는 건 냄새예요.",
+      "note": "What I remember most를 한 덩어리 주어로 보고 is 뒤에 답을 놓아요."
+    },
+    {
+      "id": "week-22-phrase-2",
+      "word": "It tasted like home cooking.",
+      "reading": "It tasted like home cooking.",
+      "meaning": "집에서 먹던 음식 맛이 났어요.",
+      "note": "tasted like 뒤에 비슷한 맛의 대상을 붙여요."
+    },
+    {
+      "id": "week-22-phrase-3",
+      "word": "I called home right away.",
+      "reading": "I called home right away.",
+      "meaning": "바로 집에 전화했어요.",
+      "note": "right away는 지체 없이 바로예요. called home은 집에 전화했다는 뜻입니다."
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "practice",
+      "status": "covered",
+      "pageIds": [
+        "guide",
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun",
+        "recovery"
+      ],
+      "reason": "영작과 문법, 주제별 말하기, 주말 복습 및 모의 연습"
+    }
+  ]
+}

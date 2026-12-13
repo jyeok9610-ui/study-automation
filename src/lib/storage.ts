@@ -1,3 +1,5 @@
+import { migrateWeeklyBooks, splitProgress, weeklyPage } from './weeklyBooks';
+
 export type Progress={bookId:string;pageId:string;blockId:string;offset:number;version:string;updatedAt:number;readPages:string[];reviewPages:string[]};
 export type Bookmark={id:string;bookId:string;pageId:string;updatedAt:number};
 export type Note={id:string;bookId:string;pageId:string;text:string;updatedAt:number};
@@ -7,7 +9,14 @@ function db() {
   if(!database) database=new Promise<IDBDatabase>((resolve,reject)=>{
     const request=indexedDB.open('study-library',1);
     request.onupgradeneeded=()=>{ for(const key of ['progress','notes','settings']) if(!request.result.objectStoreNames.contains(key)) request.result.createObjectStore(key,{keyPath:'id'}); };
-    request.onsuccess=()=>resolve(request.result); request.onerror=()=>{database=undefined;reject(request.error);};
+    request.onsuccess=()=>{
+      migrateWeeklyBooks(request.result).then(()=>resolve(request.result),error=>{
+        request.result.close();
+        database=undefined;
+        reject(error);
+      });
+    };
+    request.onerror=()=>{database=undefined;reject(request.error);};
   });
   return database;
 }
@@ -103,7 +112,12 @@ export function parseReading(input:unknown):{progress:Progress[];notes:Note[];bo
   return {progress,notes,bookmarks};
 }
 export async function importReading(input:unknown) {
-  const x=parseReading(input);
+  const backup=parseReading(input);
+  const x={
+    progress:backup.progress.flatMap(splitProgress),
+    notes:backup.notes.map(weeklyPage),
+    bookmarks:backup.bookmarks.map(weeklyPage),
+  };
   for(const p of x.progress) await saveProgress(p);
   for(const n of x.notes) { const old=(await getNotes()).find(v=>v.id===n.id); if(!old||old.updatedAt<=n.updatedAt) await saveNote(n); }
   for(const bookmark of x.bookmarks)await mergeBookmark(bookmark);

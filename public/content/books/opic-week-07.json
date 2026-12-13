@@ -1,0 +1,1311 @@
+{
+  "id": "opic-week-07",
+  "version": "3.0.0",
+  "subject": "english",
+  "section": "오픽 말하기 · 26주 과정",
+  "title": "7권 · 취미를 방해한 사건",
+  "subtitle": "7주차 · 영작과 실전 회화",
+  "level": "기초부터 실전까지",
+  "minutes": 315,
+  "coverColor": "#37655d",
+  "summary": "취미 활동 도중 중단된 경험을 들려주세요. 평일에는 짧은 문장을 만들고 주말에는 첫 녹음과 교정한 답을 비교하세요.",
+  "objectives": [
+    "취미 활동 도중 중단된 경험을 들려주세요.",
+    "영어 질문을 먼저 듣고 새로운 조건에 맞춰 대답합니다.",
+    "처음 듣는 질문에 답하고 다른 소재로 바꿔 한 번 더 녹음합니다."
+  ],
+  "prerequisites": [],
+  "sources": [
+    {
+      "id": "practice",
+      "label": "독립 제작한 영작과 창작 모의 연습 · 영문 예시는 여러 가능한 답 중 하나입니다."
+    }
+  ],
+  "pages": [
+    {
+      "id": "guide",
+      "title": "학습 가이드",
+      "goal": "취미 활동 도중 중단된 경험을 들려주세요.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "id": "week-07-01",
+          "type": "text",
+          "title": "이번 주 시작하기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "7주차 주제는 취미를 방해한 사건입니다. 취미 활동 도중 중단된 경험을 들려주세요.\n\n요일을 눌러 오늘의 수업을 여세요. 평일은 하루 15분, 야근한 날은 각 수업 첫머리의 3분 과제만 합니다. 영어 질문은 먼저 듣고 필요하면 원문을 펼치세요. 휴대폰으로 첫 답을 녹음한 후 해설과 비교하세요."
+        },
+        {
+          "id": "week-07-guide-week",
+          "type": "text",
+          "title": "이번 주 다섯 가지 행동",
+          "text": "월요일 · 기타를 연습하다\n\n화요일 · 기타를 조율하다\n\n수요일 · 줄을 갈다\n\n목요일 · 친구에게 기타를 빌리다\n\n금요일 · 노래를 녹음하다",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement"
+        },
+        {
+          "id": "week-07-guide-plan",
+          "type": "text",
+          "title": "주말과 복습",
+          "text": "토요일에는 낯선 질문에 답하고 일요일에는 비교와 돌발 상황을 연습하세요.\n\n주말은 하루 120분씩, 바쁘면 60분으로 줄입니다. 가이드와 결석 복구 시간은 주간 315분에 포함됩니다. 쉬었던 날은 복구 페이지로 돌아오세요. 1·3·7·14·30일 간격의 복습은 앞 권의 내용까지 이어집니다.\n\n읽음과 복습은 각 수업 끝에서 표시합니다. 이전 합본에서 이 주에 적은 메모와 북마크는 이 가이드에서 확인할 수 있습니다.",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement"
+        }
+      ]
+    },
+    {
+      "id": "mon",
+      "title": "월요일 · 기타를 연습하다",
+      "goal": "평소·어제·다음 일을 말하고 이번 주 표현 세 가지를 연결합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-07-day-0",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 기본 1과 2를 말하고 오늘과 어제의 차이를 들으세요."
+        },
+        {
+          "id": "week-07-core-0-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 연습하다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually practice the guitar.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · practice the guitar — 기타를 연습하다"
+          }
+        },
+        {
+          "id": "week-07-apply-0-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 연습하다 — 시간이 있을 때 하는 일이에요",
+            "explanation": "When I have time, I practice the guitar.\n\nwhen 뒤에 반복되는 조건을 놓아요."
+          }
+        },
+        {
+          "id": "week-07-apply-0-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 연습하다 — 예전에는 하곤 했어요",
+            "explanation": "I used to practice the guitar.\n\n지금은 달라진 예전 습관입니다."
+          }
+        },
+        {
+          "id": "week-07-core-0-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 연습하다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I practiced the guitar.\n\npractice → practiced. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · practice the guitar — 기타를 연습하다"
+          }
+        },
+        {
+          "id": "week-07-apply-0-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 연습하다 — 지난번에는 할 수 없었어요",
+            "explanation": "I couldn't practice the guitar last time.\n\ncouldn’t는 그때 할 수 없었다는 뜻이에요."
+          }
+        },
+        {
+          "id": "week-07-apply-0-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 연습하다 — 지난주에 해야 했어요",
+            "explanation": "I had to practice the guitar last week.\n\n의무를 나타내는 have to의 과거가 had to예요."
+          }
+        },
+        {
+          "id": "week-07-core-0-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 연습하다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll practice the guitar.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · practice the guitar — 기타를 연습하다"
+          }
+        },
+        {
+          "id": "week-07-apply-0-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 연습하다 — 할 계획이 있어요",
+            "explanation": "I'm planning to practice the guitar.\n\nplanning to로 앞으로 하려는 일을 밝혀요."
+          }
+        },
+        {
+          "id": "week-07-apply-0-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 연습하다 — 시간이 나면 할 거예요",
+            "explanation": "If I have time, I'll practice the guitar.\n\n미래 조건이어도 if 안은 현재형 have예요."
+          }
+        },
+        {
+          "id": "week-07-fix-0-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I used to practiced the guitar.",
+            "explanation": "I used to practice the guitar.\n\n예전 습관은 used to와 동사 기본형으로 표현합니다."
+          }
+        },
+        {
+          "id": "week-07-fix-0-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I need to practiced the guitar.",
+            "explanation": "I need to practice the guitar.\n\nneed to 뒤에는 해야 할 행동의 기본형이 옵니다."
+          }
+        },
+        {
+          "id": "week-07-review-0",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 배달 — 과거와 현재 비교\n3일 전 · 음식을 가지러 가다 (어제)\n7일 전 · 국수를 주문하다 (다음번에)\n14일 전 · 빵집에 들르다 (평소에)\n30일 전 · 공용 작업 공간 — 계획이 틀어진 사건",
+            "explanation": "Drivers used to call me for directions. Now I add a photo of the gate and they find it quickly.\n\nYesterday I picked up the food.\n\nNext time I'll order noodles.\n\nI usually stop by the bakery.\n\nI expected an empty room. A team was recording a video there, so I worked in the lounge until noon.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-07-02",
+          "type": "reflection",
+          "title": "연결 표현 1 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "기타를 연습하고 있었어요.",
+            "explanation": "I was practicing the guitar.\n\n그 순간 진행 중인 일은 was와 practicing을 같이 써요.\n\n다시 말하기 · 기타를 연습하고 있었어요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-07-03",
+          "type": "reflection",
+          "title": "연결 표현 2 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "갑자기 줄 하나가 끊어졌어요.",
+            "explanation": "Suddenly, a string broke.\n\n끊어진 순간은 break의 과거형 broke로 짧게 말합니다.\n\n다시 말하기 · 갑자기 줄 하나가 끊어졌어요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-07-04",
+          "type": "reflection",
+          "title": "연결 표현 3 · 먼저 말하고 확인",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "연습을 멈춰야 했어요.",
+            "explanation": "I had to stop practicing.\n\n하던 일을 그만두면 stop 뒤에 practicing을 붙여요.\n\n다시 말하기 · 연습을 멈춰야 했어요. → 영어 문장을 가린 뒤 내가 실제로 한 일로 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-07-bridge",
+          "type": "text",
+          "title": "세 문장에서 한 장면으로",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "세 문장을 가리고 첫 행동 앞에 원래 계획을 하나 넣으세요. 마지막에는 그래서 무엇이 달라졌는지를 덧붙입니다. 한 문장이 막히면 and 앞에서 끊고 새 문장으로 시작하세요.\n\n이번 주 질문의 핵심 — 취미 활동 도중 중단된 경험을 들려주세요."
+        }
+      ]
+    },
+    {
+      "id": "tue",
+      "title": "화요일 · 기타를 조율하다",
+      "goal": "과거형과 부정문을 고쳐 말하고 짧은 사건을 완성합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-07-day-1",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 기본 2를 과거 부정으로 바꾸고 문법 1을 고치세요."
+        },
+        {
+          "id": "week-07-core-1-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 조율하다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually tune the guitar.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · tune the guitar — 기타를 조율하다"
+          }
+        },
+        {
+          "id": "week-07-apply-1-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 조율하다 — 시간이 있을 때 하는 일이에요",
+            "explanation": "When I have time, I tune the guitar.\n\nwhen 뒤에 반복되는 조건을 놓아요."
+          }
+        },
+        {
+          "id": "week-07-apply-1-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 조율하다 — 예전에는 하곤 했어요",
+            "explanation": "I used to tune the guitar.\n\n지금은 달라진 예전 습관입니다."
+          }
+        },
+        {
+          "id": "week-07-core-1-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 조율하다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I tuned the guitar.\n\ntune → tuned. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · tune the guitar — 기타를 조율하다"
+          }
+        },
+        {
+          "id": "week-07-apply-1-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 조율하다 — 지난번에는 할 수 없었어요",
+            "explanation": "I couldn't tune the guitar last time.\n\ncouldn’t는 그때 할 수 없었다는 뜻이에요."
+          }
+        },
+        {
+          "id": "week-07-apply-1-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 조율하다 — 지난주에 해야 했어요",
+            "explanation": "I had to tune the guitar last week.\n\n의무를 나타내는 have to의 과거가 had to예요."
+          }
+        },
+        {
+          "id": "week-07-core-1-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 조율하다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll tune the guitar.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · tune the guitar — 기타를 조율하다"
+          }
+        },
+        {
+          "id": "week-07-apply-1-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 조율하다 — 할 계획이 있어요",
+            "explanation": "I'm planning to tune the guitar.\n\nplanning to로 앞으로 하려는 일을 밝혀요."
+          }
+        },
+        {
+          "id": "week-07-apply-1-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "기타를 조율하다 — 시간이 나면 할 거예요",
+            "explanation": "If I have time, I'll tune the guitar.\n\n미래 조건이어도 if 안은 현재형 have예요."
+          }
+        },
+        {
+          "id": "week-07-fix-1-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I'll tunes the guitar.",
+            "explanation": "I'll tune the guitar.\n\nwill 뒤에는 주어나 시점과 관계없이 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-07-fix-1-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I usually tunes the guitar.",
+            "explanation": "I usually tune the guitar.\n\n주어 I와 현재 습관을 말할 때는 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-07-review-1",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 기타를 연습하다 (평소에)\n3일 전 · 배달 — 계획이 틀어진 사건\n7일 전 · 영수증을 확인하다 (다음번에)\n14일 전 · 빵을 사다 (평소에)\n30일 전 · 공용 작업 공간 — 과거와 현재 비교",
+            "explanation": "I usually practice the guitar.\n\nI expected my food at seven. The driver went to another building, so we met at the gate and I ate at eight.\n\nNext time I'll check the receipt.\n\nI usually buy some bread.\n\nWe used to share one table. Now we book separate desks, so my partner can make calls without interrupting me.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-07-05",
+          "type": "question",
+          "title": "마지막 확인 · 두 문장 중 고르기",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "question": {
+            "prompt": "어느 쪽이 자연스러운 문장인가요? 고른 뒤 틀린 문장도 직접 고쳐 말해 보세요.",
+            "options": [
+              "I was practicing when a string broke.",
+              "I was practiced when a string broke."
+            ],
+            "answer": 0,
+            "explanation": "I was practicing when a string broke. — 내가 연습하는 중이므로 was practicing이에요. 중간에 벌어진 일은 broke로 나타냅니다."
+          }
+        },
+        {
+          "id": "week-07-07",
+          "type": "reflection",
+          "title": "연결 연습 · 짧은 답 완성",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "기타를 연습하고 있었어요. → 갑자기 줄 하나가 끊어졌어요. → 연습을 멈춰야 했어요. → 다행히 이웃이 기타를 빌려 줬어요.",
+            "explanation": "I was practicing the guitar. Suddenly, a string broke. I had to stop practicing. Luckily, a neighbor lent me his guitar.\n\n주는 사람이 주어면 lent, 빌리는 내가 주어면 borrowed예요.\n\n한 번 더 · 마지막 단서를 내 경험에 맞게 바꿔 처음부터 말해 보세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "wed",
+      "title": "수요일 · 줄을 갈다",
+      "goal": "영어 질문을 먼저 듣고 새로운 조건에 맞춰 대답합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-07-day-2",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 1을 듣고 질문의 핵심에 한 문장으로 답하세요.\n\n첫 질문에서 해야 할 일을 손가락으로 하나씩 세고 마지막 요구까지 답했는지 점검하세요."
+        },
+        {
+          "id": "week-07-core-2-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "줄을 갈다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually change the strings.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · change the strings — 줄을 갈다"
+          }
+        },
+        {
+          "id": "week-07-apply-2-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "줄을 갈다 — 시간이 있을 때 하는 일이에요",
+            "explanation": "When I have time, I change the strings.\n\nwhen 뒤에 반복되는 조건을 놓아요."
+          }
+        },
+        {
+          "id": "week-07-apply-2-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "줄을 갈다 — 예전에는 하곤 했어요",
+            "explanation": "I used to change the strings.\n\n지금은 달라진 예전 습관입니다."
+          }
+        },
+        {
+          "id": "week-07-core-2-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "줄을 갈다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I changed the strings.\n\nchange → changed. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · change the strings — 줄을 갈다"
+          }
+        },
+        {
+          "id": "week-07-apply-2-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "줄을 갈다 — 지난번에는 할 수 없었어요",
+            "explanation": "I couldn't change the strings last time.\n\ncouldn’t는 그때 할 수 없었다는 뜻이에요."
+          }
+        },
+        {
+          "id": "week-07-apply-2-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "줄을 갈다 — 지난주에 해야 했어요",
+            "explanation": "I had to change the strings last week.\n\n의무를 나타내는 have to의 과거가 had to예요."
+          }
+        },
+        {
+          "id": "week-07-core-2-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "줄을 갈다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll change the strings.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · change the strings — 줄을 갈다"
+          }
+        },
+        {
+          "id": "week-07-apply-2-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "줄을 갈다 — 할 계획이 있어요",
+            "explanation": "I'm planning to change the strings.\n\nplanning to로 앞으로 하려는 일을 밝혀요."
+          }
+        },
+        {
+          "id": "week-07-apply-2-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "줄을 갈다 — 시간이 나면 할 거예요",
+            "explanation": "If I have time, I'll change the strings.\n\n미래 조건이어도 if 안은 현재형 have예요."
+          }
+        },
+        {
+          "id": "week-07-fix-2-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I was about change the strings when the phone rang.",
+            "explanation": "I was about to change the strings when the phone rang.\n\n막 하려던 참은 was about to 뒤에 행동을 넣어요."
+          }
+        },
+        {
+          "id": "week-07-fix-2-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. Can you changes the strings?",
+            "explanation": "Can you change the strings?\n\nCan you로 부탁할 때 동사는 기본형으로 둡니다."
+          }
+        },
+        {
+          "id": "week-07-review-2",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 기타를 조율하다 (평소에)\n3일 전 · 배달 — 과거와 현재 비교\n7일 전 · 식당에 전화하다 (다음번에)\n14일 전 · 주인과 이야기하다 (평소에)\n30일 전 · 여섯 시에 일어나다 (어제)",
+            "explanation": "I usually tune the guitar.\n\nDrivers used to call me for directions. Now I add a photo of the gate and they find it quickly.\n\nNext time I'll call the restaurant.\n\nI usually talk to the owner.\n\nYesterday I got up at six.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-07-06",
+          "type": "reflection",
+          "title": "말하기 1 · 처음 듣는 상황",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Describe what you were doing when a device failed. What did you try before someone helped you?",
+            "explanation": "I was taking pictures at a graduation when my camera died. I took the battery out and put it back in. That didn't work, so I borrowed a friend's phone. I got a picture just as my sister walked onstage.\n\n졸업식 촬영 중 배터리를 다시 끼워 봤어요. 실패한 시도도 한 문장으로 남기세요.\n\n예시를 닫고 실제로 겪은 다른 장소나 사람으로 바꿔 다시 말해 보세요."
+          }
+        },
+        {
+          "id": "week-07-surprise-1",
+          "type": "reflection",
+          "title": "돌발 1 · 방금 답에 조건 추가",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Your friend needs the phone back immediately. Ask another guest for help and explain how to send the photo.",
+            "explanation": "Could you take a picture of us by the door? I'll give you my email so you can send it later.\n\n휴대폰을 돌려줘야 해요. 다른 손님에게 부탁하고 전달 방법을 설명하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "thu",
+      "title": "목요일 · 친구에게 기타를 빌리다",
+      "goal": "앞으로 할 일을 순서대로 말하고 계획이 틀어졌을 때의 대안을 제시합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-07-day-3",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 2에서 내일 할 일과 계획이 틀어졌을 때의 대안을 말하세요."
+        },
+        {
+          "id": "week-07-core-3-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "친구에게 기타를 빌리다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually borrow a guitar from a friend.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · borrow a guitar from a friend — 친구에게 기타를 빌리다"
+          }
+        },
+        {
+          "id": "week-07-apply-3-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "친구에게 기타를 빌리다 — 시간이 있을 때 하는 일이에요",
+            "explanation": "When I have time, I borrow a guitar from a friend.\n\nwhen 뒤에 반복되는 조건을 놓아요."
+          }
+        },
+        {
+          "id": "week-07-apply-3-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "친구에게 기타를 빌리다 — 예전에는 하곤 했어요",
+            "explanation": "I used to borrow a guitar from a friend.\n\n지금은 달라진 예전 습관입니다."
+          }
+        },
+        {
+          "id": "week-07-core-3-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "친구에게 기타를 빌리다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I borrowed a guitar from a friend.\n\nborrow → borrowed. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · borrow a guitar from a friend — 친구에게 기타를 빌리다"
+          }
+        },
+        {
+          "id": "week-07-apply-3-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "친구에게 기타를 빌리다 — 지난번에는 할 수 없었어요",
+            "explanation": "I couldn't borrow a guitar from a friend last time.\n\ncouldn’t는 그때 할 수 없었다는 뜻이에요."
+          }
+        },
+        {
+          "id": "week-07-apply-3-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "친구에게 기타를 빌리다 — 지난주에 해야 했어요",
+            "explanation": "I had to borrow a guitar from a friend last week.\n\n의무를 나타내는 have to의 과거가 had to예요."
+          }
+        },
+        {
+          "id": "week-07-core-3-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "친구에게 기타를 빌리다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll borrow a guitar from a friend.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · borrow a guitar from a friend — 친구에게 기타를 빌리다"
+          }
+        },
+        {
+          "id": "week-07-apply-3-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "친구에게 기타를 빌리다 — 할 계획이 있어요",
+            "explanation": "I'm planning to borrow a guitar from a friend.\n\nplanning to로 앞으로 하려는 일을 밝혀요."
+          }
+        },
+        {
+          "id": "week-07-apply-3-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "친구에게 기타를 빌리다 — 시간이 나면 할 거예요",
+            "explanation": "If I have time, I'll borrow a guitar from a friend.\n\n미래 조건이어도 if 안은 현재형 have예요."
+          }
+        },
+        {
+          "id": "week-07-fix-3-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I usually borrows a guitar from a friend.",
+            "explanation": "I usually borrow a guitar from a friend.\n\n주어 I와 현재 습관을 말할 때는 기본형을 씁니다."
+          }
+        },
+        {
+          "id": "week-07-fix-3-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I didn't borrowed a guitar from a friend.",
+            "explanation": "I didn't borrow a guitar from a friend.\n\n과거 표시는 did가 맡아요. 뒤에는 기본형 borrow만 남깁니다."
+          }
+        },
+        {
+          "id": "week-07-review-3",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 줄을 갈다 (평소에)\n3일 전 · 기타를 연습하다 (어제)\n7일 전 · 환불을 요청하다 (다음번에)\n14일 전 · 새로운 것을 먹어 보다 (평소에)\n30일 전 · 아침을 거르다 (어제)",
+            "explanation": "I usually change the strings.\n\nYesterday I practiced the guitar.\n\nNext time I'll ask for a refund.\n\nI usually try something new.\n\nYesterday I skipped breakfast.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-07-future",
+          "type": "reflection",
+          "title": "말하기 2 · 미래 계획",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Imagine you are making arrangements for a music lesson. What will you do beforehand, what will happen on the day and what will you do if something goes wrong?",
+            "explanation": "I'll tune my guitar tonight and play the new song tomorrow. If my teacher is sick, I'll send a recording.\n\n음악 수업에 관해 미리 할 일, 당일, 문제가 생겼을 때의 행동을 구분하세요. 예시에서 시각과 장소를 바꿔 내 계획으로 다시 말하세요."
+          }
+        },
+        {
+          "id": "week-07-surprise-2",
+          "type": "reflection",
+          "title": "돌발 2 · 두 가지 요구",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Your teacher is sick before a performance. Suggest a practice plan and ask for feedback from a distance.",
+            "explanation": "I'll record the difficult part tonight. Could you listen when you feel better and send me a short note?\n\n선생님이 아파요. 연습 방법과 나중에 피드백받을 방법을 말하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fri",
+      "title": "금요일 · 노래를 녹음하다",
+      "goal": "해설을 열기 전에 첫 답을 녹음하고 추가 질문에 바로 답합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-07-day-4",
+          "type": "text",
+          "title": "오늘의 15분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분 중 첫 3분은 기본 문장 세 개, 4분은 응용 여섯 개, 2분은 문법 두 문제, 2분은 간격 복습, 마지막 4분은 오늘의 말하기입니다. 먼저 한국어만 보고 대답하세요. 안 나오면 영어 한 줄을 듣고 가린 뒤 다시 시도합니다.\n\n3분만 있다면 말하기 3을 듣고 첫 답을 녹음한 뒤 빠진 정보 한 가지만 더하세요."
+        },
+        {
+          "id": "week-07-core-4-0",
+          "type": "reflection",
+          "title": "기본 1 · 평소에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "노래를 녹음하다 — 평소에 · 내 행동으로 말해 보세요.",
+            "explanation": "I usually record a song.\n\n평소 습관은 usually 뒤에 행동을 그대로 놓아요.\n\n행동 표현 · record a song — 노래를 녹음하다"
+          }
+        },
+        {
+          "id": "week-07-apply-4-0-0",
+          "type": "reflection",
+          "title": "응용 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "노래를 녹음하다 — 시간이 있을 때 하는 일이에요",
+            "explanation": "When I have time, I record a song.\n\nwhen 뒤에 반복되는 조건을 놓아요."
+          }
+        },
+        {
+          "id": "week-07-apply-4-0-1",
+          "type": "reflection",
+          "title": "응용 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "노래를 녹음하다 — 예전에는 하곤 했어요",
+            "explanation": "I used to record a song.\n\n지금은 달라진 예전 습관입니다."
+          }
+        },
+        {
+          "id": "week-07-core-4-1",
+          "type": "reflection",
+          "title": "기본 2 · 어제",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "노래를 녹음하다 — 어제 · 내 행동으로 말해 보세요.",
+            "explanation": "Yesterday I recorded a song.\n\nrecord → recorded. 어제 끝낸 행동은 첫 동사를 과거로 바꿔요.\n\n행동 표현 · record a song — 노래를 녹음하다"
+          }
+        },
+        {
+          "id": "week-07-apply-4-1-0",
+          "type": "reflection",
+          "title": "응용 3",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "노래를 녹음하다 — 지난번에는 할 수 없었어요",
+            "explanation": "I couldn't record a song last time.\n\ncouldn’t는 그때 할 수 없었다는 뜻이에요."
+          }
+        },
+        {
+          "id": "week-07-apply-4-1-1",
+          "type": "reflection",
+          "title": "응용 4",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "노래를 녹음하다 — 지난주에 해야 했어요",
+            "explanation": "I had to record a song last week.\n\n의무를 나타내는 have to의 과거가 had to예요."
+          }
+        },
+        {
+          "id": "week-07-core-4-2",
+          "type": "reflection",
+          "title": "기본 3 · 다음번에",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "노래를 녹음하다 — 다음번에 · 내 행동으로 말해 보세요.",
+            "explanation": "Next time I'll record a song.\n\nI'll은 I will이에요. will 다음에는 동사 기본형을 씁니다.\n\n행동 표현 · record a song — 노래를 녹음하다"
+          }
+        },
+        {
+          "id": "week-07-apply-4-2-0",
+          "type": "reflection",
+          "title": "응용 5",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "노래를 녹음하다 — 할 계획이 있어요",
+            "explanation": "I'm planning to record a song.\n\nplanning to로 앞으로 하려는 일을 밝혀요."
+          }
+        },
+        {
+          "id": "week-07-apply-4-2-1",
+          "type": "reflection",
+          "title": "응용 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "노래를 녹음하다 — 시간이 나면 할 거예요",
+            "explanation": "If I have time, I'll record a song.\n\n미래 조건이어도 if 안은 현재형 have예요."
+          }
+        },
+        {
+          "id": "week-07-fix-4-0",
+          "type": "reflection",
+          "title": "문법 1 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. I didn't recorded a song.",
+            "explanation": "I didn't record a song.\n\n과거 표시는 did가 맡아요. 뒤에는 기본형 record만 남깁니다."
+          }
+        },
+        {
+          "id": "week-07-fix-4-1",
+          "type": "reflection",
+          "title": "문법 2 · 보기 없이 고치기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "틀린 부분을 고쳐 말하세요. If I will have time, I will record a song.",
+            "explanation": "If I have time, I will record a song.\n\n단순 미래 조건의 if절에는 현재형을 써요. 결과에만 will을 남깁니다."
+          }
+        },
+        {
+          "id": "week-07-review-4",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 친구에게 기타를 빌리다 (평소에)\n3일 전 · 기타를 조율하다 (어제)\n7일 전 · 음식을 가지러 가다 (다음번에)\n14일 전 · 동생에게 빵을 가져다주다 (평소에)\n30일 전 · 친구를 만나다 (어제)",
+            "explanation": "I usually borrow a guitar from a friend.\n\nYesterday I tuned the guitar.\n\nNext time I'll pick up the food.\n\nI usually bring my brother some bread.\n\nYesterday I met a friend.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-07-08",
+          "type": "reflection",
+          "title": "말하기 3 · 금요일 첫 녹음",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "Tell me about a time something interrupted your hobby.",
+            "explanation": "I was practicing the guitar for a friend's wedding when a string broke. The wedding was the next morning, and the music store was closed. I called a neighbor who plays in a band. He lent me his guitar and even helped me tune it. I played the whole song without a problem.\n\n친구 결혼식에서 연주하려고 기타를 연습하다 줄이 끊어졌어요. 결혼식은 다음 날 아침인데 악기점은 닫혔어요. 밴드에서 활동하는 이웃에게 전화했어요. 기타를 빌려 주고 조율까지 도와줬어요. 무사히 한 곡을 다 연주했어요.\n\n질문의 뜻 · 취미 활동 도중 중단된 경험을 들려주세요.\n\n계속되던 배경과 짧은 사건을 when으로 이어요. 다음 날 아침이라는 기한이 급했던 이유를 설명해요.\n\n원본을 다시 듣고 막혔던 한 문장만 바꿔 재녹음하세요."
+          }
+        },
+        {
+          "id": "week-07-10",
+          "type": "reflection",
+          "title": "돌발 3 · 추가 질문",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ],
+          "reflection": {
+            "prompt": "What do you carry with you now when you play?",
+            "explanation": "I keep spare strings in my case. I also learned how to change them myself.\n\n케이스에 여분의 줄을 넣어 둬요. 직접 가는 방법도 배웠어요.\n\n과제 · 지금은 연주하러 갈 때 무엇을 챙기나요? 예문을 닫고 조건 한 가지를 바꿔 다시 답하세요."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sat",
+      "title": "토요일 집중 수업",
+      "goal": "처음 듣는 질문에 답하고 다른 소재로 바꿔 한 번 더 녹음합니다.",
+      "minutes": 120,
+      "blocks": [
+        {
+          "id": "week-07-day-5",
+          "type": "text",
+          "title": "첫 녹음과 재도전",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "30분씩 네 번 나눠 하세요. ① 복습 후 이번 주 다섯 행동으로 새 경험 만들기 ② 새 질문에 답하기 ③ 다시 듣고 빠진 요구와 오류 찾기 ④ 같은 기능을 다른 상황에서 다시 녹음하기. 바쁜 날은 첫 두 단계만 합니다.\n\n평일 결석이 있으면 첫 30분 중 15분을 복귀에 쓰세요. 나머지 15분은 말하기 4의 첫 답을 녹음하고 해설과 대조하세요. 60분만 한다면 마지막 5분은 첫 답을 듣고 한 문장 고치기에 씁니다."
+        },
+        {
+          "id": "week-07-review-5",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 노래를 녹음하다 (평소에)\n3일 전 · 줄을 갈다 (어제)\n7일 전 · 배달 — 계획이 틀어진 사건\n14일 전 · 선물 가게 — 계획이 틀어진 사건\n30일 전 · 등산하러 가다 (어제)",
+            "explanation": "I usually record a song.\n\nYesterday I changed the strings.\n\nI expected my food at seven. The driver went to another building, so we met at the gate and I ate at eight.\n\nI wanted a blue cup. They only had red ones, so I picked a scarf instead. My friend wore it the next day.\n\nYesterday I went hiking.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-07-09",
+          "type": "text",
+          "title": "토요일 점검",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "주제를 처음 접한 사람도 시간 순서를 알 수 있나요? 질문을 다시 듣고 요구를 하나씩 세어 보세요. 첫 시도는 해설을 열기 전에 끝냅니다."
+        },
+        {
+          "id": "week-07-past",
+          "type": "reflection",
+          "title": "말하기 4 · 처음과 나중",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Tell me about a time when your plans for a music lesson changed. What did you originally expect, what actually happened and how did it end?",
+            "explanation": "I wanted to learn a new song. My string broke, so the teacher showed me how to replace it instead.\n\n계획 → 어긋난 지점 → 내가 한 행동 → 결과 순으로 음악 수업 경험으로 바꾸세요. 원래 계획과 마지막 결과가 서로 달라야 합니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "title": "일요일 복습 및 평가",
+      "goal": "두 시기를 비교하고 첫 답에서 놓친 정보를 교정합니다.",
+      "minutes": 120,
+      "blocks": [
+        {
+          "id": "week-07-day-6",
+          "type": "text",
+          "title": "첫 답과 교정 후 답 비교",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "30분씩 네 번 진행하세요. ① 복습과 이번 주 첫 녹음 청취 ② 아래 상황에 답하고 요청을 빠뜨렸는지 확인 ③ 피드백과 교정 ④ 처음 다룬 소재로 옮겨 말하기. 한 시간만 가능하면 ①과 ②에 25분씩 쓰고 마지막 10분에는 첫 답에서 빠진 내용과 잘못 말한 문장을 각각 하나씩 고치세요.\n\n토요일을 쉬었다면 첫 15분은 복귀, 다음 15분은 토요일 말하기 4, 다음 20분은 오늘의 비교와 돌발, 마지막 10분은 반드시 첫 답을 듣고 한 문장 고치기에 쓰세요. 첫 답을 듣지 못했다면 다음 주 월요일 첫 3분에 확인하세요.\n\n교정 시간 마지막 5분에 아래 초안에서 놓친 요구를 찾아 고쳐 보세요. 토요일 몫까지 하는 60분이라면 모의 첫 답 하나를 같은 방식으로 고치세요."
+        },
+        {
+          "id": "week-07-review-6",
+          "type": "reflection",
+          "title": "간격 복습 · 한 문장씩",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 음악 수업 — 계획이 틀어진 사건\n3일 전 · 친구에게 기타를 빌리다 (어제)\n7일 전 · 배달 — 과거와 현재 비교\n14일 전 · 선물 가게 — 과거와 현재 비교\n30일 전 · 집에서 쉬다 (어제)",
+            "explanation": "I wanted to learn a new song. My string broke, so the teacher showed me how to replace it instead.\n\nYesterday I borrowed a guitar from a friend.\n\nDrivers used to call me for directions. Now I add a photo of the gate and they find it quickly.\n\nI used to buy gifts alone. Now I send my sister pictures from the shop so she can help choose.\n\nYesterday I rested at home.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+          }
+        },
+        {
+          "id": "week-07-compare",
+          "type": "reflection",
+          "title": "말하기 5 · 비교와 영향",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "How has your experience with a music lesson changed over time? Compare two periods and explain one effect on someone else.",
+            "explanation": "I used to practice during lessons. Now I prepare at home so the teacher has time to work on my timing.\n\n음악 수업에서 무엇이 달라졌는지 같은 기준으로 비교하세요. 예시와 다른 구체적인 행동을 두 개 넣어 주변 사람에게 미친 영향을 설명하세요."
+          }
+        },
+        {
+          "id": "week-07-surprise-4",
+          "type": "reflection",
+          "title": "돌발 4 · 모임 준비 중 새 조건",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "You are organizing a group discussion about a music lesson. You can only spend half as much. What will you keep and what will you change?",
+            "explanation": "I'll keep the date but look for a free meeting space.\n\n예산이 절반으로 줄었어요 · 유지할 조건과 줄일 비용을 모두 언급했는지 확인하세요."
+          }
+        },
+        {
+          "id": "week-07-repair",
+          "type": "reflection",
+          "title": "첫 답 고쳐 말하기 · 5분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "연습 중 줄이 끊어졌다. 다른 악기가 없었다면?\n\n연습용 초안에 빠진 정보를 찾아 직접 고쳐 보세요. 문법 실수가 섞여 있습니다.\n\nI can't play. I listen to music.",
+            "explanation": "I'd practice the rhythm on the table. Then I'd listen to the song and sing along.\n\n현재 불가에서 가정 대안으로 전환 보완 예시를 닫고 본인에게 맞는 정보 하나를 바꿔 다시 녹음하세요."
+          }
+        },
+        {
+          "id": "week-07-11",
+          "type": "text",
+          "title": "이번 주 녹음 교정",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "휴대폰 녹음에서 처음 한 말을 그대로 적거나 음성을 지원하는 대화에 보내세요. 첫 답과 교정 후 답을 섞지 마세요. 서재는 녹음하거나 점수를 매기지 않습니다.\n\n코치에게 보낼 요청 — 질문과 내 첫 답을 듣고 요구 충족, 시점, 문단 연결, 쉬운 말로 우회, 처음 듣는 사람의 이해도를 각각 확인해 줘. 음성이 없으면 발음과 멈춤은 미평가로 남겨 줘. 가장 큰 문제 두 개만 내 표현을 살려 고쳐 주고, 새 소재로 같은 기능을 묻는 영어 질문 하나를 내고 기다려 줘.\n\n누락이 반복되면 다음 월요일 첫 3분에 같은 기능을 쉬운 문장으로 다시 말하세요. 4·8·13·17·22·26주에는 처음 보는 소재로 과거 사건, 현재 묘사, 미래 계획, 돌발 대처를 확인하세요. 마지막 두 회는 첫 녹음을 외부 청자에게 들려주고 이해가 막힌 지점을 물으세요."
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "title": "결석 복구 학습",
+      "goal": "주말 수업의 첫 15분으로 빠진 시점 표현과 돌발 대응을 연습합니다.",
+      "minutes": 15,
+      "blocks": [
+        {
+          "id": "week-07-day-restart",
+          "type": "text",
+          "title": "15분 복귀 순서",
+          "text": "평일을 하루 이상 쉬었으면 이번 주말 첫 15분으로 대신하세요. ① 3분 동안 아래 세 단서를 보고 말하기 ② 4분 동안 지난 시점과 앞으로의 행동을 구분하기 ③ 5분 동안 아래 추가 조건에 대답하기 ④ 3분 동안 첫 녹음을 듣고 빠진 정보 한 가지를 고쳐 말하기. 추가 분량은 없습니다.\n\n일주일을 통째로 쉬었다면 가장 최근에 빠진 주의 이 부분부터 하세요. 이번 주는 정상 진도로 돌아갑니다. 복귀 연습 한 번으로 지난주를 완주 처리하지 마세요.",
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        },
+        {
+          "id": "week-07-restart-card",
+          "type": "reflection",
+          "title": "복귀 1 · 서로 다른 시점 세 개",
+          "reflection": {
+            "prompt": "기타를 연습하다 — 평소에\n줄을 갈다 — 어제\n노래를 녹음하다 — 다음번에",
+            "explanation": "I usually practice the guitar.\n\nYesterday I changed the strings.\n\nNext time I'll record a song.\n\n서로 독립된 세 문장입니다. 한 사건으로 말할 때는 인물과 장소를 통일하세요."
+          },
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        },
+        {
+          "id": "week-07-restart-condition",
+          "type": "reflection",
+          "title": "복귀 2 · 단서가 바뀌었어요",
+          "reflection": {
+            "prompt": "먼저 떠올릴 상황 · 사진 촬영 중 배터리가 방전됐어요\nYour friend needs the phone back immediately. Ask another guest for help and explain how to send the photo.",
+            "explanation": "Could you take a picture of us by the door? I'll give you my email so you can send it later.\n\n휴대폰을 돌려줘야 해요. 다른 손님에게 부탁하고 전달 방법을 설명하세요. 듣고 요구한 조건을 먼저 세어 보세요.\n\n복귀가 끝나면 이번 주 토요일 또는 일요일의 남은 분량으로 돌아가세요."
+          },
+          "provenance": "supplement",
+          "sourceIds": [
+            "practice"
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "id": "week-07-phrase-1",
+      "word": "I was practicing the guitar.",
+      "reading": "I was practicing the guitar.",
+      "meaning": "기타를 연습하고 있었어요.",
+      "note": "그 순간 진행 중인 일은 was와 practicing을 같이 써요."
+    },
+    {
+      "id": "week-07-phrase-2",
+      "word": "Suddenly, a string broke.",
+      "reading": "Suddenly, a string broke.",
+      "meaning": "갑자기 줄 하나가 끊어졌어요.",
+      "note": "끊어진 순간은 break의 과거형 broke로 짧게 말합니다."
+    },
+    {
+      "id": "week-07-phrase-3",
+      "word": "I had to stop practicing.",
+      "reading": "I had to stop practicing.",
+      "meaning": "연습을 멈춰야 했어요.",
+      "note": "하던 일을 그만두면 stop 뒤에 practicing을 붙여요."
+    }
+  ],
+  "coverage": [
+    {
+      "sourceId": "practice",
+      "status": "covered",
+      "pageIds": [
+        "guide",
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun",
+        "recovery"
+      ],
+      "reason": "영작과 문법, 주제별 말하기, 주말 복습 및 모의 연습"
+    }
+  ]
+}
