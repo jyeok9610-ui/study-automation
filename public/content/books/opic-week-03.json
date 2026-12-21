@@ -1,18 +1,18 @@
 {
   "id": "opic-week-03",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "subject": "english",
   "section": "오픽 첫 달 · 문법과 영작 기초",
   "title": "3권 · 어제 한 일 말하기",
-  "subtitle": "3주차 · 어제의 상태 → 행동 → 다음 일",
+  "subtitle": "3주차 · 현재와 과거, 진행형, 미래 표현 맛보기",
   "level": "기초",
   "minutes": 135,
   "coverColor": "#355b80",
-  "summary": "어제의 상태와 행동을 구별하고 일어난 순서를 말합니다. 평일에는 예문 하나를 쪼개 보고 세 번 직접 만듭니다. 야근한 날은 첫 문제만 하세요.",
+  "summary": "어제의 상태와 행동을 구별하고 일어난 순서를 말합니다. 예문을 쪼개 문법을 익히고, 틀린 문장을 고친 뒤 내 말로 바꿔요. 일요일에는 새 문장 10개로 확인해요.",
   "objectives": [
     "어제의 상태와 행동을 구별하고 일어난 순서를 말합니다.",
     "어제의 일을 묻는 Did you",
-    "어제의 일을 질문하고 세 문장으로 답하기"
+    "새 문장 10개 중 8개를 혼자 만들고 내 이야기로 말하기"
   ],
   "prerequisites": [
     "2권에서 연습한 내용 · 상태와 행동에 맞춰 부정문을 쓰고 짧은 질문에 답합니다."
@@ -38,7 +38,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "어제의 상태와 행동을 구별하고 일어난 순서를 말합니다.\n\n앞 권의 마지막 두 문장이 아직 어렵다면 결석 복구 학습에서 한 번 말해 본 뒤 시작하세요.\n\n평일 15분, 주말은 하루 30분이 기본입니다. 가이드와 복귀는 그 안에 포함됩니다. 오늘 할 수 있는 만큼만 하고 주말에 가장 어려운 한 문장으로 돌아오세요."
+          "text": "어제의 상태와 행동을 구별하고 일어난 순서를 말합니다.\n\n이번 주에는 현재와 과거, 진행형, 미래 표현 맛보기를 배워요. 앞 권의 마지막 녹음에서 막혔다면 그 권의 결석 복구 학습으로 먼저 돌아가세요.\n\n평일은 15분, 야근한 날은 3분, 토요일과 일요일은 각각 30분이에요. 가이드와 복귀 시간도 여기에 포함돼요."
         },
         {
           "id": "week-03-guide-week",
@@ -48,7 +48,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "월요일 · 어제의 상태를 말하는 was\n\n화요일 · 끝난 행동에 붙는 -ed\n\n수요일 · 모양이 달라지는 과거 · went와 ate\n\n목요일 · 어제 안 한 일에는 didn't\n\n금요일 · 어제의 일을 묻는 Did you\n\n토요일 · 사건의 순서 · first, then, finally\n\n일요일 · 어제의 일을 질문하고 세 문장으로 답하기"
+          "text": "월요일 · 어제의 상태를 말하는 was\n\n화요일 · 끝난 행동에 붙는 -ed\n\n수요일 · 모양이 달라지는 과거 · went와 ate\n\n목요일 · 어제 안 한 일에는 didn't\n\n금요일 · 어제의 일을 묻는 Did you\n\n토요일 · 사건의 순서 · first, then, finally\n\n일요일 · 새 문장 10개와 내 이야기"
         },
         {
           "id": "week-03-guide-plan",
@@ -58,7 +58,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "예문을 한 번 듣고 주인공과 동작이 어디 있는지 보세요. 그다음 예문을 가리고 한국어를 영어로 말하거나 직접 써 보세요. 막히면 해설을 열고 닫은 뒤 한 번 더 말해요. 연습 칸은 수업을 나가면 비워지니 남기고 싶은 문장은 메모에 적으세요.\n\n일요일에는 예문을 가린 채 먼저 답해 보세요. 도움이 필요했던 부분만 복습 표시를 하세요. 쉬었던 날이 많으면 복귀 메뉴를 여세요."
+          "text": "월요일부터 토요일까지는 예문을 한 번 듣고, 문법 설명을 읽고, 틀린 문장에 무엇이 빠지거나 더 들어갔는지 짚어 보세요. 예문을 가린 뒤 세 문제를 직접 풀어요. ‘직접 써 보기’에 적거나 소리 내어 말해도 돼요. 해설을 닫고 한 번 더 말하세요. 연습 칸의 글은 페이지를 떠나면 지워져요.\n\n일요일은 처음 보는 조합 10개로 시작해요. 답을 먼저 보지 말고 10개를 모두 시도한 다음 예시와 비교하세요. 8개 이상 혼자 만들었으면 다음 권으로 가세요. 부족하면 틀린 문항 아래에 적힌 요일만 다시 보면 돼요. 점수는 직접 세고, 녹음은 휴대폰 녹음 앱으로 해요."
         }
       ]
     },
@@ -76,7 +76,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "야근한 날은 아래 예문을 한 번 듣고 첫 문제만 풀어 보세요. 영어를 가리고 한 번 더 말하면 3분 연습이 끝나요. 평소에는 설명과 따라 읽기 5분, 영작 세 번 7분, 가리고 다시 말하기 3분으로 나눠요."
+          "text": "5분은 예문과 문법, 5분은 세 문제 영작, 5분은 가리고 말하기예요. 복습이 있으면 마지막 5분에 한 문장부터 해요.\n\n야근한 날은 3분만 써요. 첫 예문을 듣고 ‘첫 시도’ 한 문제만 풀고, 답을 가리고 다시 말하세요."
         },
         {
           "id": "week-03-day-0",
@@ -87,6 +87,26 @@
           ],
           "provenance": "supplement",
           "text": "어제는 피곤했지만 오늘은 괜찮다고 말해 볼게요. 나의 지금 상태에 쓰던 am을 어제는 was로 바꿔요.\n\nI was tired yesterday. I'm fine today.\n\n어제는 피곤했어요. 오늘은 괜찮아요.\n\nyesterday는 어제, today는 오늘, fine은 괜찮은 상태예요. 시간 단어가 있어도 am을 was로 바꿔야 과거가 자연스럽게 들려요."
+        },
+        {
+          "id": "week-03-grammar-0",
+          "type": "text",
+          "title": "어제 일은 왜 동사까지 바꿔야 할까요?",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "언제 일어났는지를 동사 모양으로 보여 주는 게 시제예요. 지금은 I am, 어제는 I was예요. he와 she도 is에서 was로, you, we, they는 are에서 were로 바뀌어요.\n\nYou were busy.는 ‘너는 바빴어’예요. 부정은 was not 또는 were not, 줄이면 wasn't와 weren't예요. 질문은 Was 또는 Were를 주어 앞으로 옮겨요."
+        },
+        {
+          "id": "week-03-repair-0",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I am busy yesterday. → I was busy yesterday.\n\nyesterday만으로 시간은 짐작할 수 있지만, 영어에서는 동사도 과거로 바꿔요. ‘우리는 어제 집에 있었어요’라면 어떤 짝일까요?\n\nWe were at home yesterday."
         },
         {
           "id": "week-03-core-0-0",
@@ -117,7 +137,7 @@
         {
           "id": "week-03-core-0-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
@@ -156,7 +176,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "야근한 날은 아래 예문을 한 번 듣고 첫 문제만 풀어 보세요. 영어를 가리고 한 번 더 말하면 3분 연습이 끝나요. 평소에는 설명과 따라 읽기 5분, 영작 세 번 7분, 가리고 다시 말하기 3분으로 나눠요."
+          "text": "5분은 예문과 문법, 5분은 세 문제 영작, 5분은 가리고 말하기예요. 복습이 있으면 마지막 5분에 한 문장부터 해요.\n\n야근한 날은 3분만 써요. 첫 예문을 듣고 ‘첫 시도’ 한 문제만 풀고, 답을 가리고 다시 말하세요."
         },
         {
           "id": "week-03-day-1",
@@ -167,6 +187,26 @@
           ],
           "provenance": "supplement",
           "text": "어제 일한 이야기를 할 차례예요. work는 ‘일하다’이고 worked는 ‘일했다’예요. 걷다 walk도 walked로 바뀝니다.\n\nI worked late yesterday.\n\n어제 늦게까지 일했어요.\n\nlate는 늦게라는 뜻이에요. 일했다는 뜻은 worked 하나에 이미 담겨 있어요. I was tired.와 I worked.를 나란히 익혀 보세요."
+        },
+        {
+          "id": "week-03-grammar-1",
+          "type": "text",
+          "title": "끝난 행동과 지금 하는 행동 구분하기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "I work.는 ‘평소 일해요’, I worked.는 ‘일했어요’예요. work처럼 끝에 ed를 붙여 과거를 만드는 동사를 규칙동사라고 해요. rest도 rested가 됩니다.\n\n지금 하는 중이면 am, is, are 뒤에 동사에 ing를 붙인 형태를 써요. 이게 현재진행형이에요. I am working now.는 ‘지금 일하는 중이에요’예요. now는 ‘지금’이에요."
+        },
+        {
+          "id": "week-03-repair-1",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I working now. → I am working now.\n\n진행형에는 be동사와 ing가 둘 다 필요해요. ‘나는 지금 집에서 공부하고 있어요’로 바꾸면 study는 studying이 돼요.\n\nI am studying at home now."
         },
         {
           "id": "week-03-core-1-0",
@@ -197,14 +237,14 @@
         {
           "id": "week-03-core-1-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "늦게까지 일했어요. 피곤했어요. 두 문장으로 말하세요.",
-            "explanation": "I worked late. I was tired.\n\nwork는 행동이라 worked, tired는 상태라 was tired예요. 두 동작을 무리해서 한 문장에 넣지 않아도 됩니다."
+            "prompt": "나는 평소 집에서 일해요. 지금은 회사에서 일하는 중이에요. 두 문장을 만들어 보세요. (회사 사무실에서 at the office)",
+            "explanation": "I work at home. I am working at the office now.\n\n평소 행동은 work, 지금 하는 중이면 am working이에요. at the office는 ‘사무실에서’예요. 직장이 사무실이 아니라면 I am working now.로 연습하세요."
           }
         },
         {
@@ -236,7 +276,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "야근한 날은 아래 예문을 한 번 듣고 첫 문제만 풀어 보세요. 영어를 가리고 한 번 더 말하면 3분 연습이 끝나요. 평소에는 설명과 따라 읽기 5분, 영작 세 번 7분, 가리고 다시 말하기 3분으로 나눠요."
+          "text": "5분은 예문과 문법, 5분은 세 문제 영작, 5분은 가리고 말하기예요. 복습이 있으면 마지막 5분에 한 문장부터 해요.\n\n야근한 날은 3분만 써요. 첫 예문을 듣고 ‘첫 시도’ 한 문제만 풀고, 답을 가리고 다시 말하세요."
         },
         {
           "id": "week-03-day-2",
@@ -246,7 +286,27 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "어제 집에 갔고 저녁을 먹었어요. 자주 쓰는 동사 중에는 과거가 되면 모양이 크게 달라지는 말이 있어요. 오늘은 두 쌍만 익혀요.\n\nI went home. I ate dinner.\n\n집에 갔어요. 저녁을 먹었어요.\n\ngo는 가다, went는 갔다예요. eat는 먹다, ate는 먹었다예요. go home과 eat dinner를 각각 한 묶음으로 바꾸세요."
+          "text": "어제 집에 갔고 저녁을 먹었어요. 자주 쓰는 동사 중에는 과거가 되면 모양이 크게 달라지는 말이 있어요. 오늘은 두 쌍부터 익혀요.\n\nI went home. I ate dinner.\n\n집에 갔어요. 저녁을 먹었어요.\n\ngo는 가다, went는 갔다예요. eat는 먹다, ate는 먹었다예요. go home과 eat dinner를 각각 한 묶음으로 바꾸세요."
+        },
+        {
+          "id": "week-03-grammar-2",
+          "type": "text",
+          "title": "과거가 되어도 ed를 붙이지 않는 동사",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "어떤 동사는 과거 모양이 따로 있어요. 이런 동사를 불규칙동사라고 해요. go → went, eat → ate를 한 쌍씩 소리 내세요. 이번 주에는 drink → drank도 함께 써 봐요.\n\n‘집에 있다’는 be at home, ‘집에 가다’는 go home이에요. go home의 home은 ‘집으로’라는 방향을 이미 담아 to 없이 써요. ‘걸어서 집에 가다’도 walk home이에요."
+        },
+        {
+          "id": "week-03-repair-2",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I goed home. → I went home.\n\nwent 자체가 ‘갔다’예요. ‘어제 집에서 차를 마셨어요’에서는 마시다를 과거 모양으로 바꿔요.\n\nI drank tea at home yesterday."
         },
         {
           "id": "week-03-core-2-0",
@@ -277,7 +337,7 @@
         {
           "id": "week-03-core-2-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
@@ -316,7 +376,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "야근한 날은 아래 예문을 한 번 듣고 첫 문제만 풀어 보세요. 영어를 가리고 한 번 더 말하면 3분 연습이 끝나요. 평소에는 설명과 따라 읽기 5분, 영작 세 번 7분, 가리고 다시 말하기 3분으로 나눠요."
+          "text": "5분은 예문과 문법, 5분은 세 문제 영작, 5분은 가리고 말하기예요. 복습이 있으면 마지막 5분에 한 문장부터 해요.\n\n야근한 날은 3분만 써요. 첫 예문을 듣고 ‘첫 시도’ 한 문제만 풀고, 답을 가리고 다시 말하세요."
         },
         {
           "id": "week-03-day-3",
@@ -327,6 +387,26 @@
           ],
           "provenance": "supplement",
           "text": "어제 너무 바빠서 저녁을 안 먹었어요. I ate dinner.를 부정할 때는 과거를 나타내는 역할을 didn't에게 넘겨요.\n\nI didn't eat dinner yesterday.\n\n어제 저녁을 먹지 않았어요.\n\ndidn't는 did not의 줄임말이에요. 뒤에는 eat처럼 사전에서 찾을 수 있는 처음 모양인 기본형을 써요."
+        },
+        {
+          "id": "week-03-grammar-3",
+          "type": "text",
+          "title": "과거 표시는 한 번만 해요",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "현재의 do not이 과거가 되면 did not, 줄이면 didn't예요. I, you, he, they 모두 같은 did를 써요. did가 과거를 맡으면 그 뒤 동사는 원래 모양으로 돌아가요.\n\nI went home. → I didn't go home. ‘갔어요’에서 ‘가지 않았어요’로 바뀌었어요. 상태나 위치에 쓴 was와 were는 뒤에 not만 붙여요."
+        },
+        {
+          "id": "week-03-repair-3",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I didn't was busy. → I wasn't busy.\n\n바빴다는 was busy예요. 다시 행동으로 돌아가서 ‘나는 어제 차를 마시지 않았어요’에서 drank를 원형으로 바꿔 보세요.\n\nI didn't drink tea yesterday."
         },
         {
           "id": "week-03-core-3-0",
@@ -357,7 +437,7 @@
         {
           "id": "week-03-core-3-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
@@ -396,7 +476,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "야근한 날은 아래 예문을 한 번 듣고 첫 문제만 풀어 보세요. 영어를 가리고 한 번 더 말하면 3분 연습이 끝나요. 평소에는 설명과 따라 읽기 5분, 영작 세 번 7분, 가리고 다시 말하기 3분으로 나눠요."
+          "text": "5분은 예문과 문법, 5분은 세 문제 영작, 5분은 가리고 말하기예요. 복습이 있으면 마지막 5분에 한 문장부터 해요.\n\n야근한 날은 3분만 써요. 첫 예문을 듣고 ‘첫 시도’ 한 문제만 풀고, 답을 가리고 다시 말하세요."
         },
         {
           "id": "week-03-day-4",
@@ -407,6 +487,26 @@
           ],
           "provenance": "supplement",
           "text": "친구가 어제 야근했는지 묻고 싶어요. 지금까지 배운 Do you work late?에서 Do를 Did로 바꾸세요.\n\nDid you work late yesterday?\n\n어제 늦게까지 일했어요?\n\n어제 한 행동은 Did you 뒤에 동사 기본형으로 물어요. 대답은 Yes, I did. 또는 No, I didn't.로 시작해도 돼요."
+        },
+        {
+          "id": "week-03-grammar-4",
+          "type": "text",
+          "title": "어제의 상태와 행동을 따로 물어보세요",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "You were busy.를 물으면 Were you busy?가 돼요. You worked.를 물으면 Did you work?예요. Did가 앞에 오면 worked를 work로 바꿔요.\n\n어디에 있었는지 물을 때는 Where(어디)를 앞에 붙여 Where were you?라고 해요. ‘무엇을 했어요?’는 What did you do?예요. did는 과거 질문을 만들고 do는 ‘하다’라는 뜻이에요."
+        },
+        {
+          "id": "week-03-repair-4",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · Did you were at home? → Were you at home?\n\n‘집에 있었어?’는 위치예요. ‘집에 갔어?’는 행동이니 went의 원형을 떠올리세요.\n\nDid you go home?"
         },
         {
           "id": "week-03-core-4-0",
@@ -437,7 +537,7 @@
         {
           "id": "week-03-core-4-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
@@ -476,7 +576,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "10분은 예문을 나눠 읽고 10분은 세 문제를 직접 써 보세요. 마지막 10분에는 예문 속 단어 하나를 내 생활에 맞게 바꾸고 다시 녹음하세요."
+          "text": "10분 동안 예문과 문법을 읽고 틀린 문장을 고쳐요. 10분은 아래 세 문제를 직접 쓰고 해설과 비교해요. 마지막 10분은 복습 한 문장과 내 생활에 맞춘 문장을 휴대폰에 녹음하고 다시 들어요."
         },
         {
           "id": "week-03-day-5",
@@ -487,6 +587,26 @@
           ],
           "provenance": "supplement",
           "text": "어제 뭐 했는지 말할 때 모든 문장을 I로 시작해도 괜찮아요. 듣는 사람이 순서를 놓칠 것 같으면 중간에 then을 한 번 넣어 봐요.\n\nFirst, I went home. Then I ate dinner. Finally, I rested.\n\n먼저 집에 갔어요. 그러고 나서 저녁을 먹었어요. 마지막으로 쉬었어요.\n\nfirst는 먼저, then은 그다음에, finally는 마지막으로예요. 쉬다 rest는 rested가 돼요. 순서를 알려 주는 말이 있어도 행동은 과거로 바꿔요."
+        },
+        {
+          "id": "week-03-grammar-5",
+          "type": "text",
+          "title": "이야기의 순서와 동사의 시간을 구분해요",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "first(먼저), then(그러고 나서), finally(마지막으로)는 순서를 알려 줘요. 이 말들만으로는 어제 일인지 알 수 없으니 각 문장의 동사를 따로 확인하세요.\n\n다음은 ‘어제는 일했어요. 그다음 집에서 쉬었어요’예요. 첫 문장에서 어제라고 했으니 두 번째 문장에는 yesterday를 또 넣지 않아도 돼요. 동사는 둘 다 과거예요.\n\n미리 보기 · ‘내일은 쉴 거예요’는 I will rest tomorrow.예요. 앞으로 할 일을 말할 때는 will 뒤에 동사원형을 놓아요. tomorrow는 내일이에요. 4권 목요일에 다시 연습해요."
+        },
+        {
+          "id": "week-03-repair-5",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I worked yesterday. Then I rest. → I worked yesterday. Then I rested.\n\n그때 뭘 하는 중이었는지도 말할 수 있어요. am working의 am을 was로 바꾸면 ‘일하는 중이었어요’예요. then은 문장 끝에서 ‘그때’라는 뜻도 돼요.\n\nI was working then."
         },
         {
           "id": "week-03-core-5-0",
@@ -517,14 +637,14 @@
         {
           "id": "week-03-core-5-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "어제 회사에 있었어요. 늦게까지 일했어요. 그러고 나서 집에 갔어요.",
-            "explanation": "I was at work yesterday. I worked late. Then I went home.\n\n장소는 was at work, 행동은 worked와 went예요. 내 어제 일로 바꾸고 싶은 문장 하나를 골라 보세요."
+            "prompt": "어제는 늦게까지 일했어요. 내일은 집에서 쉴 거예요. 어제와 내일을 두 문장으로 나눠 보세요.",
+            "explanation": "I worked late yesterday. I will rest at home tomorrow.\n\n어제는 worked, 내일은 will rest로 구별해요. I will을 줄이면 I'll이에요."
           }
         },
         {
@@ -544,24 +664,187 @@
     },
     {
       "id": "sun",
-      "title": "일요일 · 어제의 일을 질문하고 세 문장으로 답하기",
-      "goal": "어제의 상태와 행동을 구별하고 일어난 순서를 말합니다.",
+      "title": "일요일 · 새 문장 10개와 내 이야기",
+      "goal": "해설 없이 영작한 문장을 점검하고 내 말로 녹음하기",
       "minutes": 30,
       "blocks": [
         {
           "id": "week-03-guide-6",
           "type": "text",
-          "title": "오늘의 30분",
+          "title": "오늘의 30분 · 해설은 열 문장 뒤에",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
-          "text": "첫 10분은 해설을 닫고 세 문제에 답하세요. 다음 10분에는 내 답과 예시를 비교합니다. 마지막 10분은 틀린 부분만 고쳐 다시 녹음하세요."
+          "text": "처음 15분은 각 문항의 한국어를 영어로 바꿔요. 괄호 안 단어는 써도 돼요. 직접 써 보거나 휴대폰에 1번부터 차례로 녹음하세요. 막히면 번호를 적고 넘어가세요.\n\n다음 10분은 ‘예시와 해설 보기’를 열어 직접 채점해요. 첫 시도에 뜻과 핵심 문법을 모두 살렸다면 1점이에요. 자연스러운 다른 표현이나 줄임말도 맞아요. 답을 본 뒤 만든 문장은 0점으로 두고 다시 말하세요. 마지막 5분은 내 이야기로 녹음해요."
+        },
+        {
+          "id": "week-03-test-1",
+          "type": "reflection",
+          "title": "영작 1 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그녀는 어제 학교에 있었어요.",
+            "explanation": "She was at school yesterday.\n\nshe is가 과거에는 she was가 돼요.\n\n막혔다면 3권 월요일의 ‘어제 일은 왜 동사까지 바꿔야 할까요?’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-03-test-2",
+          "type": "reflection",
+          "title": "영작 2 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "내 친구들은 어제 바쁘지 않았어요.",
+            "explanation": "My friends weren't busy yesterday.\n\n여러 명이라 were를 쓰고 not을 붙여요. were not도 맞아요.\n\n막혔다면 3권 월요일의 ‘어제 일은 왜 동사까지 바꿔야 할까요?’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-03-test-3",
+          "type": "reflection",
+          "title": "영작 3 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 어제 회사에서 공부했어요. (공부했다 studied)",
+            "explanation": "I studied at work yesterday.\n\nstudied에 과거가 들어 있어요. was를 더하지 않아요.\n\n막혔다면 3권 화요일의 ‘끝난 행동과 지금 하는 행동 구분하기’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-03-test-4",
+          "type": "reflection",
+          "title": "영작 4 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그녀는 지금 집에서 일하고 있어요.",
+            "explanation": "She's working at home now.\n\n바로 지금 하는 중이라 she is와 working이 한 쌍이에요. 지금이라는 뜻이 분명하면 now는 생략해도 돼요.\n\n막혔다면 3권 화요일의 ‘끝난 행동과 지금 하는 행동 구분하기’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-03-test-5",
+          "type": "reflection",
+          "title": "영작 5 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 어제 학교에서 점심을 먹었어요.",
+            "explanation": "I ate lunch at school yesterday.\n\neat의 과거는 ate예요. I had lunch를 써도 돼요.\n\n막혔다면 3권 수요일의 ‘과거가 되어도 ed를 붙이지 않는 동사’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-03-test-6",
+          "type": "reflection",
+          "title": "영작 6 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 어제 회사에서 커피를 마시지 않았어요.",
+            "explanation": "I didn't drink coffee at work yesterday.\n\ndidn't가 과거 표시를 맡아서 drank를 drink로 돌려요.\n\n막혔다면 3권 목요일의 ‘과거 표시는 한 번만 해요’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-03-test-7",
+          "type": "reflection",
+          "title": "영작 7 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그는 어제 집에서 쉬지 않았어요.",
+            "explanation": "He didn't rest at home yesterday.\n\nhe도 과거에는 didn't를 써요. rest는 원형 그대로예요.\n\n막혔다면 3권 목요일의 ‘과거 표시는 한 번만 해요’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-03-test-8",
+          "type": "reflection",
+          "title": "영작 8 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "너희는 어제 학교에 있었니?",
+            "explanation": "Were you at school yesterday?\n\n위치를 말하는 You were에서 were를 앞으로 보내요.\n\n막혔다면 3권 금요일의 ‘어제의 상태와 행동을 따로 물어보세요’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-03-test-9",
+          "type": "reflection",
+          "title": "영작 9 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그녀는 어제 걸어서 집에 갔나요?",
+            "explanation": "Did she walk home yesterday?\n\nDid로 과거를 물었으니 walk를 써요. home은 여기서 ‘집으로’예요.\n\n막혔다면 3권 금요일의 ‘어제의 상태와 행동을 따로 물어보세요’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-03-test-10",
+          "type": "reflection",
+          "title": "영작 10 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그러고 나서 나는 집에서 차를 마셨어요.",
+            "explanation": "Then I drank tea at home.\n\n순서를 표시한 다음 drink를 과거로 바꿔요. After that으로 시작해도 돼요.\n\n막혔다면 3권 토요일의 ‘이야기의 순서와 동사의 시간을 구분해요’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-03-core-6-2",
+          "type": "reflection",
+          "title": "마지막 5분 · 내 목소리로 확인하기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "어제 있었던 곳, 한 일, 그다음 일을 세 문장으로 녹음하세요.",
+            "explanation": "I was at home. I ate dinner. Then I rested.\n\n세 문장 모두 동사에 과거가 드러나나요? 내 생활과 다르면 장소나 행동을 바꿔도 좋아요. 한 군데만 고쳐 다시 녹음해 보세요."
+          }
+        },
+        {
+          "id": "week-03-exit",
+          "type": "text",
+          "title": "직접 센 점수로 다음 공부 정하기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "8~10점이면 틀린 문장을 한 번씩 고치고 4권으로 가세요. 6~7점이면 내일 15분 동안 틀린 유형 두 가지를 복습하세요. 0~5점이면 결석 복구 학습부터 하고 가장 많이 틀린 요일을 다시 공부하세요.\n\n8점 미만이면 하루 뒤에 틀린 문장만 다시 말해요. 사람·장소·시간 중 하나를 바꿔서 스스로 만들면 그 번호에 1점을 더해요. 합계 8점이 되면 다음 권으로 가세요. 이 기준은 복습을 위한 것이고 오픽 등급을 예측하지 않아요."
+        },
+        {
+          "id": "week-03-day-6",
+          "type": "text",
+          "title": "선택 복습 · 막힌 날에만 보는 예문",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "한 문장으로 답하고 멈추게 된다면 ‘어디였지? 무엇을 했지? 그다음은?’을 떠올려 보세요. 질문이 기억나지 않으면 한 번 더 들으세요.\n\nWhat did you do yesterday?\n\n어제 뭘 했어요?\n\nwhat은 ‘무엇을’이고 did you do는 ‘했어요?’예요. 맨 뒤의 do가 행동을 묻습니다. 대답할 때는 실제 행동을 과거로 말하세요."
         },
         {
           "id": "week-03-core-6-0",
           "type": "reflection",
-          "title": "첫 시도",
+          "title": "선택 연습 1",
           "sourceIds": [
             "practice"
           ],
@@ -574,7 +857,7 @@
         {
           "id": "week-03-core-6-1",
           "type": "reflection",
-          "title": "한 번 더",
+          "title": "선택 연습 2",
           "sourceIds": [
             "practice"
           ],
@@ -585,32 +868,9 @@
           }
         },
         {
-          "id": "week-03-core-6-2",
-          "type": "reflection",
-          "title": "직접 말하기",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "reflection": {
-            "prompt": "어제 있었던 곳, 한 일, 다음 일을 세 문장으로 녹음하세요.",
-            "explanation": "I was at home. I ate dinner. Then I rested.\n\n세 문장을 그대로 외우기보다 장소와 행동을 하나씩 바꾸세요. 시점이 흔들리면 월요일 was와 수요일 went, ate만 다시 보세요."
-          }
-        },
-        {
-          "id": "week-03-day-6",
-          "type": "text",
-          "title": "어제의 일을 질문하고 세 문장으로 답하기",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "text": "한 문장으로 답하고 멈추게 된다면 ‘어디였지? 무엇을 했지? 그다음은?’을 떠올려 보세요. 질문이 기억나지 않으면 한 번 더 들으세요.\n\nWhat did you do yesterday?\n\n어제 뭘 했어요?\n\nwhat은 ‘무엇을’이고 did you do는 ‘했어요?’예요. 맨 뒤의 do가 행동을 묻습니다. 대답할 때는 실제 행동을 과거로 말하세요."
-        },
-        {
           "id": "week-03-review-6",
           "type": "reflection",
-          "title": "기억 확인 · 먼저 두 문장만",
+          "title": "선택 복습 · 전에 배운 문장",
           "sourceIds": [
             "practice"
           ],
@@ -619,16 +879,6 @@
             "prompt": "1일 전 · 집에 갔어요. 그다음에 쉬었어요.\n3일 전 · 어제는 일하지 않았어요.\n7일 전 · 네 친구는 회사에 있나요?\n14일 전 · 바빠요. 집에서 일해요.",
             "explanation": "I went home. Then I rested.\n\nI didn't work yesterday.\n\nIs your friend at work?\n\nI'm busy. I work at home.\n\n위에서부터 같은 순서예요. 두 문장을 말해 보고 시간이 남으면 나머지도 해 보세요. 잊은 문장은 해설을 닫고 한 번만 다시 말하세요."
           }
-        },
-        {
-          "id": "week-03-exit",
-          "type": "text",
-          "title": "다음 주로 넘어가는 기준",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "text": "어제의 상태와 행동을 구별하고 일어난 순서를 말합니다. 세 문제 중 두 개 이상 혼자 풀고 마지막 답에서 틀린 부분을 스스로 고쳤다면 다음 권으로 가세요. 막힌다면 복귀의 세 문제만 하루 뒤에 다시 시도하세요. 이 기준은 학습 속도를 조절하기 위한 것입니다."
         }
       ]
     },

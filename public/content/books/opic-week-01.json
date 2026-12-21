@@ -1,18 +1,18 @@
 {
   "id": "opic-week-01",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "subject": "english",
   "section": "오픽 첫 달 · 문법과 영작 기초",
   "title": "1권 · I am과 I work로 첫 문장 만들기",
-  "subtitle": "1주차 · 나 → 상태 또는 행동 → 장소와 시간",
+  "subtitle": "1주차 · 주어와 동사, 형용사와 명사, 목적어와 부사",
   "level": "기초",
   "minutes": 135,
   "coverColor": "#355b80",
-  "summary": "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다. 평일에는 예문 하나를 쪼개 보고 세 번 직접 만듭니다. 야근한 날은 첫 문제만 하세요.",
+  "summary": "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다. 예문을 쪼개 문법을 익히고, 틀린 문장을 고친 뒤 내 말로 바꿔요. 일요일에는 새 문장 10개로 확인해요.",
   "objectives": [
     "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다.",
     "퇴근 후에 하는 일을 말하기",
-    "첫 주 확인 · 두 문장을 혼자 만들기"
+    "새 문장 10개 중 8개를 혼자 만들고 내 이야기로 말하기"
   ],
   "prerequisites": [],
   "sources": [
@@ -36,7 +36,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다.\n\n첫날에는 영어로 긴 답을 준비할 필요가 없어요. 월요일 수업에서 “나는 피곤해요” 한 문장을 함께 만듭니다. 이전에 공부한 적이 있어도 어렵다면 여기서 시작하세요.\n\n평일 15분, 주말은 하루 30분이 기본입니다. 가이드와 복귀는 그 안에 포함됩니다. 오늘 할 수 있는 만큼만 하고 주말에 가장 어려운 한 문장으로 돌아오세요."
+          "text": "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다.\n\n첫날에는 “나는 피곤해요” 한 문장부터 시작해요. 용어를 다 외울 필요는 없어요. 예문에서 누가 주인공인지, 동사가 어디에 있는지 손가락으로 짚어 보세요.\n\n평일은 15분, 야근한 날은 3분, 토요일과 일요일은 각각 30분이에요. 가이드와 복귀 시간도 여기에 포함돼요."
         },
         {
           "id": "week-01-guide-week",
@@ -46,7 +46,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "월요일 · ‘나’와 ‘피곤해요’ 사이에 am 넣기\n\n화요일 · 지금 어디에 있는지 말하기\n\n수요일 · 행동을 말할 때는 I work\n\n목요일 · 무엇을 먹고 마시는지 붙이기\n\n금요일 · 퇴근 후에 하는 일을 말하기\n\n토요일 · 상태와 행동을 골라 두 문장 쓰기\n\n일요일 · 첫 주 확인 · 두 문장을 혼자 만들기"
+          "text": "월요일 · ‘나’와 ‘피곤해요’ 사이에 am 넣기\n\n화요일 · 지금 어디에 있는지 말하기\n\n수요일 · 행동을 말할 때는 I work\n\n목요일 · 무엇을 먹고 마시는지 붙이기\n\n금요일 · 퇴근 후에 하는 일을 말하기\n\n토요일 · 상태와 행동을 골라 두 문장 쓰기\n\n일요일 · 새 문장 10개와 내 이야기"
         },
         {
           "id": "week-01-guide-plan",
@@ -56,7 +56,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "예문을 한 번 듣고 주인공과 동작이 어디 있는지 보세요. 그다음 예문을 가리고 한국어를 영어로 말하거나 직접 써 보세요. 막히면 해설을 열고 닫은 뒤 한 번 더 말해요. 연습 칸은 수업을 나가면 비워지니 남기고 싶은 문장은 메모에 적으세요.\n\n일요일에는 예문을 가린 채 먼저 답해 보세요. 도움이 필요했던 부분만 복습 표시를 하세요. 쉬었던 날이 많으면 복귀 메뉴를 여세요."
+          "text": "월요일부터 토요일까지는 예문을 한 번 듣고, 문법 설명을 읽고, 틀린 문장에 무엇이 빠지거나 더 들어갔는지 짚어 보세요. 예문을 가린 뒤 세 문제를 직접 풀어요. ‘직접 써 보기’에 적거나 소리 내어 말해도 돼요. 해설을 닫고 한 번 더 말하세요. 연습 칸의 글은 페이지를 떠나면 지워져요.\n\n일요일은 처음 보는 조합 10개로 시작해요. 답을 먼저 보지 말고 10개를 모두 시도한 다음 예시와 비교하세요. 8개 이상 혼자 만들었으면 다음 권으로 가세요. 부족하면 틀린 문항 아래에 적힌 요일만 다시 보면 돼요. 점수는 직접 세고, 녹음은 휴대폰 녹음 앱으로 해요."
         }
       ]
     },
@@ -74,7 +74,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "야근한 날은 아래 예문을 한 번 듣고 첫 문제만 풀어 보세요. 영어를 가리고 한 번 더 말하면 3분 연습이 끝나요. 평소에는 설명과 따라 읽기 5분, 영작 세 번 7분, 가리고 다시 말하기 3분으로 나눠요."
+          "text": "5분은 예문과 문법, 5분은 세 문제 영작, 5분은 가리고 말하기예요. 복습이 있으면 마지막 5분에 한 문장부터 해요.\n\n야근한 날은 3분만 써요. 첫 예문을 듣고 ‘첫 시도’ 한 문제만 풀고, 답을 가리고 다시 말하세요."
         },
         {
           "id": "week-01-day-0",
@@ -84,7 +84,27 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "긴 하루를 보내고 집에 왔어요. 한국어로는 “피곤해요” 한마디면 되죠. 영어로는 먼저 누구 이야기인지 I(나)를 놓아요. tired는 ‘피곤한’이라는 상태예요. 두 조각을 am으로 이으면 ‘나는 피곤해요’가 돼요.\n\nI am tired.\n\n나는 피곤해요.\n\nI는 말의 주인공이에요. 문법책에서는 주어라고 불러요. am은 나와 내 상태를 이어 주는 말이에요. I am을 붙여서 말하면 I'm이에요. 처음에는 둘 중 편한 쪽만 쓰세요."
+          "text": "긴 하루를 보내고 집에 왔어요. 친구가 오늘 어땠냐고 물어요. 먼저 한 번 듣고 그대로 따라 말해 보세요.\n\nI am tired.\n\n나는 피곤해요.\n\n주어는 누구 이야기인지 알려 주는 말이에요. 이 문장의 주어 I는 ‘나’, tired는 ‘피곤한’이에요. I am을 붙여 말하면 I’m이 돼요. 아래 문장도 ‘나는 피곤해요’라는 뜻이에요.\n\nI’m tired."
+        },
+        {
+          "id": "week-01-grammar-0",
+          "type": "text",
+          "title": "왜 I와 tired 사이에 am을 넣을까요?",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "한국어의 ‘피곤해요’는 그 자체로 말이 끝나요. 영어의 tired는 ‘피곤한’처럼 성질이나 상태를 나타내는 형용사예요. 오늘 만드는 기본 문장에는 누가 어떤지 말해 줄 동사가 필요해요. 여기서는 am이 그 동사예요.\n\nI / am / tired를 ‘누가 / 이어 주는 동사 / 어떤 상태’로 읽어요. I는 주어, am은 be동사, tired는 주어의 상태를 채워 주는 말이에요. 마지막 역할을 보어라고 불러요."
+        },
+        {
+          "id": "week-01-repair-0",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I tired. → I am tired.\n\n동사 자리가 비었어요. ‘나는 행복해요’도 happy(행복한) 앞에 am을 넣어 볼까요?\n\nI am happy."
         },
         {
           "id": "week-01-core-0-0",
@@ -115,14 +135,14 @@
         {
           "id": "week-01-core-0-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
           "reflection": {
             "prompt": "나는 배고파요. 단어가 필요하면 hungry(배고픈)만 보세요.",
-            "explanation": "I'm hungry.\n\nI am hungry.도 같은 말이에요. 주인공 I와 상태 hungry 사이에 am이 들리면 성공이에요."
+            "explanation": "I am tired.\n\ntired는 ‘피곤한’이라는 뜻의 형용사예요. 주어 I 뒤에 동사가 필요하니까 am을 넣어요. 말할 때는 I’m tired.로 줄여도 돼요."
           }
         }
       ]
@@ -141,7 +161,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "야근한 날은 아래 예문을 한 번 듣고 첫 문제만 풀어 보세요. 영어를 가리고 한 번 더 말하면 3분 연습이 끝나요. 평소에는 설명과 따라 읽기 5분, 영작 세 번 7분, 가리고 다시 말하기 3분으로 나눠요."
+          "text": "5분은 예문과 문법, 5분은 세 문제 영작, 5분은 가리고 말하기예요. 복습이 있으면 마지막 5분에 한 문장부터 해요.\n\n야근한 날은 3분만 써요. 첫 예문을 듣고 ‘첫 시도’ 한 문제만 풀고, 답을 가리고 다시 말하세요."
         },
         {
           "id": "week-01-day-1",
@@ -152,6 +172,26 @@
           ],
           "provenance": "supplement",
           "text": "친구가 퇴근했냐고 물어왔어요. 어제는 I am 뒤에 기분을 넣었죠. 오늘은 그 자리에 장소를 넣어요. 집에는 at home, 회사에는 at work라고 말해요.\n\nI am at home.\n\n나는 집에 있어요.\n\nI am은 그대로 두고 뒤에 ‘어디에’를 붙였어요. at home은 두 단어를 함께 기억하세요. home 앞에 the를 넣지 않아요."
+        },
+        {
+          "id": "week-01-grammar-1",
+          "type": "text",
+          "title": "‘집’과 ‘집에’는 어떻게 다를까요?",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "사람·장소·물건 등의 이름을 명사라고 해요. home은 여기서 ‘집’이에요. at처럼 명사 앞에 붙어 장소나 시간 등의 관계를 보여 주는 말을 전치사라고 해요.\n\nI / am / at home은 ‘나는 / 있어요 / 집에’예요. 어제의 tired 자리에 ‘어디에 있는지’를 넣었어요. at home과 at work는 덩어리로 익히세요."
+        },
+        {
+          "id": "week-01-repair-1",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I at work. → I am at work.\n\nat work는 ‘회사에’라는 장소예요. 장소만으로는 동사 자리가 채워지지 않아요. ‘나는 아직 집에 있어요’에서 still(아직)은 am 뒤에 놓아요.\n\nI am still at home."
         },
         {
           "id": "week-01-core-1-0",
@@ -175,14 +215,14 @@
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "‘회사에’는 at work예요. 아직 회사에 있다고 짧게 말해 보세요.",
+            "prompt": "‘회사에’는 at work, ‘아직’은 still이에요. 아직 회사에 있다고 짧게 말해 보세요.",
             "explanation": "I'm still at work.\n\n기본 문장은 I'm at work.예요. ‘아직’을 꼭 넣으려면 am 뒤에 still을 붙여요."
           }
         },
         {
           "id": "week-01-core-1-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
@@ -221,7 +261,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "야근한 날은 아래 예문을 한 번 듣고 첫 문제만 풀어 보세요. 영어를 가리고 한 번 더 말하면 3분 연습이 끝나요. 평소에는 설명과 따라 읽기 5분, 영작 세 번 7분, 가리고 다시 말하기 3분으로 나눠요."
+          "text": "5분은 예문과 문법, 5분은 세 문제 영작, 5분은 가리고 말하기예요. 복습이 있으면 마지막 5분에 한 문장부터 해요.\n\n야근한 날은 3분만 써요. 첫 예문을 듣고 ‘첫 시도’ 한 문제만 풀고, 답을 가리고 다시 말하세요."
         },
         {
           "id": "week-01-day-2",
@@ -232,6 +272,26 @@
           ],
           "provenance": "supplement",
           "text": "“회사에 있어요”와 “일해요”는 비슷하게 들리지만 말하는 내용이 달라요. 일한다는 행동을 말할 때는 work 자체가 ‘일하다’ 역할을 해요. 이렇게 행동이나 상태를 나타내는 말을 동사라고 해요.\n\nI work.\n\n나는 일해요.\n\nI am at work.는 ‘회사에 있어요’, I work.는 ‘일해요’예요. I work는 평소 하는 일에도 써요. 지금은 I 다음에 행동 한 단어를 놓는 것부터 해 봐요."
+        },
+        {
+          "id": "week-01-grammar-2",
+          "type": "text",
+          "title": "왜 work 앞에는 am이 없을까요?",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "work는 여기서 ‘일하다’라는 일반동사예요. 동사는 문장에서 행동이나 상태를 나타내요. I work는 이미 ‘누가 + 무엇을 한다’가 갖춰졌어요. tired처럼 상태를 나타내는 형용사와 비교해 보세요.\n\nI am tired.에서 동사는 am, I work.에서 동사는 work예요. ‘일해요’와 ‘회사에 있어요’를 구별하려면 장소를 말하는지, 하는 일을 말하는지 먼저 생각하세요."
+        },
+        {
+          "id": "week-01-repair-2",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I am work. → I work.\n\n‘일한다’에는 work 하나면 돼요. study도 ‘공부하다’라는 동사예요. 집에서 공부한다면 어떤 순서일까요?\n\nI study at home."
         },
         {
           "id": "week-01-core-2-0",
@@ -262,7 +322,7 @@
         {
           "id": "week-01-core-2-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
@@ -301,7 +361,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "야근한 날은 아래 예문을 한 번 듣고 첫 문제만 풀어 보세요. 영어를 가리고 한 번 더 말하면 3분 연습이 끝나요. 평소에는 설명과 따라 읽기 5분, 영작 세 번 7분, 가리고 다시 말하기 3분으로 나눠요."
+          "text": "5분은 예문과 문법, 5분은 세 문제 영작, 5분은 가리고 말하기예요. 복습이 있으면 마지막 5분에 한 문장부터 해요.\n\n야근한 날은 3분만 써요. 첫 예문을 듣고 ‘첫 시도’ 한 문제만 풀고, 답을 가리고 다시 말하세요."
         },
         {
           "id": "week-01-day-3",
@@ -312,6 +372,26 @@
           ],
           "provenance": "supplement",
           "text": "퇴근한 뒤 물을 마시는 장면을 떠올려 보세요. 한국어로는 ‘나는 물을 마셔요’지만 영어는 ‘나는 → 마셔요 → 물을’ 순서예요.\n\nI drink water.\n\n나는 물을 마셔요.\n\ndrink는 마시다, water는 물이에요. 무엇을 마시는지 알려 주는 water를 목적어라고 부릅니다. ‘무엇을?’에 해당하는 말을 행동 뒤에 두세요."
+        },
+        {
+          "id": "week-01-grammar-3",
+          "type": "text",
+          "title": "한국어의 ‘물을’은 어디에 넣을까요?",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "‘나는 물을 마셔요’에서 ‘무엇을 마셔요?’의 답이 물이에요. 이렇게 동작이 향하는 대상을 목적어라고 해요. water는 단어의 종류로는 명사, 이 문장에서 맡은 역할은 목적어예요.\n\n한국어는 ‘나는 / 물을 / 마셔요’, 영어는 ‘나는 / 마셔요 / 물을’ 순서예요. I drink water.에서 drink 다음에 마시는 것을 놓으세요. I rest.처럼 대상 없이 끝나는 동사도 있어요."
+        },
+        {
+          "id": "week-01-repair-3",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I water drink. → I drink water.\n\n‘무엇을’보다 동사를 먼저 말해요. 차는 tea예요. ‘나는 집에서 차를 마셔요’라면 장소는 맨 뒤에 붙여 보세요.\n\nI drink tea at home."
         },
         {
           "id": "week-01-core-3-0",
@@ -342,7 +422,7 @@
         {
           "id": "week-01-core-3-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
@@ -381,7 +461,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "야근한 날은 아래 예문을 한 번 듣고 첫 문제만 풀어 보세요. 영어를 가리고 한 번 더 말하면 3분 연습이 끝나요. 평소에는 설명과 따라 읽기 5분, 영작 세 번 7분, 가리고 다시 말하기 3분으로 나눠요."
+          "text": "5분은 예문과 문법, 5분은 세 문제 영작, 5분은 가리고 말하기예요. 복습이 있으면 마지막 5분에 한 문장부터 해요.\n\n야근한 날은 3분만 써요. 첫 예문을 듣고 ‘첫 시도’ 한 문제만 풀고, 답을 가리고 다시 말하세요."
         },
         {
           "id": "week-01-day-4",
@@ -392,6 +472,26 @@
           ],
           "provenance": "supplement",
           "text": "이제 행동을 먼저 말하고 ‘언제’를 붙여 봐요. after work 두 단어가 합쳐지면 ‘퇴근 후에’라는 뜻이에요.\n\nI rest after work.\n\n나는 퇴근 후에 쉬어요.\n\nI rest만으로도 말이 됩니다. 듣는 사람이 언제 쉬는지 궁금해할 때 after work를 붙여 주세요. at work는 ‘회사에서’, after work는 ‘퇴근 후에’예요."
+        },
+        {
+          "id": "week-01-grammar-4",
+          "type": "text",
+          "title": "언제, 어디에서, 어떻게를 붙이는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "I rest.만으로도 뜻이 통해요. 여기에 ‘언제’를 더한 after work는 ‘퇴근 후에’예요. ‘어디에서’도 붙인다면 오늘은 장소를 먼저, 시간을 나중에 두는 순서로 연습하세요.\n\n동작을 더 자세히 설명하는 단어를 부사라고 해요. slowly는 ‘천천히’예요. after work처럼 여러 단어가 함께 ‘언제’를 설명할 수도 있어요."
+        },
+        {
+          "id": "week-01-repair-4",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I rest work. → I rest after work.\n\nwork만으로는 ‘일이 끝난 뒤’라는 관계가 드러나지 않아요. 이번엔 ‘나는 집에서 물을 천천히 마셔요’라고 해 보세요. 물 뒤에 slowly를 붙여요.\n\nI drink water slowly at home."
         },
         {
           "id": "week-01-core-4-0",
@@ -422,7 +522,7 @@
         {
           "id": "week-01-core-4-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
@@ -461,7 +561,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "10분은 예문을 나눠 읽고 10분은 세 문제를 직접 써 보세요. 마지막 10분에는 예문 속 단어 하나를 내 생활에 맞게 바꾸고 다시 녹음하세요."
+          "text": "10분 동안 예문과 문법을 읽고 틀린 문장을 고쳐요. 10분은 아래 세 문제를 직접 쓰고 해설과 비교해요. 마지막 10분은 복습 한 문장과 내 생활에 맞춘 문장을 휴대폰에 녹음하고 다시 들어요."
         },
         {
           "id": "week-01-day-5",
@@ -472,6 +572,26 @@
           ],
           "provenance": "supplement",
           "text": "퇴근하고 친구에게 내 상황을 문자로 보낸다고 생각하세요. 먼저 지금 어떤 상태인지 말하고, 평소 퇴근하면 무엇을 하는지 말해 봐요.\n\nI'm tired. I rest at home after work.\n\n피곤해요. 퇴근 후엔 집에서 쉬어요.\n\nI am tired.에는 상태를 이어 주는 am이 있어요. I rest.에는 행동인 rest가 바로 나와요. 문장을 다시 시작할 때 I를 한 번 더 말해도 좋아요."
+        },
+        {
+          "id": "week-01-grammar-5",
+          "type": "text",
+          "title": "단어의 종류와 문장 속 역할 구별하기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "품사는 단어의 종류예요. tired는 형용사, drink는 ‘마시다’로 쓰일 때 동사, coffee는 명사, slowly는 부사예요. 주어와 목적어는 그 단어가 문장에서 맡은 역할이에요.\n\nCoffee is hot.은 ‘커피가 뜨거워요’예요. 커피가 주인공이니 주어예요. is는 여기서 am처럼 상태를 이어 줘요. I drink coffee.에서는 마시는 대상이니 coffee는 목적어예요."
+        },
+        {
+          "id": "week-01-repair-5",
+          "type": "text",
+          "title": "자주 하는 실수와 고치는 법",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "고치기 · I am drink coffee. → I drink coffee.\n\n‘마신다’를 맡은 동사가 이미 있어요. 오늘 기분과 평소 행동을 나눠서 ‘나는 행복해요. 퇴근 후에 공부해요’라고 말해 보세요.\n\nI am happy. I study after work."
         },
         {
           "id": "week-01-core-5-0",
@@ -502,7 +622,7 @@
         {
           "id": "week-01-core-5-2",
           "type": "reflection",
-          "title": "직접 말하기",
+          "title": "직접 영작하고 말하기",
           "sourceIds": [
             "practice"
           ],
@@ -529,24 +649,187 @@
     },
     {
       "id": "sun",
-      "title": "일요일 · 첫 주 확인 · 두 문장을 혼자 만들기",
-      "goal": "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다.",
+      "title": "일요일 · 새 문장 10개와 내 이야기",
+      "goal": "해설 없이 영작한 문장을 점검하고 내 말로 녹음하기",
       "minutes": 30,
       "blocks": [
         {
           "id": "week-01-guide-6",
           "type": "text",
-          "title": "오늘의 30분",
+          "title": "오늘의 30분 · 해설은 열 문장 뒤에",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
-          "text": "첫 10분은 해설을 닫고 세 문제에 답하세요. 다음 10분에는 내 답과 예시를 비교합니다. 마지막 10분은 틀린 부분만 고쳐 다시 녹음하세요."
+          "text": "처음 15분은 각 문항의 한국어를 영어로 바꿔요. 괄호 안 단어는 써도 돼요. 직접 써 보거나 휴대폰에 1번부터 차례로 녹음하세요. 막히면 번호를 적고 넘어가세요.\n\n다음 10분은 ‘예시와 해설 보기’를 열어 직접 채점해요. 첫 시도에 뜻과 핵심 문법을 모두 살렸다면 1점이에요. 자연스러운 다른 표현이나 줄임말도 맞아요. 답을 본 뒤 만든 문장은 0점으로 두고 다시 말하세요. 마지막 5분은 내 이야기로 녹음해요."
+        },
+        {
+          "id": "week-01-test-1",
+          "type": "reflection",
+          "title": "영작 1 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 목이 말라요. (목마른 thirsty)",
+            "explanation": "I am thirsty.\n\nthirsty는 상태를 나타내는 형용사예요. I 다음에 am을 넣었는지 봐요.\n\n막혔다면 1권 월요일의 ‘왜 I와 tired 사이에 am을 넣을까요?’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-01-test-2",
+          "type": "reflection",
+          "title": "영작 2 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 아주 피곤해요. (아주 very)",
+            "explanation": "I'm very tired.\n\nvery는 tired의 정도를 더해요. I am 또는 I'm이 먼저 나와야 해요.\n\n막혔다면 1권 월요일의 ‘왜 I와 tired 사이에 am을 넣을까요?’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-01-test-3",
+          "type": "reflection",
+          "title": "영작 3 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 아직 학교에 있어요. (학교에 at school)",
+            "explanation": "I'm still at school.\n\nI am 뒤에 ‘아직’인 still, 그다음에 장소를 넣어요.\n\n막혔다면 1권 화요일의 ‘‘집’과 ‘집에’는 어떻게 다를까요?’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-01-test-4",
+          "type": "reflection",
+          "title": "영작 4 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 회사에서 공부해요.",
+            "explanation": "I study at work.\n\nstudy가 동사이고 at work가 장소예요. am이 필요 없어요.\n\n막혔다면 1권 수요일의 ‘왜 work 앞에는 am이 없을까요?’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-01-test-5",
+          "type": "reflection",
+          "title": "영작 5 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 학교에서 쉬어요. (학교에서 at school)",
+            "explanation": "I rest at school.\n\n‘쉰다’는 rest 하나로 충분해요. at school은 어디에서 쉬는지 말해요.\n\n막혔다면 1권 수요일의 ‘왜 work 앞에는 am이 없을까요?’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-01-test-6",
+          "type": "reflection",
+          "title": "영작 6 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 차를 마셔요.",
+            "explanation": "I drink tea.\n\n주어 I, 동사 drink, 목적어 tea 순서예요. 차를 마신다는 뜻으로 have tea도 써요.\n\n막혔다면 1권 목요일의 ‘한국어의 ‘물을’은 어디에 넣을까요?’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-01-test-7",
+          "type": "reflection",
+          "title": "영작 7 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 회사에서 점심을 먹어요. (점심 lunch)",
+            "explanation": "I eat lunch at work.\n\n점심을 eat 뒤에 놓고 회사라는 장소를 붙여요. have lunch도 자연스러워요.\n\n막혔다면 1권 목요일의 ‘한국어의 ‘물을’은 어디에 넣을까요?’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-01-test-8",
+          "type": "reflection",
+          "title": "영작 8 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 퇴근 후에 차를 마셔요.",
+            "explanation": "I drink tea after work.\n\ntea는 마시는 것, after work는 마시는 때예요. 시간을 맨 앞에 놓아도 돼요.\n\n막혔다면 1권 금요일의 ‘언제, 어디에서, 어떻게를 붙이는 법’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-01-test-9",
+          "type": "reflection",
+          "title": "영작 9 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 저녁을 천천히 먹어요.",
+            "explanation": "I eat dinner slowly.\n\neat 다음에는 무엇을 먹는지, 그 뒤에는 어떻게 먹는지 넣었어요. I slowly eat dinner.도 가능해요.\n\n막혔다면 1권 금요일의 ‘언제, 어디에서, 어떻게를 붙이는 법’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-01-test-10",
+          "type": "reflection",
+          "title": "영작 10 / 10",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 퇴근 후에 집에서 공부해요.",
+            "explanation": "I study at home after work.\n\nstudy 앞에는 am이 없어요. ‘집에서’는 at home, ‘퇴근 후에’는 after work예요.\n\n막혔다면 1권 토요일의 ‘단어의 종류와 문장 속 역할 구별하기’ 부분을 다시 읽으세요."
+          }
+        },
+        {
+          "id": "week-01-core-6-2",
+          "type": "reflection",
+          "title": "마지막 5분 · 내 목소리로 확인하기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "오늘 내 상태와 평소 하는 일을 두 문장으로 말하세요. 첫 녹음은 휴대폰에 남겨 두세요. 4권에서 같은 생활을 다시 이야기해요.",
+            "explanation": "I'm hungry. I eat dinner at home.\n\nam과 행동 동사 중 하나를 알맞게 골랐나요? 내 생활과 다르면 장소나 행동을 바꿔도 좋아요. 한 군데만 고쳐 다시 녹음해 보세요."
+          }
+        },
+        {
+          "id": "week-01-exit",
+          "type": "text",
+          "title": "직접 센 점수로 다음 공부 정하기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "8~10점이면 틀린 문장을 한 번씩 고치고 2권으로 가세요. 6~7점이면 내일 15분 동안 틀린 유형 두 가지를 복습하세요. 0~5점이면 결석 복구 학습부터 하고 가장 많이 틀린 요일을 다시 공부하세요.\n\n8점 미만이면 하루 뒤에 틀린 문장만 다시 말해요. 사람·장소·시간 중 하나를 바꿔서 스스로 만들면 그 번호에 1점을 더해요. 합계 8점이 되면 다음 권으로 가세요. 이 기준은 복습을 위한 것이고 오픽 등급을 예측하지 않아요."
+        },
+        {
+          "id": "week-01-day-6",
+          "type": "text",
+          "title": "선택 복습 · 막힌 날에만 보는 예문",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "내 상태부터 말하고, 평소 하는 일을 뒤에 붙여요.\n\nI’m busy. I work at home.\n\n바빠요. 집에서 일해요. 첫 문장에는 상태를 이어 주는 am, 두 번째 문장에는 행동을 나타내는 work가 있어요."
         },
         {
           "id": "week-01-core-6-0",
           "type": "reflection",
-          "title": "첫 시도",
+          "title": "선택 연습 1",
           "sourceIds": [
             "practice"
           ],
@@ -559,7 +842,7 @@
         {
           "id": "week-01-core-6-1",
           "type": "reflection",
-          "title": "한 번 더",
+          "title": "선택 연습 2",
           "sourceIds": [
             "practice"
           ],
@@ -570,32 +853,9 @@
           }
         },
         {
-          "id": "week-01-core-6-2",
-          "type": "reflection",
-          "title": "직접 말하기",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "reflection": {
-            "prompt": "오늘 내 상태와 평소 하는 일을 내가 고른 말로 두 문장 녹음해 보세요.",
-            "explanation": "I'm hungry. I eat dinner at home.\n\n두 문장에 각각 주인공과 동사가 있는지 들어 보세요. 상태에 am을 넣고 행동은 바로 말했다면 다음 권으로 가세요. 헷갈리면 수요일의 두 문장만 다시 비교하세요."
-          }
-        },
-        {
-          "id": "week-01-day-6",
-          "type": "text",
-          "title": "첫 주 확인 · 두 문장을 혼자 만들기",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "text": "이번 주의 목표는 주어와 동사를 소리 내는 거예요. 휴대폰에 ‘내 상태 한 문장, 내가 하는 일 한 문장’을 녹음해 보세요. 아래 예시와 다른 생활을 말해도 됩니다.\n\nI'm busy. I work at home.\n\n바빠요. 집에서 일해요.\n\nbusy는 내 상태이고 work는 내 행동이에요. 이번에는 아래 세 문제를 모두 시도한 다음 예시를 하나씩 확인하세요."
-        },
-        {
           "id": "week-01-review-6",
           "type": "reflection",
-          "title": "기억 확인 · 먼저 두 문장만",
+          "title": "선택 복습 · 전에 배운 문장",
           "sourceIds": [
             "practice"
           ],
@@ -604,16 +864,6 @@
             "prompt": "1일 전 · 배고파요. 저녁을 먹어요.\n3일 전 · 물을 마셔요.",
             "explanation": "I'm hungry. I eat dinner.\n\nI drink water.\n\n위에서부터 같은 순서예요. 두 문장을 말해 보고 시간이 남으면 나머지도 해 보세요. 잊은 문장은 해설을 닫고 한 번만 다시 말하세요."
           }
-        },
-        {
-          "id": "week-01-exit",
-          "type": "text",
-          "title": "다음 주로 넘어가는 기준",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "text": "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다. 세 문제 중 두 개 이상 혼자 풀고 마지막 답에서 틀린 부분을 스스로 고쳤다면 다음 권으로 가세요. 막힌다면 복귀의 세 문제만 하루 뒤에 다시 시도하세요. 이 기준은 학습 속도를 조절하기 위한 것입니다."
         }
       ]
     },
