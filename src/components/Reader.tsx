@@ -70,7 +70,7 @@ function BlockView({block,showSources,epoch}:{block:Block;showSources:boolean;ep
   return <section className={'learning-block block-'+block.type} id={block.id} tabIndex={block.id.includes('-day-') ? -1 : undefined} data-block-id={block.id}>
     {block.type==='question'?<QuestionCard key={block.id+'-'+epoch} block={block}/>:block.type==='reflection'?<ReflectionCard key={block.id+'-'+epoch} block={block}/>:<>
       {block.title&&<h2><WordText text={block.title}/></h2>}
-      {block.text&&block.text.split(/\n{2,}/).map((v,i)=><p key={i}><WordText text={v}/></p>)}
+      {block.text&&block.text.split(/\n{2,}/).map((v,i)=><p key={i}><PracticeText text={v}/></p>)}
       {block.examples?.map((example,index)=><ExampleView key={index} example={example}/>)}
       {block.type==='table'&&<div className="table-scroll" role="region" aria-label={block.title||'학습 표'} tabIndex={0}><table><thead><tr>{block.headers?.map((h,i)=><th key={i}><WordText text={h}/></th>)}</tr></thead><tbody>{block.rows?.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j}><WordText text={cell}/></td>)}</tr>)}</tbody></table></div>}
       {block.type==='dialogue'&&<DialogueLab/>}{block.type==='position'&&<PositionLab/>}{block.type==='sentence'&&<SentenceLab/>}{block.type==='counter'&&<CounterLab/>}

@@ -1,6 +1,6 @@
 {
   "id": "opic-week-09",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "subject": "english",
   "section": "오픽 말하기 · 26주 과정",
   "title": "9권 · 달라진 동네",
@@ -228,8 +228,8 @@
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 영화 모임 — 과거와 현재 비교\n3일 전 · 저녁값을 나눠 내다 (어제)\n7일 전 · 공연 표를 예매하다 (다음번에)\n14일 전 · 기타를 연습하다 (평소에)\n30일 전 · 진료 예약 — 계획이 틀어진 사건",
-            "explanation": "We used to pick the movie at the door. Now we vote in advance so my friends can check the running time.\n\nYesterday I split the dinner bill.\n\nNext time I'll book tickets for a show.\n\nI usually practice the guitar.\n\nI thought I had a morning appointment. The nurse showed me the afternoon booking, so I went back after lunch.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+            "prompt": "1일 전 · 영화 모임 — 과거와 현재 비교\n3일 전 · 저녁값을 나눠 내다 (어제)\n7일 전 · 공연 표를 예매하다 (다음번에)\n14일 전 · 기타를 연습하다 (평소에)\n30일 전 · 빵집에 들러서 빵을 좀 샀어요.",
+            "explanation": "We used to pick the movie at the door. Now we vote in advance so my friends can check the running time.\n\nYesterday I split the dinner bill.\n\nNext time I'll book tickets for a show.\n\nI usually practice the guitar.\n\nI stopped by a bakery. I bought some bread.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
           }
         },
         {
@@ -451,8 +451,8 @@
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 시장에서 장을 보다 (평소에)\n3일 전 · 영화 모임 — 계획이 틀어진 사건\n7일 전 · 극장에서 친구를 만나다 (다음번에)\n14일 전 · 기타를 조율하다 (평소에)\n30일 전 · 진료 예약 — 과거와 현재 비교",
-            "explanation": "I usually shop at the market.\n\nWe planned to see a comedy. The projector broke, so we got our money back and went out for dinner.\n\nNext time I'll meet a friend at the theater.\n\nI usually tune the guitar.\n\nI used to walk in without calling. Now I book online, so the receptionist spends less time finding a slot.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+            "prompt": "1일 전 · 시장에서 장을 보다 (평소에)\n3일 전 · 영화 모임 — 계획이 틀어진 사건\n7일 전 · 극장에서 친구를 만나다 (다음번에)\n14일 전 · 기타를 조율하다 (평소에)\n30일 전 · 어제는 일했어요. 내일은 집에서 쉴 거예요.",
+            "explanation": "I usually shop at the market.\n\nWe planned to see a comedy. The projector broke, so we got our money back and went out for dinner.\n\nNext time I'll meet a friend at the theater.\n\nI usually tune the guitar.\n\nI worked yesterday. Tomorrow I'll rest at home.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
           }
         },
         {

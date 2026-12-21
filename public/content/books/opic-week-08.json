@@ -1,6 +1,6 @@
 {
   "id": "opic-week-08",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "subject": "english",
   "section": "오픽 말하기 · 26주 과정",
   "title": "8권 · 뜻밖에 즐거웠던 약속",
@@ -228,8 +228,8 @@
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 음악 수업 — 과거와 현재 비교\n3일 전 · 노래를 녹음하다 (어제)\n7일 전 · 기타를 연습하다 (다음번에)\n14일 전 · 국수를 주문하다 (평소에)\n30일 전 · 가족 방문 — 계획이 틀어진 사건",
-            "explanation": "I used to practice during lessons. Now I prepare at home so the teacher has time to work on my timing.\n\nYesterday I recorded a song.\n\nNext time I'll practice the guitar.\n\nI usually order noodles.\n\nI planned a picnic for my cousins. It rained all day, so we made sandwiches and played cards at home.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+            "prompt": "1일 전 · 음악 수업 — 과거와 현재 비교\n3일 전 · 노래를 녹음하다 (어제)\n7일 전 · 기타를 연습하다 (다음번에)\n14일 전 · 국수를 주문하다 (평소에)\n30일 전 · 집에 갔어요. 그다음에 쉬었어요.",
+            "explanation": "I used to practice during lessons. Now I prepare at home so the teacher has time to work on my timing.\n\nYesterday I recorded a song.\n\nNext time I'll practice the guitar.\n\nI usually order noodles.\n\nI went home. Then I rested.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
           }
         },
         {
@@ -451,8 +451,8 @@
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 공연 표를 예매하다 (평소에)\n3일 전 · 음악 수업 — 계획이 틀어진 사건\n7일 전 · 기타를 조율하다 (다음번에)\n14일 전 · 영수증을 확인하다 (평소에)\n30일 전 · 가족 방문 — 과거와 현재 비교",
-            "explanation": "I usually book tickets for a show.\n\nI wanted to learn a new song. My string broke, so the teacher showed me how to replace it instead.\n\nNext time I'll tune the guitar.\n\nI usually check the receipt.\n\nWe used to stay with my aunt. Now we stay nearby, so she doesn't have to prepare three beds.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+            "prompt": "1일 전 · 공연 표를 예매하다 (평소에)\n3일 전 · 음악 수업 — 계획이 틀어진 사건\n7일 전 · 기타를 조율하다 (다음번에)\n14일 전 · 영수증을 확인하다 (평소에)\n30일 전 · 어제는 집에 있었어요. 저녁을 먹었어요.",
+            "explanation": "I usually book tickets for a show.\n\nI wanted to learn a new song. My string broke, so the teacher showed me how to replace it instead.\n\nNext time I'll tune the guitar.\n\nI usually check the receipt.\n\nI was at home yesterday. I ate dinner.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
           }
         },
         {
@@ -656,8 +656,8 @@
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 극장에서 친구를 만나다 (평소에)\n3일 전 · 음악 수업 — 과거와 현재 비교\n7일 전 · 줄을 갈다 (다음번에)\n14일 전 · 식당에 전화하다 (평소에)\n30일 전 · 일곱 시에 집을 나서다 (어제)",
-            "explanation": "I usually meet a friend at the theater.\n\nI used to practice during lessons. Now I prepare at home so the teacher has time to work on my timing.\n\nNext time I'll change the strings.\n\nI usually call the restaurant.\n\nYesterday I left home at seven.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+            "prompt": "1일 전 · 극장에서 친구를 만나다 (평소에)\n3일 전 · 음악 수업 — 과거와 현재 비교\n7일 전 · 줄을 갈다 (다음번에)\n14일 전 · 식당에 전화하다 (평소에)\n30일 전 · 피곤해서 쉬었어요. 쉬었다는 말부터 시작하세요.",
+            "explanation": "I usually meet a friend at the theater.\n\nI used to practice during lessons. Now I prepare at home so the teacher has time to work on my timing.\n\nNext time I'll change the strings.\n\nI usually call the restaurant.\n\nI rested because I was tired.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
           }
         },
         {
@@ -856,8 +856,8 @@
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 근처 카페를 찾다 (평소에)\n3일 전 · 공연 표를 예매하다 (어제)\n7일 전 · 친구에게 기타를 빌리다 (다음번에)\n14일 전 · 환불을 요청하다 (평소에)\n30일 전 · 버스 시간을 확인하다 (어제)",
-            "explanation": "I usually look for a cafe nearby.\n\nYesterday I booked tickets for a show.\n\nNext time I'll borrow a guitar from a friend.\n\nI usually ask for a refund.\n\nYesterday I checked the bus schedule.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+            "prompt": "1일 전 · 근처 카페를 찾다 (평소에)\n3일 전 · 공연 표를 예매하다 (어제)\n7일 전 · 친구에게 기타를 빌리다 (다음번에)\n14일 전 · 환불을 요청하다 (평소에)\n30일 전 · 배가 고파서 먹었어요. 이유부터 말하세요.",
+            "explanation": "I usually look for a cafe nearby.\n\nYesterday I booked tickets for a show.\n\nNext time I'll borrow a guitar from a friend.\n\nI usually ask for a refund.\n\nI was hungry, so I ate.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
           }
         },
         {
@@ -1056,8 +1056,8 @@
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 보드게임을 하다 (평소에)\n3일 전 · 극장에서 친구를 만나다 (어제)\n7일 전 · 노래를 녹음하다 (다음번에)\n14일 전 · 음식을 가지러 가다 (평소에)\n30일 전 · 지하철을 타다 (어제)",
-            "explanation": "I usually play board games.\n\nYesterday I met a friend at the theater.\n\nNext time I'll record a song.\n\nI usually pick up the food.\n\nYesterday I took the subway.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+            "prompt": "1일 전 · 보드게임을 하다 (평소에)\n3일 전 · 극장에서 친구를 만나다 (어제)\n7일 전 · 노래를 녹음하다 (다음번에)\n14일 전 · 음식을 가지러 가다 (평소에)\n30일 전 · 평소엔 집에서 먹지만 어제는 회사에서 먹었어요.",
+            "explanation": "I usually play board games.\n\nYesterday I met a friend at the theater.\n\nNext time I'll record a song.\n\nI usually pick up the food.\n\nI usually eat at home, but yesterday I ate at work.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
           }
         },
         {
@@ -1113,8 +1113,8 @@
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 저녁값을 나눠 내다 (평소에)\n3일 전 · 근처 카페를 찾다 (어제)\n7일 전 · 음악 수업 — 계획이 틀어진 사건\n14일 전 · 배달 — 계획이 틀어진 사건\n30일 전 · 자전거를 빌리다 (어제)",
-            "explanation": "I usually split the dinner bill.\n\nYesterday I looked for a cafe nearby.\n\nI wanted to learn a new song. My string broke, so the teacher showed me how to replace it instead.\n\nI expected my food at seven. The driver went to another building, so we met at the gate and I ate at eight.\n\nYesterday I rented a bike.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+            "prompt": "1일 전 · 저녁값을 나눠 내다 (평소에)\n3일 전 · 근처 카페를 찾다 (어제)\n7일 전 · 음악 수업 — 계획이 틀어진 사건\n14일 전 · 배달 — 계획이 틀어진 사건\n30일 전 · 내일은 쉴 거예요.",
+            "explanation": "I usually split the dinner bill.\n\nYesterday I looked for a cafe nearby.\n\nI wanted to learn a new song. My string broke, so the teacher showed me how to replace it instead.\n\nI expected my food at seven. The driver went to another building, so we met at the gate and I ate at eight.\n\nI'll rest tomorrow.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
           }
         },
         {
@@ -1167,8 +1167,8 @@
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 영화 모임 — 계획이 틀어진 사건\n3일 전 · 보드게임을 하다 (어제)\n7일 전 · 음악 수업 — 과거와 현재 비교\n14일 전 · 배달 — 과거와 현재 비교\n30일 전 · 사무실까지 걸어가다 (어제)",
-            "explanation": "We planned to see a comedy. The projector broke, so we got our money back and went out for dinner.\n\nYesterday I played board games.\n\nI used to practice during lessons. Now I prepare at home so the teacher has time to work on my timing.\n\nDrivers used to call me for directions. Now I add a photo of the gate and they find it quickly.\n\nYesterday I walked to the office.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
+            "prompt": "1일 전 · 영화 모임 — 계획이 틀어진 사건\n3일 전 · 보드게임을 하다 (어제)\n7일 전 · 음악 수업 — 과거와 현재 비교\n14일 전 · 배달 — 과거와 현재 비교\n30일 전 · 늦게까지 일하면 전화할게요.",
+            "explanation": "We planned to see a comedy. The projector broke, so we got our money back and went out for dinner.\n\nYesterday I played board games.\n\nI used to practice during lessons. Now I prepare at home so the teacher has time to work on my timing.\n\nDrivers used to call me for directions. Now I add a photo of the gate and they find it quickly.\n\nIf I work late, I'll call you.\n\n단서 순서대로 가능한 예입니다. 2분에는 막힌 두 항목부터 꺼내세요. 지난번에 빠진 항목이 있다면 맨 앞에 하나만 추가하고, 시간이 다 되면 남은 항목은 주말에 확인하세요."
           }
         },
         {
