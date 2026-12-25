@@ -1,12 +1,12 @@
 {
   "id": "opic-week-01",
-  "version": "4.1.0",
+  "version": "5.0.0",
   "subject": "english",
   "section": "오픽 첫 달 · 문법과 영작 기초",
   "title": "1권 · I am과 I work로 첫 문장 만들기",
   "subtitle": "1주차 · 주어와 동사, 형용사와 명사, 목적어와 부사",
   "level": "기초",
-  "minutes": 135,
+  "minutes": 315,
   "coverColor": "#355b80",
   "summary": "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다. 예문을 쪼개 문법을 익히고, 틀린 문장을 고친 뒤 내 말로 바꿔요. 일요일에는 새 문장 10개로 확인해요.",
   "objectives": [
@@ -36,7 +36,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다.\n\n첫날에는 “나는 피곤해요” 한 문장부터 시작해요. 용어를 다 외울 필요는 없어요. 예문에서 누가 주인공인지, 동사가 어디에 있는지 손가락으로 짚어 보세요.\n\n평일은 15분, 야근한 날은 3분, 토요일과 일요일은 각각 30분이에요. 가이드와 복귀 시간도 여기에 포함돼요."
+          "text": "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다.\n\n첫날에는 “나는 피곤해요” 한 문장부터 시작해요. 용어를 다 외울 필요는 없어요. 예문에서 누가 주인공인지, 동사가 어디에 있는지 손가락으로 짚어 보세요.\n\n평일은 15분, 야근한 날은 3분, 토요일과 일요일은 각각 120분이에요. 가이드와 복귀 시간도 여기에 포함돼요."
         },
         {
           "id": "week-01-guide-week",
@@ -46,7 +46,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "월요일 · ‘나’와 ‘피곤해요’ 사이에 am 넣기\n\n화요일 · 지금 어디에 있는지 말하기\n\n수요일 · 행동을 말할 때는 I work\n\n목요일 · 무엇을 먹고 마시는지 붙이기\n\n금요일 · 퇴근 후에 하는 일을 말하기\n\n토요일 · 상태와 행동을 골라 두 문장 쓰기\n\n일요일 · 새 문장 10개와 내 이야기"
+          "text": "월요일 · ‘나’와 ‘피곤해요’ 사이에 am 넣기\n\n화요일 · 지금 어디에 있는지 말하기\n\n수요일 · 행동을 말할 때는 I work\n\n목요일 · 무엇을 먹고 마시는지 붙이기\n\n금요일 · 퇴근 후에 하는 일을 말하기\n\n토요일 · 상태와 행동을 골라 두 문장 쓰기\n\n일요일 · 누적 복습과 영작 평가"
         },
         {
           "id": "week-01-guide-plan",
@@ -56,7 +56,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "월요일부터 토요일까지는 예문을 한 번 듣고, 문법 설명을 읽고, 틀린 문장에 무엇이 빠지거나 더 들어갔는지 짚어 보세요. 예문을 가린 뒤 세 문제를 직접 풀어요. ‘직접 써 보기’에 적거나 소리 내어 말해도 돼요. 해설을 닫고 한 번 더 말하세요. 연습 칸의 글은 페이지를 떠나면 지워져요.\n\n일요일은 처음 보는 조합 10개로 시작해요. 답을 먼저 보지 말고 10개를 모두 시도한 다음 예시와 비교하세요. 8개 이상 혼자 만들었으면 다음 권으로 가세요. 부족하면 틀린 문항 아래에 적힌 요일만 다시 보면 돼요. 점수는 직접 세고, 녹음은 휴대폰 녹음 앱으로 해요."
+          "text": "월요일부터 금요일까지는 예문을 한 번 듣고, 문법 설명을 읽고, 틀린 문장에 무엇이 빠지거나 더 들어갔는지 짚어 보세요. 예문을 가린 뒤 세 문제를 직접 풀어요. ‘직접 써 보기’에 적거나 소리 내어 말해도 돼요. 해설을 닫고 한 번 더 말하세요. 연습 칸의 글은 페이지를 떠나면 지워져요.\n\n토요일은 문법 적용 15문제와 영작 20문장, 듣기까지 연습해요. 일요일은 오류 15개를 고치고 영작 20문장과 말하기를 한 뒤 처음 보는 조합 10개로 평가해요. 답을 먼저 보지 말고 10개를 모두 시도한 다음 예시와 비교하세요. 8개 이상 혼자 만들었으면 다음 권으로 가세요. 부족하면 틀린 문항 아래에 적힌 요일만 다시 보면 돼요. 점수는 직접 세고, 녹음은 휴대폰 녹음 앱으로 해요."
         }
       ]
     },
@@ -551,17 +551,115 @@
       "id": "sat",
       "title": "토요일 · 상태와 행동을 골라 두 문장 쓰기",
       "goal": "피곤해요. 퇴근 후엔 집에서 쉬어요.",
-      "minutes": 30,
+      "minutes": 120,
       "blocks": [
         {
           "id": "week-01-guide-5",
           "type": "text",
-          "title": "오늘의 30분",
+          "title": "토요일 · 120분",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
-          "text": "10분 동안 예문과 문법을 읽고 틀린 문장을 고쳐요. 10분은 아래 세 문제를 직접 쓰고 해설과 비교해요. 마지막 10분은 복습 한 문장과 내 생활에 맞춘 문장을 휴대폰에 녹음하고 다시 들어요."
+          "text": "평일 복습 20분 → 문법 수업 30분 → 문법 적용 20분 → 영작 30분 → 듣기 20분. 60분만 가능하면 1교시와 2교시 뒤에 5교시 첫 세 문장을 연습하세요.\n\n시간은 연습 기준이에요. 수업 순서에서 원하는 교시로 이동할 수 있어요. 녹음은 휴대폰 녹음 앱으로 하세요. 연습 칸은 페이지를 나가면 비워져요."
+        },
+        {
+          "id": "week-01-sat-part-1",
+          "type": "text",
+          "title": "1교시 · 월~금 다시 꺼내기 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "평일 문제를 요일마다 3분씩 풀어요. 먼저 말하고 해설과 비교한 다음, 한 단어를 바꿔 한 번 더 말하세요. 남은 5분은 마지막 복습 카드에서 막힌 답을 골라 가리고 말해요."
+        },
+        {
+          "id": "week-01-sat-back-0",
+          "type": "reflection",
+          "title": "기억 확인 · 월요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "‘바쁜’은 busy예요. I am tired.에서 마지막 단어만 바꿔 ‘나는 바빠요’라고 해 보세요.",
+            "explanation": "I am busy.\n\n피곤한지 바쁜지만 바뀌므로 I am은 그대로 둬요."
+          }
+        },
+        {
+          "id": "week-01-sat-back-1",
+          "type": "reflection",
+          "title": "기억 확인 · 화요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "‘회사에’는 at work, ‘아직’은 still이에요. 아직 회사에 있다고 짧게 말해 보세요.",
+            "explanation": "I'm still at work.\n\n기본 문장은 I'm at work.예요. ‘아직’을 꼭 넣으려면 am 뒤에 still을 붙여요."
+          }
+        },
+        {
+          "id": "week-01-sat-back-2",
+          "type": "reflection",
+          "title": "기억 확인 · 수요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "‘쉬다’는 rest예요. ‘나는 쉬어요’를 두 단어로 말하세요.",
+            "explanation": "I rest.\n\nI 다음에 rest를 넣어요. I am tired.에서는 tired가 상태라 am이 필요했죠."
+          }
+        },
+        {
+          "id": "week-01-sat-back-3",
+          "type": "reflection",
+          "title": "기억 확인 · 목요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "‘커피’는 coffee예요. 마시는 대상만 바꿔 보세요.",
+            "explanation": "I drink coffee.\n\nI drink를 남겨 두고 water 자리에 coffee를 넣어요."
+          }
+        },
+        {
+          "id": "week-01-sat-back-4",
+          "type": "reflection",
+          "title": "기억 확인 · 금요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "‘퇴근 후에 물을 마셔요.’ 마시는 행동을 먼저 말하세요.",
+            "explanation": "I drink water after work.\n\nI drink water가 먼저예요. 그 뒤에 시간을 붙이면 됩니다."
+          }
+        },
+        {
+          "id": "week-01-review-5",
+          "type": "reflection",
+          "title": "기억 확인 · 먼저 두 문장만",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 퇴근 후에 쉬어요.\n3일 전 · 집에서 일해요.",
+            "explanation": "I rest after work.\n\nI work at home.\n\n위에서부터 같은 순서예요. 두 문장을 말해 보고 시간이 남으면 나머지도 해 보세요. 잊은 문장은 해설을 닫고 한 번만 다시 말하세요."
+          }
+        },
+        {
+          "id": "week-01-sat-part-2",
+          "type": "text",
+          "title": "2교시 · 예문을 쪼개서 문법 익히기 · 30분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "처음 10분은 예문의 뜻을 읽고 주어와 동사를 짚어요. 다음 10분은 두 장면을 소리 내 비교하세요. 마지막 10분은 아래 세 문제를 풀고, 틀린 이유를 쉬운 말로 설명하세요."
         },
         {
           "id": "week-01-day-5",
@@ -592,6 +690,16 @@
           ],
           "provenance": "supplement",
           "text": "고치기 · I am drink coffee. → I drink coffee.\n\n‘마신다’를 맡은 동사가 이미 있어요. 오늘 기분과 평소 행동을 나눠서 ‘나는 행복해요. 퇴근 후에 공부해요’라고 말해 보세요.\n\nI am happy. I study after work."
+        },
+        {
+          "id": "week-01-sat-zoom",
+          "type": "text",
+          "title": "같은 work가 왜 다르게 들릴까요?",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "I am at work. I work at home.\n\n첫 문장은 지금 회사에 있다는 위치예요. at work를 가리면 I am만 남아요. 둘째는 평소 집에서 일한다는 뜻이에요. at home을 가려도 I work라는 행동이 남죠. 내 상황과 맞는 한 문장을 골라 보세요.\n\nI am busy. I drink coffee at home after work.\n\n바빠요. 퇴근 후 집에서 커피를 마셔요. 첫 문장의 busy를 tired로, 둘째 문장의 coffee를 milk로 바꿔요. am과 drink 중 어떤 동사가 필요한지 이유를 설명하세요."
         },
         {
           "id": "week-01-core-5-0",
@@ -633,35 +741,1230 @@
           }
         },
         {
-          "id": "week-01-review-5",
+          "id": "week-01-sat-part-3",
+          "type": "text",
+          "title": "3교시 · 문법 적용 15문제 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "한 문제에 1분씩 두 보기 중 하나를 골라 문장 전체를 말해요. ‘생략’은 빈칸에 아무 말도 넣지 않는다는 뜻이에요. 마지막 5분은 망설인 세 문장을 해설 없이 다시 해요."
+        },
+        {
+          "id": "week-01-sat-choose-1",
           "type": "reflection",
-          "title": "기억 확인 · 먼저 두 문장만",
+          "title": "문법 적용 1 / 15",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 퇴근 후에 쉬어요.\n3일 전 · 집에서 일해요.",
-            "explanation": "I rest after work.\n\nI work at home.\n\n위에서부터 같은 순서예요. 두 문장을 말해 보고 시간이 남으면 나머지도 해 보세요. 잊은 문장은 해설을 닫고 한 번만 다시 말하세요."
+            "prompt": "빈칸을 채우세요 · I ___ hungry today.\n보기 · am / is",
+            "explanation": "I am hungry today.\n\n나의 상태는 I am으로 시작해요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-2",
+          "type": "reflection",
+          "title": "문법 적용 2 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ still happy.\n보기 · are / am",
+            "explanation": "I am still happy.\n\nstill은 아직이에요. I와 맞는 am 뒤에 넣어요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-3",
+          "type": "reflection",
+          "title": "문법 적용 3 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ very busy today.\n보기 · am / 생략",
+            "explanation": "I am very busy today.\n\nvery는 상태의 정도만 더해요. 동사 am도 있어야 해요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-4",
+          "type": "reflection",
+          "title": "문법 적용 4 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ at the cafe now.\n보기 · 생략 / am",
+            "explanation": "I am at the cafe now.\n\n장소 앞에 주어와 동사가 필요해요. 카페는 the cafe, 역은 the station이에요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-5",
+          "type": "reflection",
+          "title": "문법 적용 5 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I am ___ home today.\n보기 · to / at",
+            "explanation": "I am at home today.\n\n있는 곳은 at으로 표시해요. to는 보통 이동 방향을 말해요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-6",
+          "type": "reflection",
+          "title": "문법 적용 6 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ at work.\n보기 · rest / am rest",
+            "explanation": "I rest at work.\n\n쉬다는 rest 자체가 행동이라 평소에는 am 없이 써요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-7",
+          "type": "reflection",
+          "title": "문법 적용 7 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ English at the cafe.\n보기 · am study / study",
+            "explanation": "I study English at the cafe.\n\nstudy가 공부한다는 뜻의 동사예요. English는 공부할 대상이에요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-8",
+          "type": "reflection",
+          "title": "문법 적용 8 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ coffee at home.\n보기 · drink / am drink",
+            "explanation": "I drink coffee at home.\n\n평소 마시는 것을 말하니 drink를 I 바로 뒤에 놓아요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-9",
+          "type": "reflection",
+          "title": "문법 적용 9 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ lunch at the cafe.\n보기 · am eat / eat",
+            "explanation": "I eat lunch at the cafe.\n\neat 뒤에 식사 이름을 붙여요. lunch는 점심, breakfast는 아침이에요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-10",
+          "type": "reflection",
+          "title": "문법 적용 10 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ before dinner.\n보기 · water drink / drink water",
+            "explanation": "I drink water before dinner.\n\n동작부터 말하고 대상을 놓아요. before는 전에, after는 후에예요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-11",
+          "type": "reflection",
+          "title": "문법 적용 11 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ at the cafe.\n보기 · eat bread / bread eat",
+            "explanation": "I eat bread at the cafe.\n\n‘먹다’ 뒤에 ‘무엇을’에 해당하는 bread를 붙여요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-12",
+          "type": "reflection",
+          "title": "문법 적용 12 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ slowly after dinner.\n보기 · am walk / walk",
+            "explanation": "I walk slowly after dinner.\n\nslowly는 천천히라는 부사예요. 움직임은 walk가 맡아요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-13",
+          "type": "reflection",
+          "title": "문법 적용 13 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I study ___ after dinner.\n보기 · English at home / at home English",
+            "explanation": "I study English at home after dinner.\n\nstudy 뒤에 대상 English를 먼저 붙이고 장소와 시간을 덧붙여요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-14",
+          "type": "reflection",
+          "title": "문법 적용 14 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I drink tea ___.\n보기 · dinner after / after dinner",
+            "explanation": "I drink tea after dinner.\n\n저녁 식사 후에는 after dinner예요. after를 dinner 앞에 놓아요."
+          }
+        },
+        {
+          "id": "week-01-sat-choose-15",
+          "type": "reflection",
+          "title": "문법 적용 15 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I rest ___ home before work.\n보기 · to / at",
+            "explanation": "I rest at home before work.\n\n집에서 쉬는 일상은 rest at home이라고 해요. at home을 묶어 읽어 보세요."
+          }
+        },
+        {
+          "id": "week-01-sat-part-4",
+          "type": "text",
+          "title": "4교시 · 단계별 영작 20문장 · 30분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "다섯 문장씩 7분을 써요. 처음에는 조각을 맞추고, 다음은 첫 단어만 보고, 나머지는 한국어부터 시작하세요. 2분은 제일 오래 걸린 한 문장을 안 보고 말해요."
+        },
+        {
+          "id": "week-01-sat-write-1",
+          "type": "reflection",
+          "title": "영작 1 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 기뻐요 (glad)\n조각 · glad / am / I",
+            "explanation": "I am glad.\n\n형용사는 상태를 보여 줘요. I와 상태 사이에 am을 넣어요. very는 아주, still은 아직이에요.\n\n다시 말할 순서 · I / am / glad"
+          }
+        },
+        {
+          "id": "week-01-sat-write-2",
+          "type": "reflection",
+          "title": "영작 2 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 매우 바빠요 (very 아주)\n조각 · busy / very / am / I",
+            "explanation": "I am very busy.\n\n형용사는 상태를 보여 줘요. I와 상태 사이에 am을 넣어요. very는 아주, still은 아직이에요.\n\n다시 말할 순서 · I / am / very / busy"
+          }
+        },
+        {
+          "id": "week-01-sat-write-3",
+          "type": "reflection",
+          "title": "영작 3 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 아직 피곤해요\n조각 · tired / still / I'm",
+            "explanation": "I'm still tired.\n\n형용사는 상태를 보여 줘요. I와 상태 사이에 am을 넣어요. very는 아주, still은 아직이에요.\n\n다시 말할 순서 · I'm / still / tired"
+          }
+        },
+        {
+          "id": "week-01-sat-write-4",
+          "type": "reflection",
+          "title": "영작 4 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 오늘 행복해요 (today 오늘)\n조각 · today / happy / am / I",
+            "explanation": "I am happy today.\n\n형용사는 상태를 보여 줘요. I와 상태 사이에 am을 넣어요. very는 아주, still은 아직이에요.\n\n다시 말할 순서 · I / am / happy / today"
+          }
+        },
+        {
+          "id": "week-01-sat-write-5",
+          "type": "reflection",
+          "title": "영작 5 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 지금 회사에 있어요 (now 지금)\n조각 · now / work / at / I'm",
+            "explanation": "I'm at work now.\n\n있는 곳은 am 뒤에 at과 장소를 함께 붙여요. 집과 직장은 at home, at work로 묶으세요.\n\n다시 말할 순서 · I'm / at / work / now"
+          }
+        },
+        {
+          "id": "week-01-sat-write-6",
+          "type": "reflection",
+          "title": "영작 6 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 역에 있어요 (at the station)\n첫 단어 · I'm",
+            "explanation": "I'm at the station.\n\n있는 곳은 am 뒤에 at과 장소를 함께 붙여요. 집과 직장은 at home, at work로 묶으세요.\n\n다시 말할 순서 · I'm / at / the / station"
+          }
+        },
+        {
+          "id": "week-01-sat-write-7",
+          "type": "reflection",
+          "title": "영작 7 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 아직 카페에 있어요 (at the cafe)\n첫 단어 · I'm",
+            "explanation": "I'm still at the cafe.\n\n있는 곳은 am 뒤에 at과 장소를 함께 붙여요. 집과 직장은 at home, at work로 묶으세요.\n\n다시 말할 순서 · I'm / still / at / the / cafe"
+          }
+        },
+        {
+          "id": "week-01-sat-write-8",
+          "type": "reflection",
+          "title": "영작 8 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 집에서 쉬어요\n첫 단어 · I",
+            "explanation": "I rest at home.\n\n공부·휴식은 study, rest 자체가 동사예요. 평소 행동은 I 바로 뒤에 동사를 놓아요.\n\n다시 말할 순서 · I / rest / at / home"
+          }
+        },
+        {
+          "id": "week-01-sat-write-9",
+          "type": "reflection",
+          "title": "영작 9 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 영어를 공부해요 (English)\n첫 단어 · I",
+            "explanation": "I study English.\n\n공부·휴식은 study, rest 자체가 동사예요. 평소 행동은 I 바로 뒤에 동사를 놓아요.\n\n다시 말할 순서 · I / study / English"
+          }
+        },
+        {
+          "id": "week-01-sat-write-10",
+          "type": "reflection",
+          "title": "영작 10 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 우유를 마셔요 (milk)\n첫 단어 · I",
+            "explanation": "I drink milk.\n\n무엇을 먹고 마시는지 동사 뒤에 붙여요. 식사 이름이나 음료를 일반적으로 말할 때는 보통 a를 붙이지 않아요.\n\n다시 말할 순서 · I / drink / milk"
+          }
+        },
+        {
+          "id": "week-01-sat-write-11",
+          "type": "reflection",
+          "title": "영작 11 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 빵을 먹어요 (bread)",
+            "explanation": "I eat bread.\n\n무엇을 먹고 마시는지 동사 뒤에 붙여요. 식사 이름이나 음료를 일반적으로 말할 때는 보통 a를 붙이지 않아요.\n\n다시 말할 순서 · I / eat / bread"
+          }
+        },
+        {
+          "id": "week-01-sat-write-12",
+          "type": "reflection",
+          "title": "영작 12 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 집에서 아침을 먹어요 (breakfast)",
+            "explanation": "I eat breakfast at home.\n\n무엇을 먹고 마시는지 동사 뒤에 붙여요. 식사 이름이나 음료를 일반적으로 말할 때는 보통 a를 붙이지 않아요.\n\n다시 말할 순서 · I / eat / breakfast / at / home"
+          }
+        },
+        {
+          "id": "week-01-sat-write-13",
+          "type": "reflection",
+          "title": "영작 13 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 회사에서 물을 마셔요",
+            "explanation": "I drink water at work.\n\n무엇을 먹고 마시는지 동사 뒤에 붙여요. 식사 이름이나 음료를 일반적으로 말할 때는 보통 a를 붙이지 않아요.\n\n다시 말할 순서 · I / drink / water / at / work"
+          }
+        },
+        {
+          "id": "week-01-sat-write-14",
+          "type": "reflection",
+          "title": "영작 14 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 집에서 영어를 공부해요",
+            "explanation": "I study English at home.\n\n공부·휴식은 study, rest 자체가 동사예요. 평소 행동은 I 바로 뒤에 동사를 놓아요.\n\n다시 말할 순서 · I / study / English / at / home"
+          }
+        },
+        {
+          "id": "week-01-sat-write-15",
+          "type": "reflection",
+          "title": "영작 15 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 천천히 걸어요 (walk)",
+            "explanation": "I walk slowly.\n\nslowly는 천천히라는 뜻의 부사예요. 동사와 그 대상 뒤에 붙여 동작을 설명해요.\n\n다시 말할 순서 · I / walk / slowly"
+          }
+        },
+        {
+          "id": "week-01-sat-write-16",
+          "type": "reflection",
+          "title": "영작 16 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 퇴근 후에 걸어요",
+            "explanation": "I walk after work.\n\n동사와 대상을 먼저 말해요. 장소는 at, 전에는 before, 후에는 after를 써요. 시간을 맨 앞에 놓아도 좋아요.\n\n다시 말할 순서 · I / walk / after / work"
+          }
+        },
+        {
+          "id": "week-01-sat-write-17",
+          "type": "reflection",
+          "title": "영작 17 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 일하기 전에 물을 마셔요 (before work)",
+            "explanation": "I drink water before work.\n\n동사와 대상을 먼저 말해요. 장소는 at, 전에는 before, 후에는 after를 써요. 시간을 맨 앞에 놓아도 좋아요.\n\n다시 말할 순서 · I / drink / water / before / work"
+          }
+        },
+        {
+          "id": "week-01-sat-write-18",
+          "type": "reflection",
+          "title": "영작 18 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 저녁 식사 후에 쉬어요 (after dinner)",
+            "explanation": "I rest after dinner.\n\n동사와 대상을 먼저 말해요. 장소는 at, 전에는 before, 후에는 after를 써요. 시간을 맨 앞에 놓아도 좋아요.\n\n다시 말할 순서 · I / rest / after / dinner"
+          }
+        },
+        {
+          "id": "week-01-sat-write-19",
+          "type": "reflection",
+          "title": "영작 19 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 퇴근 후에 집에서 빵을 먹어요",
+            "explanation": "I eat bread at home after work.\n\n동사와 대상을 먼저 말해요. 장소는 at, 전에는 before, 후에는 after를 써요. 시간을 맨 앞에 놓아도 좋아요.\n\n다시 말할 순서 · I / eat / bread / at / home / after / work"
+          }
+        },
+        {
+          "id": "week-01-sat-write-20",
+          "type": "reflection",
+          "title": "영작 20 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 저녁 식사 후에 집에서 영어를 공부해요",
+            "explanation": "I study English at home after dinner.\n\n동사와 대상을 먼저 말해요. 장소는 at, 전에는 before, 후에는 after를 써요. 시간을 맨 앞에 놓아도 좋아요.\n\n다시 말할 순서 · I / study / English / at / home / after / dinner"
+          }
+        },
+        {
+          "id": "week-01-sat-part-5",
+          "type": "text",
+          "title": "5교시 · 듣고 따라 말하기 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "한 문장에 3분씩 연습해요. ① 원문을 덮고 두 번 듣기 ② 놓친 말 짚기 ③ 한 덩어리씩 따라 읽기 ④ 화면 없이 녹음하기. 소리가 지원되지 않으면 원문을 천천히 읽어 녹음하고 그 녹음을 들으세요. 마지막 2분은 처음과 끝 녹음을 비교해요."
+        },
+        {
+          "id": "week-01-sat-listen-0",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 1 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "I am at work. I work at home.",
+            "explanation": "I am at work. I work at home.\n\n첫 문장은 지금 회사에 있다는 위치예요. at work를 가리면 I am만 남아요. 둘째는 평소 집에서 일한다는 뜻이에요. at home을 가려도 I work라는 행동이 남죠. 내 상황과 맞는 한 문장을 골라 보세요."
+          }
+        },
+        {
+          "id": "week-01-sat-listen-1",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 2 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "I am busy. I drink coffee at home after work.",
+            "explanation": "I am busy. I drink coffee at home after work.\n\n바빠요. 퇴근 후 집에서 커피를 마셔요. 첫 문장의 busy를 tired로, 둘째 문장의 coffee를 milk로 바꿔요. am과 drink 중 어떤 동사가 필요한지 이유를 설명하세요."
+          }
+        },
+        {
+          "id": "week-01-sat-listen-2",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 3 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "I'm still tired.",
+            "explanation": "I'm still tired.\n\n나는 아직 피곤해요 · 동사를 찾고, 단어 한 곳만 바꾼 뒤 다시 말해 보세요."
+          }
+        },
+        {
+          "id": "week-01-sat-listen-3",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 4 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "I'm still at the cafe.",
+            "explanation": "I'm still at the cafe.\n\n나는 아직 카페에 있어요 (at the cafe) · 동사를 찾고, 단어 한 곳만 바꾼 뒤 다시 말해 보세요."
+          }
+        },
+        {
+          "id": "week-01-sat-listen-4",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 5 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "I drink water at work.",
+            "explanation": "I drink water at work.\n\n나는 회사에서 물을 마셔요 · 동사를 찾고, 단어 한 곳만 바꾼 뒤 다시 말해 보세요."
+          }
+        },
+        {
+          "id": "week-01-sat-listen-5",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 6 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "I eat bread at home after work.",
+            "explanation": "I eat bread at home after work.\n\n나는 퇴근 후에 집에서 빵을 먹어요 · 동사를 찾고, 단어 한 곳만 바꾼 뒤 다시 말해 보세요."
           }
         }
       ]
     },
     {
       "id": "sun",
-      "title": "일요일 · 새 문장 10개와 내 이야기",
+      "title": "일요일 · 누적 복습과 영작 평가",
       "goal": "해설 없이 영작한 문장을 점검하고 내 말로 녹음하기",
-      "minutes": 30,
+      "minutes": 120,
       "blocks": [
         {
           "id": "week-01-guide-6",
           "type": "text",
-          "title": "오늘의 30분 · 해설은 열 문장 뒤에",
+          "title": "일요일 · 120분",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
-          "text": "처음 15분은 각 문항의 한국어를 영어로 바꿔요. 괄호 안 단어는 써도 돼요. 직접 써 보거나 휴대폰에 1번부터 차례로 녹음하세요. 막히면 번호를 적고 넘어가세요.\n\n다음 10분은 ‘예시와 해설 보기’를 열어 직접 채점해요. 첫 시도에 뜻과 핵심 문법을 모두 살렸다면 1점이에요. 자연스러운 다른 표현이나 줄임말도 맞아요. 답을 본 뒤 만든 문장은 0점으로 두고 다시 말하세요. 마지막 5분은 내 이야기로 녹음해요."
+          "text": "누적 복습 20분 → 오답 교정 20분 → 새 영작 30분 → 말하기 20분 → 평가 20분 → 오답 정리 10분. 60분만 가능하면 1교시와 4·5교시를 먼저 하고 틀린 것 하나를 다음 공부 첫머리에 고치세요.\n\n시간은 연습 기준이에요. 수업 순서에서 원하는 교시로 이동할 수 있어요. 녹음은 휴대폰 녹음 앱으로 하세요. 연습 칸은 페이지를 나가면 비워져요."
+        },
+        {
+          "id": "week-01-sun-part-1",
+          "type": "text",
+          "title": "1교시 · 누적 복습 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "요일별 다섯 문제를 2분씩 풀고, 5분은 아래 간격 복습에서 먼저 두 문장을 말하세요. 마지막 5분에는 복습 예문을 가리고 두 문제 중 어려운 것을 내 이야기로 바꿔요."
+        },
+        {
+          "id": "week-01-sun-back-0",
+          "type": "reflection",
+          "title": "기억 확인 · 월요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 배고파요. 단어가 필요하면 hungry(배고픈)만 보세요.",
+            "explanation": "I am tired.\n\ntired는 ‘피곤한’이라는 뜻의 형용사예요. 주어 I 뒤에 동사가 필요하니까 am을 넣어요. 말할 때는 I’m tired.로 줄여도 돼요."
+          }
+        },
+        {
+          "id": "week-01-sun-back-1",
+          "type": "reflection",
+          "title": "기억 확인 · 화요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에 있어요. 피곤해요. 두 문장을 따로 말하세요.",
+            "explanation": "I'm at home. I'm tired.\n\n첫 문장은 장소, 두 번째는 상태예요. 두 번 다 I am으로 시작해도 자연스러워요."
+          }
+        },
+        {
+          "id": "week-01-sun-back-2",
+          "type": "reflection",
+          "title": "기억 확인 · 수요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "‘나는 집에서 일해요’를 말해 보세요. 먼저 행동, 그다음 장소예요.",
+            "explanation": "I work at home.\n\nI work에 어제 배운 at home을 붙였어요. I'm at home.이라고만 하면 지금 어디 있는지가 전달돼요."
+          }
+        },
+        {
+          "id": "week-01-sun-back-3",
+          "type": "reflection",
+          "title": "기억 확인 · 목요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "‘먹다’는 eat, ‘저녁 식사’는 dinner예요. 집에서 저녁을 먹어요.",
+            "explanation": "I eat dinner at home.\n\nI eat → I eat dinner → I eat dinner at home. 어디에서 먹는지는 맨 뒤에 붙여요."
+          }
+        },
+        {
+          "id": "week-01-sun-back-4",
+          "type": "reflection",
+          "title": "기억 확인 · 금요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "퇴근 후에 집에서 저녁을 먹어요.",
+            "explanation": "I eat dinner at home after work.\n\n주인공 I → 행동 eat → 대상 dinner → 장소 at home → 시간 after work 순으로 만들었어요. 길면 I eat dinner at home.까지만 먼저 말하세요."
+          }
+        },
+        {
+          "id": "week-01-review-6",
+          "type": "reflection",
+          "title": "선택 복습 · 전에 배운 문장",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 배고파요. 저녁을 먹어요.\n3일 전 · 물을 마셔요.",
+            "explanation": "I'm hungry. I eat dinner.\n\nI drink water.\n\n위에서부터 같은 순서예요. 두 문장을 말해 보고 시간이 남으면 나머지도 해 보세요. 잊은 문장은 해설을 닫고 한 번만 다시 말하세요."
+          }
+        },
+        {
+          "id": "week-01-day-6",
+          "type": "text",
+          "title": "복습 예문 · 장면 떠올리기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "내 상태부터 말하고, 평소 하는 일을 뒤에 붙여요.\n\nI’m busy. I work at home.\n\n바빠요. 집에서 일해요. 첫 문장에는 상태를 이어 주는 am, 두 번째 문장에는 행동을 나타내는 work가 있어요."
+        },
+        {
+          "id": "week-01-core-6-0",
+          "type": "reflection",
+          "title": "내 말로 바꾸기 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "‘나는 회사에 있어요.’와 ‘나는 일해요.’를 구별해서 말하세요.",
+            "explanation": "I'm at work. I work.\n\nat work는 장소를 알려 주는 한 묶음, work 한 단어는 여기서 행동이에요."
+          }
+        },
+        {
+          "id": "week-01-core-6-1",
+          "type": "reflection",
+          "title": "내 말로 바꾸기 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "‘나는 피곤해요. 퇴근 후엔 집에서 쉬어요.’를 두 문장으로 만들어 보세요.",
+            "explanation": "I'm tired. I rest at home after work.\n\n말이 막혔다면 I rest.까지만 하고 at home과 after work를 차례로 붙이세요."
+          }
+        },
+        {
+          "id": "week-01-sun-part-2",
+          "type": "text",
+          "title": "2교시 · 오류 교정 15문제 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "각 문장에 한 군데씩 잘못된 부분이 있어요. 틀린 문장을 따라 읽기 전에 고칠 곳을 찾고, 바른 문장만 말해요. 15분 동안 풀고 5분은 헷갈린 규칙을 설명해요."
+        },
+        {
+          "id": "week-01-sun-fix-1",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 1 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I is busy today.",
+            "explanation": "I am busy today.\n\n나의 상태는 I am으로 시작해요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-2",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 2 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I are still tired.",
+            "explanation": "I am still tired.\n\nstill은 아직이에요. I와 맞는 am 뒤에 넣어요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-3",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 3 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I very happy today.",
+            "explanation": "I am very happy today.\n\nvery는 상태의 정도만 더해요. 동사 am도 있어야 해요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-4",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 4 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I at the station now.",
+            "explanation": "I am at the station now.\n\n장소 앞에 주어와 동사가 필요해요. 카페는 the cafe, 역은 the station이에요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-5",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 5 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I am to work today.",
+            "explanation": "I am at work today.\n\n있는 곳은 at으로 표시해요. to는 보통 이동 방향을 말해요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-6",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 6 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I am rest after dinner.",
+            "explanation": "I rest after dinner.\n\n쉬다는 rest 자체가 행동이라 평소에는 am 없이 써요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-7",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 7 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I am study English after work.",
+            "explanation": "I study English after work.\n\nstudy가 공부한다는 뜻의 동사예요. English는 공부할 대상이에요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-8",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 8 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I am drink tea at home.",
+            "explanation": "I drink tea at home.\n\n평소 마시는 것을 말하니 drink를 I 바로 뒤에 놓아요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-9",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 9 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I am eat breakfast at the cafe.",
+            "explanation": "I eat breakfast at the cafe.\n\neat 뒤에 식사 이름을 붙여요. lunch는 점심, breakfast는 아침이에요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-10",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 10 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I water drink after dinner.",
+            "explanation": "I drink water after dinner.\n\n동작부터 말하고 대상을 놓아요. before는 전에, after는 후에예요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-11",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 11 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I bread eat at work.",
+            "explanation": "I eat bread at work.\n\n‘먹다’ 뒤에 ‘무엇을’에 해당하는 bread를 붙여요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-12",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 12 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I am walk slowly after work.",
+            "explanation": "I walk slowly after work.\n\nslowly는 천천히라는 부사예요. 움직임은 walk가 맡아요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-13",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 13 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I study at home English after work.",
+            "explanation": "I study English at home after work.\n\nstudy 뒤에 대상 English를 먼저 붙이고 장소와 시간을 덧붙여요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-14",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 14 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I drink milk dinner after.",
+            "explanation": "I drink milk after dinner.\n\n저녁 식사 후에는 after dinner예요. after를 dinner 앞에 놓아요."
+          }
+        },
+        {
+          "id": "week-01-sun-fix-15",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 15 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I rest to home before dinner.",
+            "explanation": "I rest at home before dinner.\n\n집에서 쉬는 일상은 rest at home이라고 해요. at home을 묶어 읽어 보세요."
+          }
+        },
+        {
+          "id": "week-01-sun-part-3",
+          "type": "text",
+          "title": "3교시 · 새 영작 20문장 · 30분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "한 문장에 1분씩 써요. 매 다섯 문장 뒤에 2분씩 예문과 대조하고, 끝에 2분은 가장 어려운 문장을 다시 말해요. 오늘의 10문항 평가는 5교시에 따로 있어요."
+        },
+        {
+          "id": "week-01-sun-write-1",
+          "type": "reflection",
+          "title": "영작 1 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 준비됐어요 (ready)",
+            "explanation": "I am ready.\n\n형용사는 상태를 보여 줘요. I와 상태 사이에 am을 넣어요. very는 아주, still은 아직이에요.\n\n다시 말할 순서 · I / am / ready"
+          }
+        },
+        {
+          "id": "week-01-sun-write-2",
+          "type": "reflection",
+          "title": "영작 2 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 아주 배고파요",
+            "explanation": "I am very hungry.\n\n형용사는 상태를 보여 줘요. I와 상태 사이에 am을 넣어요. very는 아주, still은 아직이에요.\n\n다시 말할 순서 · I / am / very / hungry"
+          }
+        },
+        {
+          "id": "week-01-sun-write-3",
+          "type": "reflection",
+          "title": "영작 3 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 아직 배고파요",
+            "explanation": "I'm still hungry.\n\n형용사는 상태를 보여 줘요. I와 상태 사이에 am을 넣어요. very는 아주, still은 아직이에요.\n\n다시 말할 순서 · I'm / still / hungry"
+          }
+        },
+        {
+          "id": "week-01-sun-write-4",
+          "type": "reflection",
+          "title": "영작 4 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 오늘 바빠요",
+            "explanation": "I'm busy today.\n\n형용사는 상태를 보여 줘요. I와 상태 사이에 am을 넣어요. very는 아주, still은 아직이에요.\n\n다시 말할 순서 · I'm / busy / today"
+          }
+        },
+        {
+          "id": "week-01-sun-write-5",
+          "type": "reflection",
+          "title": "영작 5 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 지금 집에 있어요",
+            "explanation": "I'm at home now.\n\n있는 곳은 am 뒤에 at과 장소를 함께 붙여요. 집과 직장은 at home, at work로 묶으세요.\n\n다시 말할 순서 · I'm / at / home / now"
+          }
+        },
+        {
+          "id": "week-01-sun-write-6",
+          "type": "reflection",
+          "title": "영작 6 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 카페에 있어요 (at the cafe)",
+            "explanation": "I'm at the cafe.\n\n있는 곳은 am 뒤에 at과 장소를 함께 붙여요. 집과 직장은 at home, at work로 묶으세요.\n\n다시 말할 순서 · I'm / at / the / cafe"
+          }
+        },
+        {
+          "id": "week-01-sun-write-7",
+          "type": "reflection",
+          "title": "영작 7 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 아직 역에 있어요 (at the station)",
+            "explanation": "I'm still at the station.\n\n있는 곳은 am 뒤에 at과 장소를 함께 붙여요. 집과 직장은 at home, at work로 묶으세요.\n\n다시 말할 순서 · I'm / still / at / the / station"
+          }
+        },
+        {
+          "id": "week-01-sun-write-8",
+          "type": "reflection",
+          "title": "영작 8 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 카페에서 쉬어요",
+            "explanation": "I rest at the cafe.\n\n공부·휴식은 study, rest 자체가 동사예요. 평소 행동은 I 바로 뒤에 동사를 놓아요.\n\n다시 말할 순서 · I / rest / at / the / cafe"
+          }
+        },
+        {
+          "id": "week-01-sun-write-9",
+          "type": "reflection",
+          "title": "영작 9 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 카페에서 공부해요",
+            "explanation": "I study at the cafe.\n\n공부·휴식은 study, rest 자체가 동사예요. 평소 행동은 I 바로 뒤에 동사를 놓아요.\n\n다시 말할 순서 · I / study / at / the / cafe"
+          }
+        },
+        {
+          "id": "week-01-sun-write-10",
+          "type": "reflection",
+          "title": "영작 10 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 주스를 마셔요 (juice)",
+            "explanation": "I drink juice.\n\n무엇을 먹고 마시는지 동사 뒤에 붙여요. 식사 이름이나 음료를 일반적으로 말할 때는 보통 a를 붙이지 않아요.\n\n다시 말할 순서 · I / drink / juice"
+          }
+        },
+        {
+          "id": "week-01-sun-write-11",
+          "type": "reflection",
+          "title": "영작 11 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 밥을 먹어요 (rice 쌀밥)",
+            "explanation": "I eat rice.\n\n무엇을 먹고 마시는지 동사 뒤에 붙여요. 식사 이름이나 음료를 일반적으로 말할 때는 보통 a를 붙이지 않아요.\n\n다시 말할 순서 · I / eat / rice"
+          }
+        },
+        {
+          "id": "week-01-sun-write-12",
+          "type": "reflection",
+          "title": "영작 12 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 카페에서 아침을 먹어요",
+            "explanation": "I eat breakfast at the cafe.\n\n무엇을 먹고 마시는지 동사 뒤에 붙여요. 식사 이름이나 음료를 일반적으로 말할 때는 보통 a를 붙이지 않아요.\n\n다시 말할 순서 · I / eat / breakfast / at / the / cafe"
+          }
+        },
+        {
+          "id": "week-01-sun-write-13",
+          "type": "reflection",
+          "title": "영작 13 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 집에서 우유를 마셔요",
+            "explanation": "I drink milk at home.\n\n무엇을 먹고 마시는지 동사 뒤에 붙여요. 식사 이름이나 음료를 일반적으로 말할 때는 보통 a를 붙이지 않아요.\n\n다시 말할 순서 · I / drink / milk / at / home"
+          }
+        },
+        {
+          "id": "week-01-sun-write-14",
+          "type": "reflection",
+          "title": "영작 14 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 카페에서 영어를 공부해요",
+            "explanation": "I study English at the cafe.\n\n공부·휴식은 study, rest 자체가 동사예요. 평소 행동은 I 바로 뒤에 동사를 놓아요.\n\n다시 말할 순서 · I / study / English / at / the / cafe"
+          }
+        },
+        {
+          "id": "week-01-sun-write-15",
+          "type": "reflection",
+          "title": "영작 15 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 커피를 천천히 마셔요",
+            "explanation": "I drink coffee slowly.\n\nslowly는 천천히라는 뜻의 부사예요. 동사와 그 대상 뒤에 붙여 동작을 설명해요.\n\n다시 말할 순서 · I / drink / coffee / slowly"
+          }
+        },
+        {
+          "id": "week-01-sun-write-16",
+          "type": "reflection",
+          "title": "영작 16 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 퇴근 후에 책을 읽어요 (read books)",
+            "explanation": "I read books after work.\n\n동사와 대상을 먼저 말해요. 장소는 at, 전에는 before, 후에는 after를 써요. 시간을 맨 앞에 놓아도 좋아요.\n\n다시 말할 순서 · I / read / books / after / work"
+          }
+        },
+        {
+          "id": "week-01-sun-write-17",
+          "type": "reflection",
+          "title": "영작 17 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 일하기 전에 커피를 마셔요",
+            "explanation": "I drink coffee before work.\n\n동사와 대상을 먼저 말해요. 장소는 at, 전에는 before, 후에는 after를 써요. 시간을 맨 앞에 놓아도 좋아요.\n\n다시 말할 순서 · I / drink / coffee / before / work"
+          }
+        },
+        {
+          "id": "week-01-sun-write-18",
+          "type": "reflection",
+          "title": "영작 18 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 저녁 식사 후에 걸어요",
+            "explanation": "I walk after dinner.\n\n동사와 대상을 먼저 말해요. 장소는 at, 전에는 before, 후에는 after를 써요. 시간을 맨 앞에 놓아도 좋아요.\n\n다시 말할 순서 · I / walk / after / dinner"
+          }
+        },
+        {
+          "id": "week-01-sun-write-19",
+          "type": "reflection",
+          "title": "영작 19 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 퇴근 후에 카페에서 차를 마셔요",
+            "explanation": "I drink tea at the cafe after work.\n\n동사와 대상을 먼저 말해요. 장소는 at, 전에는 before, 후에는 after를 써요. 시간을 맨 앞에 놓아도 좋아요.\n\n다시 말할 순서 · I / drink / tea / at / the / cafe / after / work"
+          }
+        },
+        {
+          "id": "week-01-sun-write-20",
+          "type": "reflection",
+          "title": "영작 20 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 일하기 전에 집에서 아침을 먹어요",
+            "explanation": "I eat breakfast at home before work.\n\n동사와 대상을 먼저 말해요. 장소는 at, 전에는 before, 후에는 after를 써요. 시간을 맨 앞에 놓아도 좋아요.\n\n다시 말할 순서 · I / eat / breakfast / at / home / before / work"
+          }
+        },
+        {
+          "id": "week-01-sun-part-4",
+          "type": "text",
+          "title": "4교시 · 질문을 듣고 말하기 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "각 질문에 7분씩 써요. 먼저 듣고 혼자 답한 뒤 원문을 확인해요. 예시를 듣고 세부 정보를 하나 바꿔 다시 녹음하세요. 마지막 6분에는 두 질문에 연달아 답하고 내 녹음에서 주어와 동사를 들어요."
+        },
+        {
+          "id": "week-01-sun-speak-1",
+          "type": "reflection",
+          "title": "첫 질문",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "What do you do after work?",
+            "explanation": "I rest at home. I study English after dinner.\n\n퇴근 후 무엇을 하는지 두 가지로 나눠요. 장소와 시간이 각각 한 번씩 들리면 돼요."
+          }
+        },
+        {
+          "id": "week-01-sun-speak-2",
+          "type": "reflection",
+          "title": "두 번째 질문",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Where are you now? How do you feel?",
+            "explanation": "I'm at home. I'm a little tired.\n\n장소와 상태를 한 문장씩 말해요. a little은 ‘조금’이에요."
+          }
+        },
+        {
+          "id": "week-01-sun-part-5",
+          "type": "text",
+          "title": "5교시 · 주간 평가 10문장 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분은 해설을 닫고 모두 영작하세요. 괄호의 단어는 써도 돼요. 다음 5분은 뜻과 핵심 문법을 모두 살린 첫 답에만 1점씩 직접 매겨요. 줄임말과 자연스러운 다른 표현도 맞아요. 해설을 본 뒤 성공한 답은 따로 복습해요."
         },
         {
           "id": "week-01-test-1",
@@ -794,6 +2097,16 @@
           }
         },
         {
+          "id": "week-01-sun-part-6",
+          "type": "text",
+          "title": "6교시 · 오답 정리와 마무리 녹음 · 10분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "5분 동안 어려웠던 두 문장을 ‘내가 한 말 → 바꾼 말 → 이유’로 적어 보세요. 다 맞혔다면 단어를 바꿔 새 문장을 만들어요. 마지막 5분은 아래 녹음을 남기고 다음 공부를 정해요."
+        },
+        {
           "id": "week-01-core-6-2",
           "type": "reflection",
           "title": "마지막 5분 · 내 목소리로 확인하기",
@@ -815,55 +2128,6 @@
           ],
           "provenance": "supplement",
           "text": "8~10점이면 틀린 문장을 한 번씩 고치고 2권으로 가세요. 6~7점이면 내일 15분 동안 틀린 유형 두 가지를 복습하세요. 0~5점이면 결석 복구 학습부터 하고 가장 많이 틀린 요일을 다시 공부하세요.\n\n8점 미만이면 하루 뒤에 틀린 문장만 다시 말해요. 사람·장소·시간 중 하나를 바꿔서 스스로 만들면 그 번호에 1점을 더해요. 합계 8점이 되면 다음 권으로 가세요. 이 기준은 복습을 위한 것이고 오픽 등급을 예측하지 않아요."
-        },
-        {
-          "id": "week-01-day-6",
-          "type": "text",
-          "title": "선택 복습 · 막힌 날에만 보는 예문",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "text": "내 상태부터 말하고, 평소 하는 일을 뒤에 붙여요.\n\nI’m busy. I work at home.\n\n바빠요. 집에서 일해요. 첫 문장에는 상태를 이어 주는 am, 두 번째 문장에는 행동을 나타내는 work가 있어요."
-        },
-        {
-          "id": "week-01-core-6-0",
-          "type": "reflection",
-          "title": "선택 연습 1",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "reflection": {
-            "prompt": "‘나는 회사에 있어요.’와 ‘나는 일해요.’를 구별해서 말하세요.",
-            "explanation": "I'm at work. I work.\n\nat work는 장소를 알려 주는 한 묶음, work 한 단어는 여기서 행동이에요."
-          }
-        },
-        {
-          "id": "week-01-core-6-1",
-          "type": "reflection",
-          "title": "선택 연습 2",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "reflection": {
-            "prompt": "‘나는 피곤해요. 퇴근 후엔 집에서 쉬어요.’를 두 문장으로 만들어 보세요.",
-            "explanation": "I'm tired. I rest at home after work.\n\n말이 막혔다면 I rest.까지만 하고 at home과 after work를 차례로 붙이세요."
-          }
-        },
-        {
-          "id": "week-01-review-6",
-          "type": "reflection",
-          "title": "선택 복습 · 전에 배운 문장",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "reflection": {
-            "prompt": "1일 전 · 배고파요. 저녁을 먹어요.\n3일 전 · 물을 마셔요.",
-            "explanation": "I'm hungry. I eat dinner.\n\nI drink water.\n\n위에서부터 같은 순서예요. 두 문장을 말해 보고 시간이 남으면 나머지도 해 보세요. 잊은 문장은 해설을 닫고 한 번만 다시 말하세요."
-          }
         }
       ]
     },

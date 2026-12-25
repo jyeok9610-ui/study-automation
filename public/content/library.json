@@ -1,5 +1,5 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "subjects": [
     {
       "id": "japanese",
@@ -480,13 +480,13 @@
     },
     {
       "id": "opic-week-01",
-      "version": "4.1.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 첫 달 · 문법과 영작 기초",
       "title": "1권 · I am과 I work로 첫 문장 만들기",
       "subtitle": "1주차 · 주어와 동사, 형용사와 명사, 목적어와 부사",
       "level": "기초",
-      "minutes": 135,
+      "minutes": 315,
       "coverColor": "#355b80",
       "summary": "내 상태와 행동을 구분해 짧은 두 문장을 혼자 만듭니다. 예문을 쪼개 문법을 익히고, 틀린 문장을 고친 뒤 내 말로 바꿔요. 일요일에는 새 문장 10개로 확인해요.",
       "objectives": [
@@ -499,13 +499,13 @@
     },
     {
       "id": "opic-week-02",
-      "version": "4.1.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 첫 달 · 문법과 영작 기초",
       "title": "2권 · 아니라고 말하고 질문하기",
       "subtitle": "2주차 · be동사와 일반동사의 부정문·의문문, 3인칭 단수",
       "level": "기초",
-      "minutes": 135,
+      "minutes": 315,
       "coverColor": "#355b80",
       "summary": "상태와 행동에 맞춰 부정문을 쓰고 짧은 질문에 답합니다. 예문을 쪼개 문법을 익히고, 틀린 문장을 고친 뒤 내 말로 바꿔요. 일요일에는 새 문장 10개로 확인해요.",
       "objectives": [
@@ -520,13 +520,13 @@
     },
     {
       "id": "opic-week-03",
-      "version": "4.1.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 첫 달 · 문법과 영작 기초",
       "title": "3권 · 어제 한 일 말하기",
       "subtitle": "3주차 · 현재와 과거, 진행형, 미래 표현 맛보기",
       "level": "기초",
-      "minutes": 135,
+      "minutes": 315,
       "coverColor": "#355b80",
       "summary": "어제의 상태와 행동을 구별하고 일어난 순서를 말합니다. 예문을 쪼개 문법을 익히고, 틀린 문장을 고친 뒤 내 말로 바꿔요. 일요일에는 새 문장 10개로 확인해요.",
       "objectives": [
@@ -541,13 +541,13 @@
     },
     {
       "id": "opic-week-04",
-      "version": "4.1.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 첫 달 · 문법과 영작 기초",
       "title": "4권 · 이유와 계획으로 세 문장 잇기",
       "subtitle": "4주차 · 이유와 결과, 대조와 조건, 미래 계획, 관사와 전치사",
       "level": "기초",
-      "minutes": 135,
+      "minutes": 315,
       "coverColor": "#355b80",
       "summary": "평소의 일, 달라진 이유, 앞으로 할 일을 세 문장으로 말합니다. 예문을 쪼개 문법을 익히고, 틀린 문장을 고친 뒤 내 말로 바꿔요. 일요일에는 새 문장 10개로 확인해요.",
       "objectives": [
@@ -562,7 +562,7 @@
     },
     {
       "id": "opic-week-05",
-      "version": "3.0.1",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "5권 · 단골 가게를 발견한 날",
@@ -581,7 +581,7 @@
     },
     {
       "id": "opic-week-06",
-      "version": "3.0.1",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "6권 · 잘못 온 음식",
@@ -600,7 +600,7 @@
     },
     {
       "id": "opic-week-07",
-      "version": "3.0.1",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "7권 · 취미를 방해한 사건",
@@ -619,7 +619,7 @@
     },
     {
       "id": "opic-week-08",
-      "version": "3.0.1",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "8권 · 뜻밖에 즐거웠던 약속",
@@ -638,7 +638,7 @@
     },
     {
       "id": "opic-week-09",
-      "version": "3.0.1",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "9권 · 달라진 동네",
@@ -657,7 +657,7 @@
     },
     {
       "id": "opic-week-10",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "10권 · 음악을 듣는 방식",
@@ -676,7 +676,7 @@
     },
     {
       "id": "opic-week-11",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "11권 · 바뀐 여행 일정",
@@ -695,7 +695,7 @@
     },
     {
       "id": "opic-week-12",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "12권 · 비 오는 날의 휴가",
@@ -714,7 +714,7 @@
     },
     {
       "id": "opic-week-13",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "13권 · 한 장소의 세 시점",
@@ -733,7 +733,7 @@
     },
     {
       "id": "opic-week-14",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "14권 · 전화로 세 가지 묻기",
@@ -752,7 +752,7 @@
     },
     {
       "id": "opic-week-15",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "15권 · 호텔 예약 날짜 오류",
@@ -771,7 +771,7 @@
     },
     {
       "id": "opic-week-16",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "16권 · 고장 난 이어폰 교환",
@@ -790,7 +790,7 @@
     },
     {
       "id": "opic-week-17",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "17권 · 약속 변경과 비슷한 경험",
@@ -809,7 +809,7 @@
     },
     {
       "id": "opic-week-18",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "18권 · 배달 앱이 바꾼 저녁",
@@ -828,7 +828,7 @@
     },
     {
       "id": "opic-week-19",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "19권 · 동네 교통 문제",
@@ -847,7 +847,7 @@
     },
     {
       "id": "opic-week-20",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "20권 · 일과 취미의 균형",
@@ -866,7 +866,7 @@
     },
     {
       "id": "opic-week-21",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "21권 · 단어가 생각나지 않을 때",
@@ -885,7 +885,7 @@
     },
     {
       "id": "opic-week-22",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "22권 · 여행에서 기억나는 한 끼",
@@ -904,7 +904,7 @@
     },
     {
       "id": "opic-week-23",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "23권 · 원인과 해결",
@@ -923,7 +923,7 @@
     },
     {
       "id": "opic-week-24",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "24권 · 다음에는 다르게",
@@ -942,7 +942,7 @@
     },
     {
       "id": "opic-week-25",
-      "version": "3.0.0",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "25권 · 첫 제안이 거절되면",
@@ -961,7 +961,7 @@
     },
     {
       "id": "opic-week-26",
-      "version": "3.0.1",
+      "version": "5.0.0",
       "subject": "english",
       "section": "오픽 말하기 · 26주 과정",
       "title": "26권 · 새로운 이야기",

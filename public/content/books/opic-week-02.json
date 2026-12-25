@@ -1,12 +1,12 @@
 {
   "id": "opic-week-02",
-  "version": "4.1.0",
+  "version": "5.0.0",
   "subject": "english",
   "section": "오픽 첫 달 · 문법과 영작 기초",
   "title": "2권 · 아니라고 말하고 질문하기",
   "subtitle": "2주차 · be동사와 일반동사의 부정문·의문문, 3인칭 단수",
   "level": "기초",
-  "minutes": 135,
+  "minutes": 315,
   "coverColor": "#355b80",
   "summary": "상태와 행동에 맞춰 부정문을 쓰고 짧은 질문에 답합니다. 예문을 쪼개 문법을 익히고, 틀린 문장을 고친 뒤 내 말로 바꿔요. 일요일에는 새 문장 10개로 확인해요.",
   "objectives": [
@@ -38,7 +38,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "상태와 행동에 맞춰 부정문을 쓰고 짧은 질문에 답합니다.\n\n이번 주에는 be동사와 일반동사의 부정문·의문문, 3인칭 단수를 배워요. 앞 권의 마지막 녹음에서 막혔다면 그 권의 결석 복구 학습으로 먼저 돌아가세요.\n\n평일은 15분, 야근한 날은 3분, 토요일과 일요일은 각각 30분이에요. 가이드와 복귀 시간도 여기에 포함돼요."
+          "text": "상태와 행동에 맞춰 부정문을 쓰고 짧은 질문에 답합니다.\n\n이번 주에는 be동사와 일반동사의 부정문·의문문, 3인칭 단수를 배워요. 앞 권의 마지막 녹음에서 막혔다면 그 권의 결석 복구 학습으로 먼저 돌아가세요.\n\n평일은 15분, 야근한 날은 3분, 토요일과 일요일은 각각 120분이에요. 가이드와 복귀 시간도 여기에 포함돼요."
         },
         {
           "id": "week-02-guide-week",
@@ -48,7 +48,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "월요일 · 누구 이야기인지에 따라 am, are, is 고르기\n\n화요일 · 상태를 부정하는 not\n\n수요일 · 상태나 장소 묻기\n\n목요일 · 하지 않는 행동 말하기\n\n금요일 · 행동을 묻는 Do you\n\n토요일 · 그 사람의 습관 · works와 does\n\n일요일 · 새 문장 10개와 내 이야기"
+          "text": "월요일 · 누구 이야기인지에 따라 am, are, is 고르기\n\n화요일 · 상태를 부정하는 not\n\n수요일 · 상태나 장소 묻기\n\n목요일 · 하지 않는 행동 말하기\n\n금요일 · 행동을 묻는 Do you\n\n토요일 · 그 사람의 습관 · works와 does\n\n일요일 · 누적 복습과 영작 평가"
         },
         {
           "id": "week-02-guide-plan",
@@ -58,7 +58,7 @@
             "practice"
           ],
           "provenance": "supplement",
-          "text": "월요일부터 토요일까지는 예문을 한 번 듣고, 문법 설명을 읽고, 틀린 문장에 무엇이 빠지거나 더 들어갔는지 짚어 보세요. 예문을 가린 뒤 세 문제를 직접 풀어요. ‘직접 써 보기’에 적거나 소리 내어 말해도 돼요. 해설을 닫고 한 번 더 말하세요. 연습 칸의 글은 페이지를 떠나면 지워져요.\n\n일요일은 처음 보는 조합 10개로 시작해요. 답을 먼저 보지 말고 10개를 모두 시도한 다음 예시와 비교하세요. 8개 이상 혼자 만들었으면 다음 권으로 가세요. 부족하면 틀린 문항 아래에 적힌 요일만 다시 보면 돼요. 점수는 직접 세고, 녹음은 휴대폰 녹음 앱으로 해요."
+          "text": "월요일부터 금요일까지는 예문을 한 번 듣고, 문법 설명을 읽고, 틀린 문장에 무엇이 빠지거나 더 들어갔는지 짚어 보세요. 예문을 가린 뒤 세 문제를 직접 풀어요. ‘직접 써 보기’에 적거나 소리 내어 말해도 돼요. 해설을 닫고 한 번 더 말하세요. 연습 칸의 글은 페이지를 떠나면 지워져요.\n\n토요일은 문법 적용 15문제와 영작 20문장, 듣기까지 연습해요. 일요일은 오류 15개를 고치고 영작 20문장과 말하기를 한 뒤 처음 보는 조합 10개로 평가해요. 답을 먼저 보지 말고 10개를 모두 시도한 다음 예시와 비교하세요. 8개 이상 혼자 만들었으면 다음 권으로 가세요. 부족하면 틀린 문항 아래에 적힌 요일만 다시 보면 돼요. 점수는 직접 세고, 녹음은 휴대폰 녹음 앱으로 해요."
         }
       ]
     },
@@ -566,17 +566,115 @@
       "id": "sat",
       "title": "토요일 · 그 사람의 습관 · works와 does",
       "goal": "저는 집에서 일해요. 제 친구도 집에서 일해요.",
-      "minutes": 30,
+      "minutes": 120,
       "blocks": [
         {
           "id": "week-02-guide-5",
           "type": "text",
-          "title": "오늘의 30분",
+          "title": "토요일 · 120분",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
-          "text": "10분 동안 예문과 문법을 읽고 틀린 문장을 고쳐요. 10분은 아래 세 문제를 직접 쓰고 해설과 비교해요. 마지막 10분은 복습 한 문장과 내 생활에 맞춘 문장을 휴대폰에 녹음하고 다시 들어요."
+          "text": "평일 복습 20분 → 문법 수업 30분 → 문법 적용 20분 → 영작 30분 → 듣기 20분. 60분만 가능하면 1교시와 2교시 뒤에 5교시 첫 세 문장을 연습하세요.\n\n시간은 연습 기준이에요. 수업 순서에서 원하는 교시로 이동할 수 있어요. 녹음은 휴대폰 녹음 앱으로 하세요. 연습 칸은 페이지를 나가면 비워져요."
+        },
+        {
+          "id": "week-02-sat-part-1",
+          "type": "text",
+          "title": "1교시 · 월~금 다시 꺼내기 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "평일 문제를 요일마다 3분씩 풀어요. 먼저 말하고 해설과 비교한 다음, 한 단어를 바꿔 한 번 더 말하세요. 남은 5분은 마지막 복습 카드에서 막힌 답을 골라 가리고 말해요."
+        },
+        {
+          "id": "week-02-sat-back-0",
+          "type": "reflection",
+          "title": "기억 확인 · 월요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "제 친구는 집에 있어요. ‘제 친구’는 my friend예요.",
+            "explanation": "My friend is at home.\n\n친구 한 명을 가리키니 is를 붙여요. my는 ‘나의’이고 문장의 주인공은 친구예요."
+          }
+        },
+        {
+          "id": "week-02-sat-back-1",
+          "type": "reflection",
+          "title": "기억 확인 · 화요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "제 친구는 바쁘지 않아요. my friend와 busy를 써 보세요.",
+            "explanation": "My friend isn't busy.\n\nMy friend is busy.에 not을 넣은 뒤 is not을 isn't로 줄였어요."
+          }
+        },
+        {
+          "id": "week-02-sat-back-2",
+          "type": "reflection",
+          "title": "기억 확인 · 수요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "‘네 친구’는 your friend예요. 친구가 피곤한지 물어보세요.",
+            "explanation": "Is your friend tired?\n\nYour friend is tired.에서 is를 맨 앞으로 옮겼어요. your friend는 둘로 쪼개지 않아요."
+          }
+        },
+        {
+          "id": "week-02-sat-back-3",
+          "type": "reflection",
+          "title": "기억 확인 · 목요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "집에서 일하지 않아요.",
+            "explanation": "I don't work at home.\n\nwork가 행동이에요. I am not at home.은 집에 없다는 뜻이라서 전달하는 정보가 달라요."
+          }
+        },
+        {
+          "id": "week-02-sat-back-4",
+          "type": "reflection",
+          "title": "기억 확인 · 금요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "“퇴근 후에 쉬세요?”라고 물은 다음 그렇다고 답하세요.",
+            "explanation": "Do you rest after work? Yes, I do.\n\nDo로 물었으니 짧게 답할 때도 do를 써요."
+          }
+        },
+        {
+          "id": "week-02-review-5",
+          "type": "reflection",
+          "title": "기억 확인 · 먼저 두 문장만",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 집에서 일하나요?\n3일 전 · 집에 있나요?\n7일 전 · 배고파요. 저녁을 먹어요.",
+            "explanation": "Do you work at home?\n\nAre you at home?\n\nI'm hungry. I eat dinner.\n\n위에서부터 같은 순서예요. 두 문장을 말해 보고 시간이 남으면 나머지도 해 보세요. 잊은 문장은 해설을 닫고 한 번만 다시 말하세요."
+          }
+        },
+        {
+          "id": "week-02-sat-part-2",
+          "type": "text",
+          "title": "2교시 · 예문을 쪼개서 문법 익히기 · 30분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "처음 10분은 예문의 뜻을 읽고 주어와 동사를 짚어요. 다음 10분은 두 장면을 소리 내 비교하세요. 마지막 10분은 아래 세 문제를 풀고, 틀린 이유를 쉬운 말로 설명하세요."
         },
         {
           "id": "week-02-day-5",
@@ -607,6 +705,16 @@
           ],
           "provenance": "supplement",
           "text": "고치기 · Does she drinks tea? → Does she drink tea?\n\n동사 두 곳에 표시하지 않아요. ‘그녀는 퇴근 후에 공부하지 않아요’에서 studies도 원형으로 돌려 보세요.\n\nShe doesn't study after work."
+        },
+        {
+          "id": "week-02-sat-zoom",
+          "type": "text",
+          "title": "질문에서 왜 s가 사라질까요?",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "She works at home. Does she work at home?\n\n그녀는 집에서 일해요. 집에서 일하나요? 질문에서는 Does가 한 사람의 현재라는 표시를 맡아요. works의 s는 빠져요. 주어를 they로 바꾸면 They work, Do they work로 시작해요.\n\nIs he at home? Does he study at home?\n\n그는 집에 있나요? 그는 집에서 공부하나요? 원래 문장으로 돌리면 He is, He studies로 시작해요. 같은 장소에서도 동사를 골라 질문을 달리할 수 있어요."
         },
         {
           "id": "week-02-core-5-0",
@@ -648,35 +756,1230 @@
           }
         },
         {
-          "id": "week-02-review-5",
+          "id": "week-02-sat-part-3",
+          "type": "text",
+          "title": "3교시 · 문법 적용 15문제 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "한 문제에 1분씩 두 보기 중 하나를 골라 문장 전체를 말해요. ‘생략’은 빈칸에 아무 말도 넣지 않는다는 뜻이에요. 마지막 5분은 망설인 세 문장을 해설 없이 다시 해요."
+        },
+        {
+          "id": "week-02-sat-choose-1",
           "type": "reflection",
-          "title": "기억 확인 · 먼저 두 문장만",
+          "title": "문법 적용 1 / 15",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
           "reflection": {
-            "prompt": "1일 전 · 집에서 일하나요?\n3일 전 · 집에 있나요?\n7일 전 · 배고파요. 저녁을 먹어요.",
-            "explanation": "Do you work at home?\n\nAre you at home?\n\nI'm hungry. I eat dinner.\n\n위에서부터 같은 순서예요. 두 문장을 말해 보고 시간이 남으면 나머지도 해 보세요. 잊은 문장은 해설을 닫고 한 번만 다시 말하세요."
+            "prompt": "빈칸을 채우세요 · He ___ ready now.\n보기 · are / is",
+            "explanation": "He is ready now.\n\n한 사람을 대신하는 he와 she에는 is를 써요. ready는 준비된 상태예요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-2",
+          "type": "reflection",
+          "title": "문법 적용 2 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · They ___ at the cafe.\n보기 · is / are",
+            "explanation": "They are at the cafe.\n\n여러 명인 they와 we에는 are가 맞아요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-3",
+          "type": "reflection",
+          "title": "문법 적용 3 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · My friend ___ at work now.\n보기 · is / am",
+            "explanation": "My friend is at work now.\n\nmy가 있어도 주인공은 친구나 형제 한 명이에요. 그래서 is예요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-4",
+          "type": "reflection",
+          "title": "문법 적용 4 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · We ___ thirsty.\n보기 · do not / are not",
+            "explanation": "We are not thirsty.\n\nthirsty는 상태예요. are 뒤에 not을 둬요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-5",
+          "type": "reflection",
+          "title": "문법 적용 5 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · She ___ at the station.\n보기 · isn't / doesn't",
+            "explanation": "She isn't at the station.\n\n어디에 있는지를 부정해요. is not을 줄여서 쓰세요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-6",
+          "type": "reflection",
+          "title": "문법 적용 6 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · ___ you ready now?\n보기 · Do / Are",
+            "explanation": "Are you ready now?\n\n상태를 나타내는 형용사가 있으니 You are의 are를 앞으로 옮겨요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-7",
+          "type": "reflection",
+          "title": "문법 적용 7 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · ___ your friend at work now?\n보기 · Does / Is",
+            "explanation": "Is your friend at work now?\n\n친구 한 사람의 위치를 물으니 Is로 시작해요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-8",
+          "type": "reflection",
+          "title": "문법 적용 8 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · They ___ study at the cafe.\n보기 · don't / aren't",
+            "explanation": "They don't study at the cafe.\n\n일반동사 study 앞에 do not을 줄여 넣어요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-9",
+          "type": "reflection",
+          "title": "문법 적용 9 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · I ___ eat bread at work.\n보기 · am not / don't",
+            "explanation": "I don't eat bread at work.\n\n먹는 습관을 부정하니 don't 뒤에 eat를 그대로 둬요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-10",
+          "type": "reflection",
+          "title": "문법 적용 10 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · ___ you walk before work?\n보기 · Do / Are",
+            "explanation": "Do you walk before work?\n\n걷는 행동에 대해 물어봐요. Do를 앞으로 보내고 walk는 그대로 써요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-11",
+          "type": "reflection",
+          "title": "문법 적용 11 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · ___ they eat here?\n보기 · Does / Do",
+            "explanation": "Do they eat here?\n\n여러 명에게 묻는 현재 질문은 Do로 시작해요. here는 여기에서예요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-12",
+          "type": "reflection",
+          "title": "문법 적용 12 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · She ___ tea at work.\n보기 · drink / drinks",
+            "explanation": "She drinks tea at work.\n\n한 사람의 습관이라 drink 끝에 s를 붙여요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-13",
+          "type": "reflection",
+          "title": "문법 적용 13 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · My friend ___ at night.\n보기 · studies / study",
+            "explanation": "My friend studies at night.\n\nstudy의 y를 i로 바꿔 es를 붙여요. at night는 밤에예요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-14",
+          "type": "reflection",
+          "title": "문법 적용 14 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · He doesn't ___ bread at home.\n보기 · eats / eat",
+            "explanation": "He doesn't eat bread at home.\n\ndoesn't가 이미 주어에 맞춰 바뀌었으니 eat는 원형이에요."
+          }
+        },
+        {
+          "id": "week-02-sat-choose-15",
+          "type": "reflection",
+          "title": "문법 적용 15 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "빈칸을 채우세요 · Does she ___ at the cafe?\n보기 · study / studies",
+            "explanation": "Does she study at the cafe?\n\nDoes 뒤에서는 study를 원형으로 돌려요."
+          }
+        },
+        {
+          "id": "week-02-sat-part-4",
+          "type": "text",
+          "title": "4교시 · 단계별 영작 20문장 · 30분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "다섯 문장씩 7분을 써요. 처음에는 조각을 맞추고, 다음은 첫 단어만 보고, 나머지는 한국어부터 시작하세요. 2분은 제일 오래 걸린 한 문장을 안 보고 말해요."
+        },
+        {
+          "id": "week-02-sat-write-1",
+          "type": "reflection",
+          "title": "영작 1 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 준비됐어요 (ready)\n조각 · ready / I'm",
+            "explanation": "I'm ready.\n\nI am, 한 사람은 he 또는 she와 is, 여럿은 we 또는 they와 are예요. 줄여 말해도 돼요.\n\n다시 말할 순서 · I'm / ready"
+          }
+        },
+        {
+          "id": "week-02-sat-write-2",
+          "type": "reflection",
+          "title": "영작 2 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그는 집에 있어요\n조각 · home / at / is / He",
+            "explanation": "He is at home.\n\nI am, 한 사람은 he 또는 she와 is, 여럿은 we 또는 they와 are예요. 줄여 말해도 돼요.\n\n다시 말할 순서 · He / is / at / home"
+          }
+        },
+        {
+          "id": "week-02-sat-write-3",
+          "type": "reflection",
+          "title": "영작 3 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "내 친구들은 회사에 있어요\n조각 · work / at / are / friends / My",
+            "explanation": "My friends are at work.\n\nI am, 한 사람은 he 또는 she와 is, 여럿은 we 또는 they와 are예요. 줄여 말해도 돼요.\n\n다시 말할 순서 · My / friends / are / at / work"
+          }
+        },
+        {
+          "id": "week-02-sat-write-4",
+          "type": "reflection",
+          "title": "영작 4 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그들은 피곤해요\n조각 · tired / are / They",
+            "explanation": "They are tired.\n\nI am, 한 사람은 he 또는 she와 is, 여럿은 we 또는 they와 are예요. 줄여 말해도 돼요.\n\n다시 말할 순서 · They / are / tired"
+          }
+        },
+        {
+          "id": "week-02-sat-write-5",
+          "type": "reflection",
+          "title": "영작 5 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "저는 배고프지 않아요\n조각 · hungry / not / I'm",
+            "explanation": "I'm not hungry.\n\n상태나 위치를 부정할 때는 be동사 뒤에 not을 둬요. 물어볼 때는 be동사를 주어 앞으로 옮겨요.\n\n다시 말할 순서 · I'm / not / hungry"
+          }
+        },
+        {
+          "id": "week-02-sat-write-6",
+          "type": "reflection",
+          "title": "영작 6 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그는 바쁘지 않아요\n첫 단어 · He",
+            "explanation": "He isn't busy.\n\n상태나 위치를 부정할 때는 be동사 뒤에 not을 둬요. 물어볼 때는 be동사를 주어 앞으로 옮겨요.\n\n다시 말할 순서 · He / isn't / busy"
+          }
+        },
+        {
+          "id": "week-02-sat-write-7",
+          "type": "reflection",
+          "title": "영작 7 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "너는 배고프니?\n첫 단어 · Are",
+            "explanation": "Are you hungry?\n\n상태나 위치를 부정할 때는 be동사 뒤에 not을 둬요. 물어볼 때는 be동사를 주어 앞으로 옮겨요.\n\n다시 말할 순서 · Are / you / hungry"
+          }
+        },
+        {
+          "id": "week-02-sat-write-8",
+          "type": "reflection",
+          "title": "영작 8 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그는 회사에 있나요?\n첫 단어 · Is",
+            "explanation": "Is he at work?\n\n상태나 위치를 부정할 때는 be동사 뒤에 not을 둬요. 물어볼 때는 be동사를 주어 앞으로 옮겨요.\n\n다시 말할 순서 · Is / he / at / work"
+          }
+        },
+        {
+          "id": "week-02-sat-write-9",
+          "type": "reflection",
+          "title": "영작 9 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "네 친구는 카페에 있나요? (at the cafe)\n첫 단어 · Is",
+            "explanation": "Is your friend at the cafe?\n\n상태나 위치를 부정할 때는 be동사 뒤에 not을 둬요. 물어볼 때는 be동사를 주어 앞으로 옮겨요.\n\n다시 말할 순서 · Is / your / friend / at / the / cafe"
+          }
+        },
+        {
+          "id": "week-02-sat-write-10",
+          "type": "reflection",
+          "title": "영작 10 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 집에서 차를 마시지 않아요\n첫 단어 · I",
+            "explanation": "I don't drink tea at home.\n\n나 또는 여러 사람의 평소 행동은 do로 물어보고 don’t로 부정해요. 그 뒤에는 동사원형을 놓아요.\n\n다시 말할 순서 · I / don't / drink / tea / at / home"
+          }
+        },
+        {
+          "id": "week-02-sat-write-11",
+          "type": "reflection",
+          "title": "영작 11 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "우리는 회사에서 저녁을 먹지 않아요",
+            "explanation": "We don't eat dinner at work.\n\n나 또는 여러 사람의 평소 행동은 do로 물어보고 don’t로 부정해요. 그 뒤에는 동사원형을 놓아요.\n\n다시 말할 순서 · We / don't / eat / dinner / at / work"
+          }
+        },
+        {
+          "id": "week-02-sat-write-12",
+          "type": "reflection",
+          "title": "영작 12 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "너는 집에서 영어를 공부하니?",
+            "explanation": "Do you study English at home?\n\n나 또는 여러 사람의 평소 행동은 do로 물어보고 don’t로 부정해요. 그 뒤에는 동사원형을 놓아요.\n\n다시 말할 순서 · Do / you / study / English / at / home"
+          }
+        },
+        {
+          "id": "week-02-sat-write-13",
+          "type": "reflection",
+          "title": "영작 13 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그들은 집에서 쉬나요?",
+            "explanation": "Do they rest at home?\n\n나 또는 여러 사람의 평소 행동은 do로 물어보고 don’t로 부정해요. 그 뒤에는 동사원형을 놓아요.\n\n다시 말할 순서 · Do / they / rest / at / home"
+          }
+        },
+        {
+          "id": "week-02-sat-write-14",
+          "type": "reflection",
+          "title": "영작 14 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그녀는 물을 마셔요",
+            "explanation": "She drinks water.\n\n한 사람의 습관이면 동사에 s를 붙여요. study는 studies가 돼요.\n\n다시 말할 순서 · She / drinks / water"
+          }
+        },
+        {
+          "id": "week-02-sat-write-15",
+          "type": "reflection",
+          "title": "영작 15 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그는 집에서 공부해요",
+            "explanation": "He studies at home.\n\n한 사람의 습관이면 동사에 s를 붙여요. study는 studies가 돼요.\n\n다시 말할 순서 · He / studies / at / home"
+          }
+        },
+        {
+          "id": "week-02-sat-write-16",
+          "type": "reflection",
+          "title": "영작 16 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "내 친구는 퇴근 후에 걸어요",
+            "explanation": "My friend walks after work.\n\n한 사람의 습관이면 동사에 s를 붙여요. study는 studies가 돼요.\n\n다시 말할 순서 · My / friend / walks / after / work"
+          }
+        },
+        {
+          "id": "week-02-sat-write-17",
+          "type": "reflection",
+          "title": "영작 17 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그는 퇴근 후에 공부하지 않아요",
+            "explanation": "He doesn't study after work.\n\n한 사람의 행동을 묻거나 부정하면 does 또는 doesn’t가 변화를 맡아요. 그 뒤 동사는 원형으로 돌아가요.\n\n다시 말할 순서 · He / doesn't / study / after / work"
+          }
+        },
+        {
+          "id": "week-02-sat-write-18",
+          "type": "reflection",
+          "title": "영작 18 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "내 친구는 차를 마시지 않아요",
+            "explanation": "My friend doesn't drink tea.\n\n한 사람의 행동을 묻거나 부정하면 does 또는 doesn’t가 변화를 맡아요. 그 뒤 동사는 원형으로 돌아가요.\n\n다시 말할 순서 · My / friend / doesn't / drink / tea"
+          }
+        },
+        {
+          "id": "week-02-sat-write-19",
+          "type": "reflection",
+          "title": "영작 19 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그녀는 집에서 저녁을 먹나요?",
+            "explanation": "Does she eat dinner at home?\n\n한 사람의 행동을 묻거나 부정하면 does 또는 doesn’t가 변화를 맡아요. 그 뒤 동사는 원형으로 돌아가요.\n\n다시 말할 순서 · Does / she / eat / dinner / at / home"
+          }
+        },
+        {
+          "id": "week-02-sat-write-20",
+          "type": "reflection",
+          "title": "영작 20 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그는 저녁 식사 후에 공부하나요?",
+            "explanation": "Does he study after dinner?\n\n한 사람의 행동을 묻거나 부정하면 does 또는 doesn’t가 변화를 맡아요. 그 뒤 동사는 원형으로 돌아가요.\n\n다시 말할 순서 · Does / he / study / after / dinner"
+          }
+        },
+        {
+          "id": "week-02-sat-part-5",
+          "type": "text",
+          "title": "5교시 · 듣고 따라 말하기 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "한 문장에 3분씩 연습해요. ① 원문을 덮고 두 번 듣기 ② 놓친 말 짚기 ③ 한 덩어리씩 따라 읽기 ④ 화면 없이 녹음하기. 소리가 지원되지 않으면 원문을 천천히 읽어 녹음하고 그 녹음을 들으세요. 마지막 2분은 처음과 끝 녹음을 비교해요."
+        },
+        {
+          "id": "week-02-sat-listen-0",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 1 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "She works at home. Does she work at home?",
+            "explanation": "She works at home. Does she work at home?\n\n그녀는 집에서 일해요. 집에서 일하나요? 질문에서는 Does가 한 사람의 현재라는 표시를 맡아요. works의 s는 빠져요. 주어를 they로 바꾸면 They work, Do they work로 시작해요."
+          }
+        },
+        {
+          "id": "week-02-sat-listen-1",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 2 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Is he at home? Does he study at home?",
+            "explanation": "Is he at home? Does he study at home?\n\n그는 집에 있나요? 그는 집에서 공부하나요? 원래 문장으로 돌리면 He is, He studies로 시작해요. 같은 장소에서도 동사를 골라 질문을 달리할 수 있어요."
+          }
+        },
+        {
+          "id": "week-02-sat-listen-2",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 3 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "My friends are at work.",
+            "explanation": "My friends are at work.\n\n내 친구들은 회사에 있어요 · 동사를 찾고, 단어 한 곳만 바꾼 뒤 다시 말해 보세요."
+          }
+        },
+        {
+          "id": "week-02-sat-listen-3",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 4 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Are you hungry?",
+            "explanation": "Are you hungry?\n\n너는 배고프니? · 동사를 찾고, 단어 한 곳만 바꾼 뒤 다시 말해 보세요."
+          }
+        },
+        {
+          "id": "week-02-sat-listen-4",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 5 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Do they rest at home?",
+            "explanation": "Do they rest at home?\n\n그들은 집에서 쉬나요? · 동사를 찾고, 단어 한 곳만 바꾼 뒤 다시 말해 보세요."
+          }
+        },
+        {
+          "id": "week-02-sat-listen-5",
+          "type": "reflection",
+          "title": "듣고 따라 말하기 6 / 6",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Does she eat dinner at home?",
+            "explanation": "Does she eat dinner at home?\n\n그녀는 집에서 저녁을 먹나요? · 동사를 찾고, 단어 한 곳만 바꾼 뒤 다시 말해 보세요."
           }
         }
       ]
     },
     {
       "id": "sun",
-      "title": "일요일 · 새 문장 10개와 내 이야기",
+      "title": "일요일 · 누적 복습과 영작 평가",
       "goal": "해설 없이 영작한 문장을 점검하고 내 말로 녹음하기",
-      "minutes": 30,
+      "minutes": 120,
       "blocks": [
         {
           "id": "week-02-guide-6",
           "type": "text",
-          "title": "오늘의 30분 · 해설은 열 문장 뒤에",
+          "title": "일요일 · 120분",
           "sourceIds": [
             "practice"
           ],
           "provenance": "supplement",
-          "text": "처음 15분은 각 문항의 한국어를 영어로 바꿔요. 괄호 안 단어는 써도 돼요. 직접 써 보거나 휴대폰에 1번부터 차례로 녹음하세요. 막히면 번호를 적고 넘어가세요.\n\n다음 10분은 ‘예시와 해설 보기’를 열어 직접 채점해요. 첫 시도에 뜻과 핵심 문법을 모두 살렸다면 1점이에요. 자연스러운 다른 표현이나 줄임말도 맞아요. 답을 본 뒤 만든 문장은 0점으로 두고 다시 말하세요. 마지막 5분은 내 이야기로 녹음해요."
+          "text": "누적 복습 20분 → 오답 교정 20분 → 새 영작 30분 → 말하기 20분 → 평가 20분 → 오답 정리 10분. 60분만 가능하면 1교시와 4·5교시를 먼저 하고 틀린 것 하나를 다음 공부 첫머리에 고치세요.\n\n시간은 연습 기준이에요. 수업 순서에서 원하는 교시로 이동할 수 있어요. 녹음은 휴대폰 녹음 앱으로 하세요. 연습 칸은 페이지를 나가면 비워져요."
+        },
+        {
+          "id": "week-02-sun-part-1",
+          "type": "text",
+          "title": "1교시 · 누적 복습 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "요일별 다섯 문제를 2분씩 풀고, 5분은 아래 간격 복습에서 먼저 두 문장을 말하세요. 마지막 5분에는 복습 예문을 가리고 두 문제 중 어려운 것을 내 이야기로 바꿔요."
+        },
+        {
+          "id": "week-02-sun-back-0",
+          "type": "reflection",
+          "title": "기억 확인 · 월요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 바빠요. 내 친구는 피곤해요.",
+            "explanation": "I'm busy. My friend is tired.\n\n나를 말할 땐 am, 친구 한 명을 말할 땐 is로 바꿨어요."
+          }
+        },
+        {
+          "id": "week-02-sun-back-1",
+          "type": "reflection",
+          "title": "기억 확인 · 화요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "지금은 집에 없어요. 회사에 있어요. 지금은 now예요.",
+            "explanation": "I'm not at home now. I'm at work.\n\n첫 문장에서만 not이 필요해요. now를 문장 맨 뒤에 붙였어요."
+          }
+        },
+        {
+          "id": "week-02-sun-back-2",
+          "type": "reflection",
+          "title": "기억 확인 · 수요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "“집에 있어요?”라고 묻고 “아니요, 회사에 있어요”라고 스스로 답해 보세요.",
+            "explanation": "Are you at home? No, I'm not. I'm at work.\n\n질문에서 you, 대답에서는 I로 주인공이 바뀌었는지 들어 보세요."
+          }
+        },
+        {
+          "id": "week-02-sun-back-3",
+          "type": "reflection",
+          "title": "기억 확인 · 목요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "저는 피곤하지 않아요. 퇴근 후에 쉬지 않아요.",
+            "explanation": "I'm not tired. I don't rest after work.\n\n피곤한 상태에는 am not, 쉬는 행동에는 don't rest를 골랐는지 확인하세요."
+          }
+        },
+        {
+          "id": "week-02-sun-back-4",
+          "type": "reflection",
+          "title": "기억 확인 · 금요일",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "“집에서 저녁을 먹어요?”라고 묻고 “아니요, 회사에서 먹어요”라고 답하세요.",
+            "explanation": "Do you eat dinner at home? No, I don't. I eat dinner at work.\n\n두 번째 대답에서 장소를 바꿨어요. 짧은 대답 뒤에 실제 행동을 한 문장 더 말해 봐요."
+          }
+        },
+        {
+          "id": "week-02-review-6",
+          "type": "reflection",
+          "title": "선택 복습 · 전에 배운 문장",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "1일 전 · 친구는 물을 마셔요.\n3일 전 · 커피를 마시지 않아요.\n7일 전 · 바빠요. 집에서 일해요.",
+            "explanation": "My friend drinks water.\n\nI don't drink coffee.\n\nI'm busy. I work at home.\n\n위에서부터 같은 순서예요. 두 문장을 말해 보고 시간이 남으면 나머지도 해 보세요. 잊은 문장은 해설을 닫고 한 번만 다시 말하세요."
+          }
+        },
+        {
+          "id": "week-02-day-6",
+          "type": "text",
+          "title": "복습 예문 · 장면 떠올리기",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "집에 있는지 물어볼 때와 집에서 일하는지 물어볼 때의 시작을 골라 봐요. 한 번은 질문하는 사람, 한 번은 대답하는 사람 역할을 해 보세요.\n\nAre you at home? Yes, I am. Do you work at home? No, I don't.\n\n지금 집에 있어요? 네. 집에서 일하세요? 아니요.\n\n지금 있는 곳과 평소 일하는 곳은 다를 수 있어요. 질문에 어떤 정보를 담을지 먼저 결정하세요."
+        },
+        {
+          "id": "week-02-core-6-0",
+          "type": "reflection",
+          "title": "내 말로 바꾸기 1",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "“바빠요?” “아니요.”를 말하세요.",
+            "explanation": "Are you busy? No, I'm not.\n\nbusy가 상태라 are로 묻고 am으로 답해요."
+          }
+        },
+        {
+          "id": "week-02-core-6-1",
+          "type": "reflection",
+          "title": "내 말로 바꾸기 2",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "“커피 마셔요?” “아니요, 물을 마셔요.”를 말하세요.",
+            "explanation": "Do you drink coffee? No, I don't. I drink water.\n\n행동 drink가 있으니 Do you로 시작해요. 마지막에 실제로 마시는 대상을 넣어요."
+          }
+        },
+        {
+          "id": "week-02-sun-part-2",
+          "type": "text",
+          "title": "2교시 · 오류 교정 15문제 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "각 문장에 한 군데씩 잘못된 부분이 있어요. 틀린 문장을 따라 읽기 전에 고칠 곳을 찾고, 바른 문장만 말해요. 15분 동안 풀고 5분은 헷갈린 규칙을 설명해요."
+        },
+        {
+          "id": "week-02-sun-fix-1",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 1 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · She are ready now.",
+            "explanation": "She is ready now.\n\n한 사람을 대신하는 he와 she에는 is를 써요. ready는 준비된 상태예요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-2",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 2 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · We is at the cafe.",
+            "explanation": "We are at the cafe.\n\n여러 명인 they와 we에는 are가 맞아요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-3",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 3 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · My brother am at work now.",
+            "explanation": "My brother is at work now.\n\nmy가 있어도 주인공은 친구나 형제 한 명이에요. 그래서 is예요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-4",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 4 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · They do not thirsty.",
+            "explanation": "They are not thirsty.\n\nthirsty는 상태예요. are 뒤에 not을 둬요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-5",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 5 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · He doesn't at the station.",
+            "explanation": "He isn't at the station.\n\n어디에 있는지를 부정해요. is not을 줄여서 쓰세요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-6",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 6 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · Do you thirsty now?",
+            "explanation": "Are you thirsty now?\n\n상태를 나타내는 형용사가 있으니 You are의 are를 앞으로 옮겨요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-7",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 7 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · Does your friend at the station now?",
+            "explanation": "Is your friend at the station now?\n\n친구 한 사람의 위치를 물으니 Is로 시작해요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-8",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 8 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · We aren't study at the cafe.",
+            "explanation": "We don't study at the cafe.\n\n일반동사 study 앞에 do not을 줄여 넣어요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-9",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 9 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · I am not eat rice at work.",
+            "explanation": "I don't eat rice at work.\n\n먹는 습관을 부정하니 don't 뒤에 eat를 그대로 둬요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-10",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 10 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · Are you walk after dinner?",
+            "explanation": "Do you walk after dinner?\n\n걷는 행동에 대해 물어봐요. Do를 앞으로 보내고 walk는 그대로 써요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-11",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 11 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · Does we eat here?",
+            "explanation": "Do we eat here?\n\n여러 명에게 묻는 현재 질문은 Do로 시작해요. here는 여기에서예요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-12",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 12 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · He drink tea at work.",
+            "explanation": "He drinks tea at work.\n\n한 사람의 습관이라 drink 끝에 s를 붙여요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-13",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 13 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · My brother study at night.",
+            "explanation": "My brother studies at night.\n\nstudy의 y를 i로 바꿔 es를 붙여요. at night는 밤에예요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-14",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 14 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · She doesn't eats bread at home.",
+            "explanation": "She doesn't eat bread at home.\n\ndoesn't가 이미 주어에 맞춰 바뀌었으니 eat는 원형이에요."
+          }
+        },
+        {
+          "id": "week-02-sun-fix-15",
+          "type": "reflection",
+          "title": "틀린 문장 고치기 15 / 15",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "고쳐 보세요 · Does he studies at the cafe?",
+            "explanation": "Does he study at the cafe?\n\nDoes 뒤에서는 study를 원형으로 돌려요."
+          }
+        },
+        {
+          "id": "week-02-sun-part-3",
+          "type": "text",
+          "title": "3교시 · 새 영작 20문장 · 30분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "한 문장에 1분씩 써요. 매 다섯 문장 뒤에 2분씩 예문과 대조하고, 끝에 2분은 가장 어려운 문장을 다시 말해요. 오늘의 10문항 평가는 5교시에 따로 있어요."
+        },
+        {
+          "id": "week-02-sun-write-1",
+          "type": "reflection",
+          "title": "영작 1 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "우리는 준비됐어요",
+            "explanation": "We're ready.\n\nI am, 한 사람은 he 또는 she와 is, 여럿은 we 또는 they와 are예요. 줄여 말해도 돼요.\n\n다시 말할 순서 · We're / ready"
+          }
+        },
+        {
+          "id": "week-02-sun-write-2",
+          "type": "reflection",
+          "title": "영작 2 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그녀는 역에 있어요 (at the station)",
+            "explanation": "She's at the station.\n\nI am, 한 사람은 he 또는 she와 is, 여럿은 we 또는 they와 are예요. 줄여 말해도 돼요.\n\n다시 말할 순서 · She's / at / the / station"
+          }
+        },
+        {
+          "id": "week-02-sun-write-3",
+          "type": "reflection",
+          "title": "영작 3 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "내 친구는 카페에 있어요 (at the cafe)",
+            "explanation": "My friend is at the cafe.\n\nI am, 한 사람은 he 또는 she와 is, 여럿은 we 또는 they와 are예요. 줄여 말해도 돼요.\n\n다시 말할 순서 · My / friend / is / at / the / cafe"
+          }
+        },
+        {
+          "id": "week-02-sun-write-4",
+          "type": "reflection",
+          "title": "영작 4 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그들은 행복해요",
+            "explanation": "They are happy.\n\nI am, 한 사람은 he 또는 she와 is, 여럿은 we 또는 they와 are예요. 줄여 말해도 돼요.\n\n다시 말할 순서 · They / are / happy"
+          }
+        },
+        {
+          "id": "week-02-sun-write-5",
+          "type": "reflection",
+          "title": "영작 5 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "우리는 피곤하지 않아요",
+            "explanation": "We aren't tired.\n\n상태나 위치를 부정할 때는 be동사 뒤에 not을 둬요. 물어볼 때는 be동사를 주어 앞으로 옮겨요.\n\n다시 말할 순서 · We / aren't / tired"
+          }
+        },
+        {
+          "id": "week-02-sun-write-6",
+          "type": "reflection",
+          "title": "영작 6 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "내 친구들은 집에 없어요",
+            "explanation": "My friends aren't at home.\n\n상태나 위치를 부정할 때는 be동사 뒤에 not을 둬요. 물어볼 때는 be동사를 주어 앞으로 옮겨요.\n\n다시 말할 순서 · My / friends / aren't / at / home"
+          }
+        },
+        {
+          "id": "week-02-sun-write-7",
+          "type": "reflection",
+          "title": "영작 7 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그녀는 준비됐나요?",
+            "explanation": "Is she ready?\n\n상태나 위치를 부정할 때는 be동사 뒤에 not을 둬요. 물어볼 때는 be동사를 주어 앞으로 옮겨요.\n\n다시 말할 순서 · Is / she / ready"
+          }
+        },
+        {
+          "id": "week-02-sun-write-8",
+          "type": "reflection",
+          "title": "영작 8 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그들은 집에 있나요?",
+            "explanation": "Are they at home?\n\n상태나 위치를 부정할 때는 be동사 뒤에 not을 둬요. 물어볼 때는 be동사를 주어 앞으로 옮겨요.\n\n다시 말할 순서 · Are / they / at / home"
+          }
+        },
+        {
+          "id": "week-02-sun-write-9",
+          "type": "reflection",
+          "title": "영작 9 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "네 친구들은 피곤하니?",
+            "explanation": "Are your friends tired?\n\n상태나 위치를 부정할 때는 be동사 뒤에 not을 둬요. 물어볼 때는 be동사를 주어 앞으로 옮겨요.\n\n다시 말할 순서 · Are / your / friends / tired"
+          }
+        },
+        {
+          "id": "week-02-sun-write-10",
+          "type": "reflection",
+          "title": "영작 10 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그들은 커피를 마시지 않아요",
+            "explanation": "They don't drink coffee.\n\n나 또는 여러 사람의 평소 행동은 do로 물어보고 don’t로 부정해요. 그 뒤에는 동사원형을 놓아요.\n\n다시 말할 순서 · They / don't / drink / coffee"
+          }
+        },
+        {
+          "id": "week-02-sun-write-11",
+          "type": "reflection",
+          "title": "영작 11 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "나는 저녁 후에 공부하지 않아요",
+            "explanation": "I don't study after dinner.\n\n나 또는 여러 사람의 평소 행동은 do로 물어보고 don’t로 부정해요. 그 뒤에는 동사원형을 놓아요.\n\n다시 말할 순서 · I / don't / study / after / dinner"
+          }
+        },
+        {
+          "id": "week-02-sun-write-12",
+          "type": "reflection",
+          "title": "영작 12 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "너는 퇴근 후에 걷니?",
+            "explanation": "Do you walk after work?\n\n나 또는 여러 사람의 평소 행동은 do로 물어보고 don’t로 부정해요. 그 뒤에는 동사원형을 놓아요.\n\n다시 말할 순서 · Do / you / walk / after / work"
+          }
+        },
+        {
+          "id": "week-02-sun-write-13",
+          "type": "reflection",
+          "title": "영작 13 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그들은 회사에서 점심을 먹나요?",
+            "explanation": "Do they eat lunch at work?\n\n나 또는 여러 사람의 평소 행동은 do로 물어보고 don’t로 부정해요. 그 뒤에는 동사원형을 놓아요.\n\n다시 말할 순서 · Do / they / eat / lunch / at / work"
+          }
+        },
+        {
+          "id": "week-02-sun-write-14",
+          "type": "reflection",
+          "title": "영작 14 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그는 회사에서 커피를 마셔요",
+            "explanation": "He drinks coffee at work.\n\n한 사람의 습관이면 동사에 s를 붙여요. study는 studies가 돼요.\n\n다시 말할 순서 · He / drinks / coffee / at / work"
+          }
+        },
+        {
+          "id": "week-02-sun-write-15",
+          "type": "reflection",
+          "title": "영작 15 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그녀는 영어를 공부해요",
+            "explanation": "She studies English.\n\n한 사람의 습관이면 동사에 s를 붙여요. study는 studies가 돼요.\n\n다시 말할 순서 · She / studies / English"
+          }
+        },
+        {
+          "id": "week-02-sun-write-16",
+          "type": "reflection",
+          "title": "영작 16 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "내 친구는 저녁 식사 후에 쉬어요",
+            "explanation": "My friend rests after dinner.\n\n한 사람의 습관이면 동사에 s를 붙여요. study는 studies가 돼요.\n\n다시 말할 순서 · My / friend / rests / after / dinner"
+          }
+        },
+        {
+          "id": "week-02-sun-write-17",
+          "type": "reflection",
+          "title": "영작 17 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그녀는 집에서 일하지 않아요",
+            "explanation": "She doesn't work at home.\n\n한 사람의 행동을 묻거나 부정하면 does 또는 doesn’t가 변화를 맡아요. 그 뒤 동사는 원형으로 돌아가요.\n\n다시 말할 순서 · She / doesn't / work / at / home"
+          }
+        },
+        {
+          "id": "week-02-sun-write-18",
+          "type": "reflection",
+          "title": "영작 18 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그는 회사에서 저녁을 먹지 않아요",
+            "explanation": "He doesn't eat dinner at work.\n\n한 사람의 행동을 묻거나 부정하면 does 또는 doesn’t가 변화를 맡아요. 그 뒤 동사는 원형으로 돌아가요.\n\n다시 말할 순서 · He / doesn't / eat / dinner / at / work"
+          }
+        },
+        {
+          "id": "week-02-sun-write-19",
+          "type": "reflection",
+          "title": "영작 19 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "네 친구는 퇴근 후에 걷니?",
+            "explanation": "Does your friend walk after work?\n\n한 사람의 행동을 묻거나 부정하면 does 또는 doesn’t가 변화를 맡아요. 그 뒤 동사는 원형으로 돌아가요.\n\n다시 말할 순서 · Does / your / friend / walk / after / work"
+          }
+        },
+        {
+          "id": "week-02-sun-write-20",
+          "type": "reflection",
+          "title": "영작 20 / 20",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "그녀는 회사에서 영어를 공부하나요?",
+            "explanation": "Does she study English at work?\n\n한 사람의 행동을 묻거나 부정하면 does 또는 doesn’t가 변화를 맡아요. 그 뒤 동사는 원형으로 돌아가요.\n\n다시 말할 순서 · Does / she / study / English / at / work"
+          }
+        },
+        {
+          "id": "week-02-sun-part-4",
+          "type": "text",
+          "title": "4교시 · 질문을 듣고 말하기 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "각 질문에 7분씩 써요. 먼저 듣고 혼자 답한 뒤 원문을 확인해요. 예시를 듣고 세부 정보를 하나 바꿔 다시 녹음하세요. 마지막 6분에는 두 질문에 연달아 답하고 내 녹음에서 주어와 동사를 들어요."
+        },
+        {
+          "id": "week-02-sun-speak-1",
+          "type": "reflection",
+          "title": "첫 질문",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Do you work at home? What about your friend?",
+            "explanation": "No, I don't. My friend works at home.\n\n내 대답에서는 do, 친구에 대해서는 works가 필요해요. 각자 일하는 곳을 바꿔 보세요."
+          }
+        },
+        {
+          "id": "week-02-sun-speak-2",
+          "type": "reflection",
+          "title": "두 번째 질문",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "reflection": {
+            "prompt": "Ask me where I am and whether I study at home.",
+            "explanation": "Where are you? Do you study at home?\n\nWhere는 어디예요. 장소를 묻는 are와 습관을 묻는 do로 두 질문을 완성하세요."
+          }
+        },
+        {
+          "id": "week-02-sun-part-5",
+          "type": "text",
+          "title": "5교시 · 주간 평가 10문장 · 20분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "15분은 해설을 닫고 모두 영작하세요. 괄호의 단어는 써도 돼요. 다음 5분은 뜻과 핵심 문법을 모두 살린 첫 답에만 1점씩 직접 매겨요. 줄임말과 자연스러운 다른 표현도 맞아요. 해설을 본 뒤 성공한 답은 따로 복습해요."
         },
         {
           "id": "week-02-test-1",
@@ -809,6 +2112,16 @@
           }
         },
         {
+          "id": "week-02-sun-part-6",
+          "type": "text",
+          "title": "6교시 · 오답 정리와 마무리 녹음 · 10분",
+          "sourceIds": [
+            "practice"
+          ],
+          "provenance": "supplement",
+          "text": "5분 동안 어려웠던 두 문장을 ‘내가 한 말 → 바꾼 말 → 이유’로 적어 보세요. 다 맞혔다면 단어를 바꿔 새 문장을 만들어요. 마지막 5분은 아래 녹음을 남기고 다음 공부를 정해요."
+        },
+        {
           "id": "week-02-core-6-2",
           "type": "reflection",
           "title": "마지막 5분 · 내 목소리로 확인하기",
@@ -830,55 +2143,6 @@
           ],
           "provenance": "supplement",
           "text": "8~10점이면 틀린 문장을 한 번씩 고치고 3권으로 가세요. 6~7점이면 내일 15분 동안 틀린 유형 두 가지를 복습하세요. 0~5점이면 결석 복구 학습부터 하고 가장 많이 틀린 요일을 다시 공부하세요.\n\n8점 미만이면 하루 뒤에 틀린 문장만 다시 말해요. 사람·장소·시간 중 하나를 바꿔서 스스로 만들면 그 번호에 1점을 더해요. 합계 8점이 되면 다음 권으로 가세요. 이 기준은 복습을 위한 것이고 오픽 등급을 예측하지 않아요."
-        },
-        {
-          "id": "week-02-day-6",
-          "type": "text",
-          "title": "선택 복습 · 막힌 날에만 보는 예문",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "text": "집에 있는지 물어볼 때와 집에서 일하는지 물어볼 때의 시작을 골라 봐요. 한 번은 질문하는 사람, 한 번은 대답하는 사람 역할을 해 보세요.\n\nAre you at home? Yes, I am. Do you work at home? No, I don't.\n\n지금 집에 있어요? 네. 집에서 일하세요? 아니요.\n\n지금 있는 곳과 평소 일하는 곳은 다를 수 있어요. 질문에 어떤 정보를 담을지 먼저 결정하세요."
-        },
-        {
-          "id": "week-02-core-6-0",
-          "type": "reflection",
-          "title": "선택 연습 1",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "reflection": {
-            "prompt": "“바빠요?” “아니요.”를 말하세요.",
-            "explanation": "Are you busy? No, I'm not.\n\nbusy가 상태라 are로 묻고 am으로 답해요."
-          }
-        },
-        {
-          "id": "week-02-core-6-1",
-          "type": "reflection",
-          "title": "선택 연습 2",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "reflection": {
-            "prompt": "“커피 마셔요?” “아니요, 물을 마셔요.”를 말하세요.",
-            "explanation": "Do you drink coffee? No, I don't. I drink water.\n\n행동 drink가 있으니 Do you로 시작해요. 마지막에 실제로 마시는 대상을 넣어요."
-          }
-        },
-        {
-          "id": "week-02-review-6",
-          "type": "reflection",
-          "title": "선택 복습 · 전에 배운 문장",
-          "sourceIds": [
-            "practice"
-          ],
-          "provenance": "supplement",
-          "reflection": {
-            "prompt": "1일 전 · 친구는 물을 마셔요.\n3일 전 · 커피를 마시지 않아요.\n7일 전 · 바빠요. 집에서 일해요.",
-            "explanation": "My friend drinks water.\n\nI don't drink coffee.\n\nI'm busy. I work at home.\n\n위에서부터 같은 순서예요. 두 문장을 말해 보고 시간이 남으면 나머지도 해 보세요. 잊은 문장은 해설을 닫고 한 번만 다시 말하세요."
-          }
         }
       ]
     },

@@ -3261,3 +3261,24 @@ button.speech-button:hover,button.speech-button[aria-pressed=true]{background:va
 }
 .listening-prompt p { line-height: 1.7; }
 .practice-draft + .reflection-explanation { margin-top: 0; }
+
+.weekend-sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 6px;
+  margin: 0 0 24px;
+}
+.weekend-sections button {
+  text-align: left;
+  padding: 10px 12px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--accent-text);
+  font-size: .94rem;
+  line-height: 1.55;
+  cursor: pointer;
+}
+.weekend-sections button:hover { border-color: currentColor; }
+.learning-block[data-block-id*="-part-"] { scroll-margin-top: 128px; }

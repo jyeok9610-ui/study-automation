@@ -65,9 +65,23 @@ function ReflectionCard({block}:{block:Block}) {
     </details>
   </div>;
 }
+function WeekendSections({blocks}:{blocks:Block[]}) {
+  const sections=blocks.filter(block=>/-(sat|sun)-part-\d+$/.test(block.id));
+  if (!sections.length) return null;
+  function jumpToLesson(id:string) {
+    const section=document.getElementById(id);
+    section?.focus({preventScroll:true});
+    section?.scrollIntoView({block:'start'});
+  }
+  return <nav className="weekend-sections" aria-label="주말 수업 순서">
+    {sections.map(section=><button key={section.id} type="button"
+      onClick={()=>jumpToLesson(section.id)}>{section.title}</button>)}
+  </nav>;
+}
+
 function BlockView({block,showSources,epoch}:{block:Block;showSources:boolean;epoch:number}) {
   const provenance=block.provenance==='supplement'?'이해를 돕는 보충':block.provenance==='correction'?'교정을 반영한 설명':'원자료를 바탕으로';
-  return <section className={'learning-block block-'+block.type} id={block.id} tabIndex={block.id.includes('-day-') ? -1 : undefined} data-block-id={block.id}>
+  return <section className={'learning-block block-'+block.type} id={block.id} tabIndex={block.id.includes('-day-') || block.id.includes('-part-') ? -1 : undefined} data-block-id={block.id}>
     {block.type==='question'?<QuestionCard key={block.id+'-'+epoch} block={block}/>:block.type==='reflection'?<ReflectionCard key={block.id+'-'+epoch} block={block}/>:<>
       {block.title&&<h2><WordText text={block.title}/></h2>}
       {block.text&&block.text.split(/\n{2,}/).map((v,i)=><p key={i}><PracticeText text={v}/></p>)}
@@ -180,6 +194,7 @@ export default function Reader() {
             </Link>
           )}
         </nav>}
+        {book.id.startsWith('opic-week-') && <WeekendSections blocks={page.blocks}/>}
         {page.blocks.map(block=><BlockView key={block.id+'-'+epoch} block={block} epoch={epoch} showSources={showSources}/>)}
         {book.id.startsWith('opic-week-') && page.id==='recovery' &&
           <Link className="back-link" to={'/books/'+book.id}><ArrowLeft size={16}/>이번 주 목차로 돌아가기</Link>}
